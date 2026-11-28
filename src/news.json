@@ -460,5 +460,36 @@
         "url": "https://www.tbsnews.net/worldbiz/asia/afghanistan-school-blast-kills-7-students-injures-99-1616736"
       }
     ]
+  },
+  {
+    "slug": "taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei",
+    "title": "Taiwan Votes to Bring Back Nuclear Power as Opposition Holds Taipei in Local Elections",
+    "summary": "Taiwanese voters on Saturday backed a referendum to scrap the country's 'nuclear-free homeland' policy, with 7,434,677 votes in favour and 4,557,768 against — about 62 percent — clearing the legal threshold for passage. The result, which the Central Election Commission is due to formally confirm on December 4, reverses a nuclear phaseout completed in May 2025, when Taiwan's last reactor shut down, though the referendum does not by itself restart any plant. In the local elections held the same day, the opposition Kuomintang kept the capital Taipei and 11 of 22 mayor and county magistrate posts, while President Lai Ching-te's Democratic Progressive Party rose from five seats in 2022 to 10, including a win in Taichung that ended eight years of Kuomintang rule there.",
+    "why": "The vote gives Taiwan a mandate to bring nuclear power back into its energy mix as demand from its AI industry grows — and the split local result sets up the contest ahead of the 2028 presidential election, with China watching closely: Taiwan reported about 33 Chinese warplane sorties toward the island over the voting weekend.",
+    "categories": [
+      "Taiwan",
+      "Nuclear power",
+      "Referendum",
+      "Elections",
+      "Kuomintang",
+      "DPP",
+      "China",
+      "World"
+    ],
+    "published_at": "2026-11-28",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://ktbb.com/post/?p=1564979"
+      },
+      {
+        "name": "Central Election Commission (via ASD Taiwan)",
+        "url": "https://asdtw.org/en/articles/election-2026-results.html"
+      },
+      {
+        "name": "The Insight International",
+        "url": "https://theinsightinternational.com/taiwan-nuclear-referendum-passes-dpp-holds-kaohsiung-hsinchu-county-november-28/"
+      }
+    ]
   }
 ]

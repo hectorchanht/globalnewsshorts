@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afghanistan-kunar-school-blast-kills-seven-students/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/congo-ebola-outbreak-passes-12000-cases/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-leaders-fail-agree-2028-2034-budget-ukraine-loan-stalled/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-strike-saudi-aramco-jazan-refinery-kills-worker/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -85,6 +86,12 @@
 <url><loc>https://globalnewsshorts.com/tags/explosion/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/schools/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/mining/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/taiwan/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nuclear-power/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/referendum/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/elections/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/kuomintang/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/dpp/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -224,6 +231,17 @@
 <video:description>An explosion beside a school in Asadabad, in Afghanistan&#x27;s eastern Kunar province, killed seven students and injured more than 90 people on Saturday morning. Officials say early findings point to negligence at a nearby explosives depot belonging to mining companies. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting. File photo: Asadabad, Kunar, 2011. Photo: S.K. Vemmer / US Department of State, CC BY.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/afghanistan-kunar-school-blast-kills-seven-students.mp4</video:content_loc>
 <video:duration>51</video:duration>
+<video:publication_date>2026-11-28</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei.jpg</video:thumbnail_loc>
+<video:title>Taiwan Votes to Bring Back Nuclear Power as Opposition Holds Taipei in Local Elections</video:title>
+<video:description>Taiwanese voters backed scrapping the &#x27;nuclear-free homeland&#x27; policy in a referendum on Saturday, with about 62 percent voting yes, while the opposition Kuomintang kept Taipei and most local posts in elections held the same day. Narrated summary by Global News Shorts, based on Associated Press and Central Election Commission reporting. File photo: Taipei City Hall, February 2026. Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei.mp4</video:content_loc>
+<video:duration>57</video:duration>
 <video:publication_date>2026-11-28</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
