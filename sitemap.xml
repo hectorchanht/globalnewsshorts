@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afghanistan-kunar-school-blast-kills-seven-students/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/us-disables-pacific-archer-iran-blockade-gulf-of-oman/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/congo-ebola-outbreak-passes-12000-cases/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-leaders-fail-agree-2028-2034-budget-ukraine-loan-stalled/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-strike-saudi-aramco-jazan-refinery-kills-worker/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -92,6 +93,11 @@
 <url><loc>https://globalnewsshorts.com/tags/elections/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kuomintang/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/dpp/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/united-states/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/gulf-of-oman/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/strait-of-hormuz/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/blockade/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/shipping/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -241,6 +247,17 @@
 <video:title>Taiwan Votes to Bring Back Nuclear Power as Opposition Holds Taipei in Local Elections</video:title>
 <video:description>Taiwanese voters backed scrapping the &#x27;nuclear-free homeland&#x27; policy in a referendum on Saturday, with about 62 percent voting yes, while the opposition Kuomintang kept Taipei and most local posts in elections held the same day. Narrated summary by Global News Shorts, based on Associated Press and Central Election Commission reporting. File photo: Taipei City Hall, February 2026. Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei.mp4</video:content_loc>
+<video:duration>57</video:duration>
+<video:publication_date>2026-11-28</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/us-disables-pacific-archer-iran-blockade-gulf-of-oman/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/us-disables-pacific-archer-iran-blockade-gulf-of-oman.jpg</video:thumbnail_loc>
+<video:title>US Disables Cargo Ship Pacific Archer in Gulf of Oman as It Tries to Run Iran Blockade</video:title>
+<video:description>The US military disabled the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman after it tried to run the American blockade of Iranian ports. A US aircraft struck the ship&#x27;s stern on November 26, disabling its propulsion; the crew was unharmed. It is at least the 15th vessel disabled since the blockade began in April. Narrated summary by Global News Shorts, based on Associated Press and U.S. Central Command reporting. File photo: U.S. Navy ships transit the Strait of Hormuz in 2012. Photo: Alex R. Forster / U.S. Navy, public domain, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/us-disables-pacific-archer-iran-blockade-gulf-of-oman.mp4</video:content_loc>
 <video:duration>57</video:duration>
 <video:publication_date>2026-11-28</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
