@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/pakistan-sends-troops-saudi-arabia-mecca-pact/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afghanistan-kunar-school-blast-kills-seven-students/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-disables-pacific-archer-iran-blockade-gulf-of-oman/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -103,6 +104,7 @@
 <url><loc>https://globalnewsshorts.com/tags/shakahola/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/paul-mackenzie/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/crime/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/turkey/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -276,6 +278,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/kenya-cult-leader-mackenzie-convicted-123-deaths.mp4</video:content_loc>
 <video:duration>59</video:duration>
 <video:publication_date>2026-11-28</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/pakistan-sends-troops-saudi-arabia-mecca-pact/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/pakistan-sends-troops-saudi-arabia-mecca-pact.jpg</video:thumbnail_loc>
+<video:title>Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Escalate</video:title>
+<video:description>Pakistan&#x27;s army said on Sunday it sent troops to Saudi Arabia on Saturday to help strengthen the kingdom&#x27;s defences against Houthi missile and drone attacks. The troops will operate inside Saudi territory under the existing defence cooperation framework, with their number and assignments undisclosed. The move follows a Friday meeting in Islamabad under the Mecca Joint Defence Agreement. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/pakistan-sends-troops-saudi-arabia-mecca-pact.mp4</video:content_loc>
+<video:duration>52</video:duration>
+<video:publication_date>2026-11-29</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>

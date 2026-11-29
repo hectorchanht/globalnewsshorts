@@ -541,5 +541,30 @@
         "url": "https://nairobinews.co.ke/mackenzie-29-others-convicted-of-manslaughter-in-shakahola-saga/"
       }
     ]
+  },
+  {
+    "slug": "pakistan-sends-troops-saudi-arabia-mecca-pact",
+    "title": "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Escalate",
+    "summary": "Pakistan's army said on Sunday it sent troops to Saudi Arabia on Saturday to help strengthen the kingdom's defences against Houthi missile and drone attacks. The troops will operate inside Saudi territory under the two countries' existing defence cooperation framework, the army said, without disclosing their number, their assignments, or how long they will stay. The deployment follows a meeting in Islamabad on Friday of defence officials from Pakistan, Saudi Arabia and Turkey under the Mecca Joint Defence Agreement, signed in August, which treats an attack on one member as an attack on all three.",
+    "why": "It turns a paper defence pact into an active military commitment, widening a regional conflict that has already hit Saudi oil refineries and shipping lanes into a multi-state alliance — and puts Pakistani troops in the line of Houthi attacks on the kingdom.",
+    "categories": [
+      "Pakistan",
+      "Saudi Arabia",
+      "Turkey",
+      "Houthis",
+      "Middle East",
+      "World"
+    ],
+    "published_at": "2026-11-29",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.tbsnews.net/worldbiz/middle-east/pakistan-deploys-troops-saudi-arabia-army-says-1617456"
+      },
+      {
+        "name": "Associated Press",
+        "url": "https://www.kdlg.org/as-heard-on-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+      }
+    ]
   }
 ]
