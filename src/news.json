@@ -592,5 +592,35 @@
         "url": "https://1-e8259.azureedge.net/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
       }
     ]
+  },
+  {
+    "slug": "el-nino-floods-peru-ecuador-34-dead",
+    "title": "El Niño Floods Swamp Peru and Ecuador as Death Toll Reaches 34",
+    "summary": "Rivers overflowed across northern Peru and coastal Ecuador on Saturday after weeks of heavy rain driven by a powerful El Niño, forcing water rescues, evacuations and road closures. In Ecuador, at least 34 people have died since late August and 47,000 have been affected, according to the country's risk management agency. In Peru's northern city of Piura, a record 143 millimetres of rain fell in 24 hours, leaving streets under waist-high water and affecting about 2,000 families. Forecasters have extended a red alert for the Piura and Tumbes regions through Monday and say El Niño will stay at extraordinary strength until February.",
+    "why": "It shows how one climate pattern — projected to be the strongest El Niño on record — can dump a year's rain in a single day on normally dry coasts, displacing thousands and even disrupting Ecuador's local elections.",
+    "categories": [
+      "El Niño",
+      "Peru",
+      "Ecuador",
+      "Floods",
+      "Climate",
+      "South America",
+      "World"
+    ],
+    "published_at": "2026-11-29",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://weather.com/2026/11/29/news/weather/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-fuels-downpours"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+      }
+    ]
   }
 ]
