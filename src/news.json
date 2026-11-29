@@ -566,5 +566,31 @@
         "url": "https://www.kdlg.org/as-heard-on-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
       }
     ]
+  },
+  {
+    "slug": "spain-snap-election-far-right-eyes-government",
+    "title": "Spain Votes in Snap Election as Far Right Eyes a Place in Government",
+    "summary": "Spaniards voted on Sunday in a snap general election that could bring the far-right Vox party into national government for the first time since the end of Francisco Franco's dictatorship in 1975. Polls suggest the centre-right People's Party will finish first with about 31% of the vote but will need Vox, on about 18%, to reach the 176 seats needed for a majority in the 350-seat Congress. Prime Minister Pedro Sanchez called the early vote after parliament rejected his housing decrees, which could end eight years of Socialist-led government. Polling stations closed at 8 p.m. local time, with the first results expected about an hour later.",
+    "why": "It could end eight years of Socialist-led rule and put the far right in Spain's national government for the first time in half a century — shifting the balance of power in the European Union, where far-right parties are gaining ground across the continent.",
+    "categories": [
+      "Spain",
+      "Election",
+      "Vox",
+      "People's Party",
+      "Pedro Sanchez",
+      "Europe",
+      "World"
+    ],
+    "published_at": "2026-11-29",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://dukecountry.fm/2026/11/28/spain-heads-to-polls-with-far-right-in-sight-of-power/"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://1-e8259.azureedge.net/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+      }
+    ]
   }
 ]
