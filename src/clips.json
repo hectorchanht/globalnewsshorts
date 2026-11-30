@@ -282,5 +282,24 @@
       "South America",
       "World"
     ]
+  },
+  {
+    "slug": "measles-deaths-historic-low-who-report",
+    "title": "Measles Deaths Hit Historic Low, but US, Mexico and Bolivia Lose Elimination Status",
+    "hook": "Measles deaths have never been lower — but the virus is coming back where it was beaten.",
+    "description": "Measles deaths have fallen to a historic low — an estimated 72,000 in 2025, down 91 percent since 2000 — but the United States, Mexico and Bolivia have just lost their elimination status as the virus returns. Narrated summary by Global News Shorts, based on WHO and UN News reporting. File photo: WHO.",
+    "src_file": "measles_deaths_historic_low_who_report_gns.mp4",
+    "duration_s": 55,
+    "duration_iso": "PT55S",
+    "aspect": "9:16",
+    "upload_date": "2026-11-29",
+    "source": "Global News Shorts — based on WHO and UN News reporting. File photo: WHO.",
+    "tags": [
+      "Measles",
+      "WHO",
+      "Health",
+      "Vaccines",
+      "World"
+    ]
   }
 ]

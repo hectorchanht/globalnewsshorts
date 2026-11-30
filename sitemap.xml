@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/pakistan-sends-troops-saudi-arabia-mecca-pact/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/spain-snap-election-far-right-eyes-government/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/el-nino-floods-peru-ecuador-34-dead/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/measles-deaths-historic-low-who-report/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afghanistan-kunar-school-blast-kills-seven-students/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/taiwan-votes-bring-back-nuclear-power-kmt-holds-taipei/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-disables-pacific-archer-iran-blockade-gulf-of-oman/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -116,6 +117,9 @@
 <url><loc>https://globalnewsshorts.com/tags/floods/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/climate/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/south-america/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/measles/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/who/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/vaccines/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -321,6 +325,17 @@
 <video:description>Rivers overflowed across northern Peru and coastal Ecuador after weeks of heavy rain driven by a powerful El Niño. In Ecuador, at least 34 people have died since late August and 47,000 have been affected. In Piura, Peru, a record 143 millimetres of rain fell in 24 hours. Narrated summary by Global News Shorts, based on Associated Press, The Guardian and Al Jazeera reporting. Photo: AP Photo/Cesar Munoz — residents wade through floodwater in Milagro, Ecuador, during the El Niño rains.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/el-nino-floods-peru-ecuador-34-dead.mp4</video:content_loc>
 <video:duration>56</video:duration>
+<video:publication_date>2026-11-29</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/measles-deaths-historic-low-who-report/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/measles-deaths-historic-low-who-report.jpg</video:thumbnail_loc>
+<video:title>Measles Deaths Hit Historic Low, but US, Mexico and Bolivia Lose Elimination Status</video:title>
+<video:description>Measles deaths have fallen to a historic low — an estimated 72,000 in 2025, down 91 percent since 2000 — but the United States, Mexico and Bolivia have just lost their elimination status as the virus returns. Narrated summary by Global News Shorts, based on WHO and UN News reporting. File photo: WHO.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/measles-deaths-historic-low-who-report.mp4</video:content_loc>
+<video:duration>55</video:duration>
 <video:publication_date>2026-11-29</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

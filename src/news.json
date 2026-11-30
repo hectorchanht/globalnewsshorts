@@ -622,5 +622,29 @@
         "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
       }
     ]
+  },
+  {
+    "slug": "measles-deaths-historic-low-who-report",
+    "title": "Measles Deaths Hit Historic Low, but US, Mexico and Bolivia Lose Elimination Status",
+    "summary": "The World Health Organization said on Friday that measles deaths have fallen to a historic low, with an estimated 72,000 people dying from the disease in 2025 — a 91 percent drop since 2000. The WHO estimates measles vaccination has saved more than 60 million lives over that period, and nearly 10 million people were infected in 2025, among the lowest levels reported. But the virus is regaining ground in countries that had beaten it: the United States, Mexico and Bolivia lost their measles elimination status this month, after Canada lost its status in October 2025, and cases in the Americas have risen eightfold since 2000. More than 29 million children were unvaccinated or under-vaccinated in 2025, and 59 countries had large or disruptive outbreaks.",
+    "why": "Elimination is not a finish line — the report shows a vaccine that has saved tens of millions of lives only works when coverage stays high in every community, and the setbacks in the Americas warn that hard-won gains can unravel fast.",
+    "categories": [
+      "Measles",
+      "WHO",
+      "Health",
+      "Vaccines",
+      "World"
+    ],
+    "published_at": "2026-11-29",
+    "sources": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress"
+      },
+      {
+        "name": "UN News",
+        "url": "https://news.un.org/en/story/2026/11/1168894"
+      }
+    ]
   }
 ]
