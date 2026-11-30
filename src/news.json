@@ -674,5 +674,29 @@
         "url": "https://news.un.org/en/story/2026/11/1168894"
       }
     ]
+  },
+  {
+    "slug": "israel-approves-gaza-stabilization-force-pilot",
+    "title": "Israel Approves Pilot Deployment of Gaza Stabilization Force to Disarm Hamas",
+    "summary": "Israel's cabinet has approved an initial pilot deployment of the International Stabilization Force into Gaza, the Israeli Foreign Ministry announced on Sunday, saying the US-backed force will have \"one defined mission: disarming Hamas.\" The force was authorized by UN Security Council Resolution 2803 in November 2025 as part of the US-brokered ceasefire plan, with a broader mandate to secure border areas, protect civilians and aid operations, and train a new Palestinian police force — but Israel has narrowed the pilot to disarmament alone and says no reconstruction will begin until Hamas is disarmed and Gaza fully demilitarized. Sources briefed on the matter told Reuters the first foreign troops could enter Gaza as soon as January, after Israel signed a status of forces agreement; Morocco, Kosovo, Albania, Kazakhstan and Uganda have committed troops, and the force is led by US Major-General Jasper Jeffers, though US troops will not enter Gaza.",
+    "why": "This would be the first time foreign troops deploy inside Gaza under the US peace plan, and it tests whether an international force can disarm Hamas where more than a year of ceasefire diplomacy has stalled — while Israel and Hamas still disagree on what the force is for.",
+    "categories": [
+      "Gaza",
+      "Israel",
+      "International Stabilization Force",
+      "Hamas",
+      "World"
+    ],
+    "published_at": "2026-11-30",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.tbsnews.net/worldbiz/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-1618776"
+      },
+      {
+        "name": "AAP",
+        "url": "https://aapnews.aap.com.au/news/israel-to-allow-stabilisation-force-into-gaza"
+      }
+    ]
   }
 ]

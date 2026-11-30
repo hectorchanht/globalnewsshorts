@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/duterte-pleads-not-guilty-icc-trial/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/israel-approves-gaza-stabilization-force-pilot/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/pakistan-sends-troops-saudi-arabia-mecca-pact/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/spain-snap-election-far-right-eyes-government/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/el-nino-floods-peru-ecuador-34-dead/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -125,6 +126,9 @@
 <url><loc>https://globalnewsshorts.com/tags/rodrigo-duterte/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/icc/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/war-on-drugs/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/gaza/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/international-stabilization-force/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/hamas/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -351,6 +355,17 @@
 <video:title>Duterte Pleads Not Guilty as ICC Trial Opens Over Drug War Killings</video:title>
 <video:description>Former Philippine President Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity as his trial opened at the International Criminal Court in The Hague. Prosecutors link the charges to thousands of killings during his war on drugs between 2011 and 2019; his defence says there was no state policy to kill. Narrated summary by Global News Shorts, based on Reuters, AFP and Human Rights Watch reporting. Photo: Associated Press.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/duterte-pleads-not-guilty-icc-trial.mp4</video:content_loc>
+<video:duration>57</video:duration>
+<video:publication_date>2026-11-30</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/israel-approves-gaza-stabilization-force-pilot/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/israel-approves-gaza-stabilization-force-pilot.jpg</video:thumbnail_loc>
+<video:title>Israel Approves Pilot Deployment of Gaza Stabilization Force to Disarm Hamas</video:title>
+<video:description>Israel&#x27;s cabinet has approved an initial pilot deployment of the International Stabilization Force into Gaza, saying the force will have one defined mission: disarming Hamas. Sources told Reuters the first troops could enter as soon as January, with Morocco, Kosovo, Albania, Kazakhstan and Uganda committing troops. Narrated summary by Global News Shorts, based on Reuters and AAP reporting. Photo: Associated Press.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/israel-approves-gaza-stabilization-force-pilot.mp4</video:content_loc>
 <video:duration>57</video:duration>
 <video:publication_date>2026-11-30</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
