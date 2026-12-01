@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kim-jong-un-first-state-visit-china-xi-beijing/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-daytime-strike-kyiv-cherkasy-bridge/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/un-report-israel-war-crimes-lebanon/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/spain-election-conservatives-win-sanchez-resigns/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/duterte-pleads-not-guilty-icc-trial/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-approves-gaza-stabilization-force-pilot/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -144,6 +145,10 @@
 <url><loc>https://globalnewsshorts.com/tags/russia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kyiv/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/cherkasy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/lebanon/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/united-nations/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/hezbollah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/war-crimes/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -426,6 +431,17 @@
 <video:description>Russia launched a major daytime missile and drone attack on Ukraine on Tuesday, killing at least five people in Kyiv and injuring 58 more. A key bridge over the Dnipro near Cherkasy was struck, cutting a major crossing, and drone fragments hit the British ambassador&#x27;s residence. Narrated summary by Global News Shorts, based on The Financial and Reuters reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/russia-daytime-strike-kyiv-cherkasy-bridge.mp4</video:content_loc>
 <video:duration>54</video:duration>
+<video:publication_date>2026-12-01</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/un-report-israel-war-crimes-lebanon/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/un-report-israel-war-crimes-lebanon.jpg</video:thumbnail_loc>
+<video:title>UN Says Israel May Have Committed War Crimes and Crimes Against Humanity in Lebanon</video:title>
+<video:description>The UN human rights office says it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March, citing the destruction of 60 villages and 23,000 homes and attacks on rescuers and journalists. Hezbollah&#x27;s attacks on northern Israel could also amount to war crimes. Narrated summary by Global News Shorts, based on UN News and Associated Press reporting. Photo: Mohammed Zaatari / AP.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/un-report-israel-war-crimes-lebanon.mp4</video:content_loc>
+<video:duration>59</video:duration>
 <video:publication_date>2026-12-01</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
