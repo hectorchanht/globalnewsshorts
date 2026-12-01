@@ -773,5 +773,30 @@
         "url": "https://northlandnewsradio.com/2026/12/01/factbox-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in-power/"
       }
     ]
+  },
+  {
+    "slug": "russia-daytime-strike-kyiv-cherkasy-bridge",
+    "title": "Russia Strikes Kyiv and Key Dnipro Bridge in Major Daytime Attack, Killing Five",
+    "summary": "Russia launched a major daytime missile and drone attack on Ukraine on Tuesday, killing at least five people in Kyiv and injuring 58 more, according to the city's mayor. President Volodymyr Zelensky said Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones across the country, damaging residential buildings, a kindergarten and a hospital in the capital. A key bridge over the Dnipro River near the central city of Cherkasy was also struck, cutting a major crossing and forcing traffic onto long detours; Russia's defence ministry said a span of the bridge had collapsed, a claim Reuters could not independently verify. Drone fragments also hit the British ambassador's residence in Kyiv, though no one there was hurt, and London summoned Russia's senior diplomat.",
+    "why": "The rare daytime barrage, which came a day after Zelensky discussed security guarantees with NATO's top military commander, shows Russia widening its campaign against Ukraine's bridges and transport links — and it drew a direct diplomatic response from Britain after its ambassador's residence was hit.",
+    "categories": [
+      "Russia",
+      "Ukraine",
+      "Kyiv",
+      "Cherkasy",
+      "Europe",
+      "World"
+    ],
+    "published_at": "2026-12-01",
+    "sources": [
+      {
+        "name": "The Financial",
+        "url": "https://finchannel.com/russian-strikes-kill-five-in-kyiv-and-damage-british-ambassadors-residence/143700/russian-invasion-of-ukraine/2026/12/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.devdiscourse.com/article/international/4014691-russia-says-bridge-span-collapses-after-strikes-near-ukraines-cherkasy"
+      }
+    ]
   }
 ]

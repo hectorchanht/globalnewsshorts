@@ -399,5 +399,25 @@
       "Asia",
       "World"
     ]
+  },
+  {
+    "slug": "russia-daytime-strike-kyiv-cherkasy-bridge",
+    "title": "Russia Strikes Kyiv and Key Dnipro Bridge in Major Daytime Attack, Killing Five",
+    "hook": "A rare daytime barrage hit Kyiv — and cut a key bridge over the Dnipro.",
+    "description": "Russia launched a major daytime missile and drone attack on Ukraine on Tuesday, killing at least five people in Kyiv and injuring 58 more. A key bridge over the Dnipro near Cherkasy was struck, cutting a major crossing, and drone fragments hit the British ambassador's residence. Narrated summary by Global News Shorts, based on The Financial and Reuters reporting.",
+    "src_file": "russia_daytime_strike_kyiv_cherkasy_bridge_gns.mp4",
+    "duration_s": 54,
+    "duration_iso": "PT54S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-01",
+    "source": "Global News Shorts — based on The Financial and Reuters reporting",
+    "tags": [
+      "Russia",
+      "Ukraine",
+      "Kyiv",
+      "Cherkasy",
+      "Europe",
+      "World"
+    ]
   }
 ]
