@@ -724,5 +724,29 @@
         "url": "https://aapnews.aap.com.au/news/israel-to-allow-stabilisation-force-into-gaza"
       }
     ]
+  },
+  {
+    "slug": "alaska-7-4-earthquake-tsunami-warning-lifted",
+    "title": "Magnitude 7.4 Earthquake Strikes Alaska's Aleutian Islands; Tsunami Warning Lifted",
+    "summary": "A magnitude 7.4 earthquake struck off the Aleutian Islands in Alaska on Sunday evening, the US Geological Survey said, with the epicentre about 295 kilometres east-southeast of Attu Station at a depth of 10 kilometres. The US National Tsunami Warning Center issued a tsunami warning for the Aleutian Islands, stretching from Samalga Pass to Attu and including the Pribilof Islands. The warning was later downgraded to an advisory and then lifted entirely by 8 p.m. Alaska time, after no tsunami was observed. Officials said there was no tsunami danger for the rest of Alaska, the US Pacific coast or British Columbia, and there were no immediate reports of casualties or property damage.",
+    "why": "A quake of this size under the sea is exactly the kind that can generate a tsunami, so the warning system was tested in real time — and the all-clear within two hours shows how quickly the Pacific alert network can now stand down a false alarm.",
+    "categories": [
+      "Alaska",
+      "Earthquake",
+      "Tsunami",
+      "United States",
+      "World"
+    ],
+    "published_at": "2026-11-30",
+    "sources": [
+      {
+        "name": "Associated Press (via LaPresse)",
+        "url": "https://lapresse.us/world/2026/11/30/us-tsunami-warning-lifted-following-7-4-magnitude-earthquake-off-the-coast-of-alaska/"
+      },
+      {
+        "name": "China Daily Asia (Xinhua)",
+        "url": "https://www.chinadailyasia.com/hk/article/643446"
+      }
+    ]
   }
 ]

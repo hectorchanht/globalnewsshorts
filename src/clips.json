@@ -360,5 +360,24 @@
       "Europe",
       "World"
     ]
+  },
+  {
+    "slug": "alaska-7-4-earthquake-tsunami-warning-lifted",
+    "title": "Magnitude 7.4 Earthquake Strikes Alaska's Aleutian Islands; Tsunami Warning Lifted",
+    "hook": "A 7.4 quake under the sea put the Pacific alert network to the test — and the all-clear came within two hours.",
+    "description": "A magnitude 7.4 earthquake struck off Alaska's Aleutian Islands on Sunday evening, triggering a tsunami warning that was lifted within two hours after no tsunami was observed. Narrated summary by Global News Shorts, based on Associated Press and Xinhua reporting. File photo: downtown Anchorage, Alaska (AP, 2023).",
+    "src_file": "alaska_7_4_earthquake_tsunami_warning_lifted_gns.mp4",
+    "duration_s": 47,
+    "duration_iso": "PT47S",
+    "aspect": "9:16",
+    "upload_date": "2026-11-30",
+    "source": "Global News Shorts — based on Associated Press and Xinhua reporting. File photo: downtown Anchorage, Alaska (AP, 2023).",
+    "tags": [
+      "Alaska",
+      "Earthquake",
+      "Tsunami",
+      "United States",
+      "World"
+    ]
   }
 ]
