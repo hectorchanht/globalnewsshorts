@@ -379,5 +379,25 @@
       "United States",
       "World"
     ]
+  },
+  {
+    "slug": "kim-jong-un-first-state-visit-china-xi-beijing",
+    "title": "Kim Jong Un Meets Xi in Beijing on First State Visit to China",
+    "hook": "The first state visit by a North Korean leader in 44 years.",
+    "description": "North Korean leader Kim Jong Un arrived in Beijing for his first state visit to China, meeting President Xi Jinping at the Great Hall of the People. It is the first state visit by a North Korean leader since Kim Il Sung in 1982. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.",
+    "src_file": "kim_jong_un_first_state_visit_china_xi_beijing_gns.mp4",
+    "duration_s": 52,
+    "duration_iso": "PT52S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-01",
+    "source": "Global News Shorts — based on Associated Press and Reuters reporting",
+    "tags": [
+      "North Korea",
+      "Kim Jong Un",
+      "China",
+      "Xi Jinping",
+      "Asia",
+      "World"
+    ]
   }
 ]
