@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/uae-quits-sudan-peace-quad/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/estonia-closes-border-russia-sabotage-arson-plots/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/warren-buffett-dies-96-oracle-of-omaha/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kim-jong-un-first-state-visit-china-xi-beijing/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -159,6 +160,9 @@
 <url><loc>https://globalnewsshorts.com/tags/border/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/sabotage/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/nato/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/uae/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/quad/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ceasefire/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -484,6 +488,17 @@
 <video:title>Estonia Closes Its Border With Russia After Sabotage and Arson Blamed on Moscow</video:title>
 <video:description>Estonia closed all five road border crossings with Russia on Tuesday after sabotage attacks on defence companies its intelligence service blames on Moscow, including a November attempt to blow up drone maker Threod Systems. Narrated summary by Global News Shorts, based on Associated Press and Defense News reporting. Photo: Associated Press.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/estonia-closes-border-russia-sabotage-arson-plots.mp4</video:content_loc>
+<video:duration>56</video:duration>
+<video:publication_date>2026-12-02</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/uae-quits-sudan-peace-quad/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/uae-quits-sudan-peace-quad.jpg</video:thumbnail_loc>
+<video:title>UAE Quits Sudan Peace Quad, Leaving the Main Mediation Effort in Doubt</video:title>
+<video:description>The United Arab Emirates has withdrawn with immediate effect from the Quad, the four-country group leading efforts to end Sudan&#x27;s civil war, after its partners did not fully agree on an immediate ceasefire and a transition to civilian rule. Narrated summary by Global News Shorts, based on UAE Ministry of Foreign Affairs and Reuters reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/uae-quits-sudan-peace-quad.mp4</video:content_loc>
 <video:duration>56</video:duration>
 <video:publication_date>2026-12-02</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
