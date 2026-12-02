@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/warren-buffett-dies-96-oracle-of-omaha/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kim-jong-un-first-state-visit-china-xi-beijing/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-daytime-strike-kyiv-cherkasy-bridge/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/un-report-israel-war-crimes-lebanon/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -150,6 +151,9 @@
 <url><loc>https://globalnewsshorts.com/tags/united-nations/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/hezbollah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/war-crimes/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/warren-buffett/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/berkshire-hathaway/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/investing/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -455,6 +459,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/iran-says-three-tankers-hit-mines-strait-of-hormuz.mp4</video:content_loc>
 <video:duration>50</video:duration>
 <video:publication_date>2026-12-01</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/warren-buffett-dies-96-oracle-of-omaha/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/warren-buffett-dies-96-oracle-of-omaha.jpg</video:thumbnail_loc>
+<video:title>Warren Buffett, the &#x27;Oracle of Omaha,&#x27; Dies at 96</video:title>
+<video:description>Warren Buffett, the legendary investor known as the &#x27;Oracle of Omaha,&#x27; has died at 96, Berkshire Hathaway announced on Tuesday. He built Berkshire from a struggling textile maker into a conglomerate worth more than $1 trillion over six decades, and gave away more than $76 billion to charity. Greg Abel is chief executive and Howard Buffett is chairman. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Warren Buffett in Omaha in 2013. Photo: Reuters/Yonhap.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/warren-buffett-dies-96-oracle-of-omaha.mp4</video:content_loc>
+<video:duration>56</video:duration>
+<video:publication_date>2026-12-02</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
