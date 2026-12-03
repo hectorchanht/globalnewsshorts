@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/russian-strike-kyiv-shopping-mall-kills-four/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/uae-quits-sudan-peace-quad/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/estonia-closes-border-russia-sabotage-arson-plots/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/warren-buffett-dies-96-oracle-of-omaha/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -168,6 +169,7 @@
 <url><loc>https://globalnewsshorts.com/tags/senegal/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/migration/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/canary-islands/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/russia-ukraine-war/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -517,6 +519,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/mauritania-migrant-boat-disaster-224-dead.mp4</video:content_loc>
 <video:duration>56</video:duration>
 <video:publication_date>2026-12-02</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/russian-strike-kyiv-shopping-mall-kills-four/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/russian-strike-kyiv-shopping-mall-kills-four.jpg</video:thumbnail_loc>
+<video:title>Russian Strike on Kyiv Shopping Mall Kills Four in Third Day of Daytime Attacks</video:title>
+<video:description>A Russian strike on a shopping mall in Kyiv killed four people on Thursday, the third straight day of daytime attacks on the capital. A missile hit the roof of the Oasis mall in the northern Obolon district, setting it on fire. Twelve people were wounded at the mall and 23 across Kyiv. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Kyiv skyline. Photo: Sergey Galyonkin, CC BY-SA 2.0.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/russian-strike-kyiv-shopping-mall-kills-four.mp4</video:content_loc>
+<video:duration>52</video:duration>
+<video:publication_date>2026-12-03</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
