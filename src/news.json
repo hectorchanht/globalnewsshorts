@@ -928,5 +928,34 @@
         "url": "https://www.koreajoongangdaily.com/world/warren-buffett-berkshire-hathaway-ceo-and-billionaire-philanthropist-dies-at-96/13001195"
       }
     ]
+  },
+  {
+    "slug": "mauritania-migrant-boat-disaster-224-dead",
+    "title": "More Than 220 Migrants Die as Boat Capsizes Off Mauritania",
+    "summary": "At least 224 people have died after a boat carrying migrants from Senegal to Spain capsized off the coast of Mauritania, a Senegalese official told the BBC. Babacar Seck, an official in Bargny's mayor's office, said 395 people were on board the boat and only 171 survived. The vessel had departed from Bargny, a coastal town near Dakar, and capsized near the Mauritanian city of Nouadhibou. Earlier reports from Reuters put the death toll at more than 100 and warned it could still rise, while the International Organization for Migration said more than 100 people were feared dead.",
+    "why": "It is the latest in a series of deadly crossings on the Atlantic migration route to Spain's Canary Islands — the UN refugee agency says more than 8,200 migrants reached the islands in the first 12 days of November, roughly three times the number recorded during the whole of November last year.",
+    "categories": [
+      "Mauritania",
+      "Senegal",
+      "Migration",
+      "Canary Islands",
+      "Spain",
+      "World"
+    ],
+    "published_at": "2026-12-02",
+    "sources": [
+      {
+        "name": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://ktwb.com/2026/12/01/over-100-dead-in-sinking-of-migrant-boat-off-mauritanias-coast-sources-say/"
+      },
+      {
+        "name": "International Organization for Migration (via ReliefWeb)",
+        "url": "https://reliefweb.int/report/mauritania/more-100-feared-dead-shipwreck-coast-mauritania-iom-urges-stronger-cooperation"
+      }
+    ]
   }
 ]
