@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russian-strike-kyiv-shopping-mall-kills-four/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/denmark-signs-france-nuclear-deterrence-declaration/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/uae-quits-sudan-peace-quad/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/estonia-closes-border-russia-sabotage-arson-plots/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/warren-buffett-dies-96-oracle-of-omaha/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -170,6 +171,8 @@
 <url><loc>https://globalnewsshorts.com/tags/migration/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/canary-islands/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/russia-ukraine-war/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/denmark/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nuclear-deterrence/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -529,6 +532,17 @@
 <video:description>A Russian strike on a shopping mall in Kyiv killed four people on Thursday, the third straight day of daytime attacks on the capital. A missile hit the roof of the Oasis mall in the northern Obolon district, setting it on fire. Twelve people were wounded at the mall and 23 across Kyiv. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Kyiv skyline. Photo: Sergey Galyonkin, CC BY-SA 2.0.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/russian-strike-kyiv-shopping-mall-kills-four.mp4</video:content_loc>
 <video:duration>52</video:duration>
+<video:publication_date>2026-12-03</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/denmark-signs-france-nuclear-deterrence-declaration/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/denmark-signs-france-nuclear-deterrence-declaration.jpg</video:thumbnail_loc>
+<video:title>Denmark Signs On to France&#x27;s Nuclear Deterrence Plan as Europe Rethinks Its Defences</video:title>
+<video:description>Danish Prime Minister Mette Frederiksen met French President Emmanuel Macron in Paris on Thursday and signed a declaration of intent on nuclear deterrence, joining France&#x27;s push to extend its nuclear umbrella to European allies. About a dozen European allies have signed up to similar cooperation. Narrated summary by Global News Shorts, based on Reuters and Élysée reporting. Image: Élysée.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/denmark-signs-france-nuclear-deterrence-declaration.mp4</video:content_loc>
+<video:duration>56</video:duration>
 <video:publication_date>2026-12-03</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
