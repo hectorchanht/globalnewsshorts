@@ -1086,5 +1086,30 @@
         "url": "https://srnnews.com/venezuelan-opposition-leader-gonzalez-returning-home-from-spain/"
       }
     ]
+  },
+  {
+    "slug": "papua-riots-kill-62-thousands-displaced-indonesia",
+    "title": "Riots in Indonesia's Papua Kill at Least 62 as Thousands Flee Their Homes",
+    "summary": "At least 62 people have been killed and 69 injured in days of unrest across Indonesia's Papua region, police said on Friday, with more than 11,000 people displaced. The violence erupted after an arson attack on a Papuan student dormitory in Kendari, on Sulawesi island, killed one student on Tuesday — and false reports that many more students had died spread online. Mobs set fire to government buildings, shops and homes in several cities, with the worst toll in the highland town of Wamena, where 39 people were killed. The unrest followed demonstrations marking the December 1 anniversary of Papua's 1961 declaration of independence, and police say the situation is gradually coming under control after 1,900 extra officers were deployed.",
+    "why": "It is the deadliest unrest in Papua in years, in Indonesia's longest-running separatist conflict — and it shows how quickly a single attack, amplified by false reports online, can tip a tense anniversary into violence across an entire region.",
+    "categories": [
+      "Indonesia",
+      "Papua",
+      "Wamena",
+      "Riots",
+      "Asia",
+      "World"
+    ],
+    "published_at": "2026-12-04",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.reflector.com/news/national/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_3812c715-165a-5760-a066-9de044f4e684.html"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      }
+    ]
   }
 ]
