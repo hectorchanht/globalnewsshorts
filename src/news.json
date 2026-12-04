@@ -1111,5 +1111,30 @@
         "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
       }
     ]
+  },
+  {
+    "slug": "sarov-nuclear-centre-explosion-kills-five-russia",
+    "title": "Explosion at Russia's Main Nuclear Weapons Research Centre Kills Five",
+    "summary": "An explosion and fire killed five people at Russia's main nuclear weapons research centre in the closed city of Sarov, Russian authorities said on Friday. The blast happened on Thursday evening at the All-Russian Scientific Research Institute of Experimental Physics, in an experimental workshop making conventional munitions — not in a nuclear facility. Authorities blamed what they described as a self-detonation of a gunpowder charge, and said the fire was quickly put out with no radiation released. A government commission is investigating, and the Kremlin said it would offer assistance to the victims' families.",
+    "why": "Sarov is Russia's equivalent of Los Alamos — its main nuclear weapons research centre since 1946 — so any deadly incident there draws global attention, especially given the facility's secrecy and a similar fatal explosion in 2019 that also killed five of its staff.",
+    "categories": [
+      "Russia",
+      "Sarov",
+      "Nuclear",
+      "Explosion",
+      "Europe",
+      "World"
+    ],
+    "published_at": "2026-12-04",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/five-dead-in-explosion-fire-at-nuclear-arms-research-center-in-russia/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://ktwb.com/2026/12/04/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public/"
+      }
+    ]
   }
 ]

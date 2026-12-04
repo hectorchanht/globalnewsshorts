@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/edmundo-gonzalez-returns-venezuela-exile/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/papua-riots-kill-62-thousands-displaced-indonesia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/sarov-nuclear-centre-explosion-kills-five-russia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russian-strike-kyiv-shopping-mall-kills-four/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/denmark-signs-france-nuclear-deterrence-declaration/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/nepal-declares-3915-flood-missing-dead-toll-5366/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -189,6 +190,8 @@
 <url><loc>https://globalnewsshorts.com/tags/papua/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/wamena/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/riots/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/sarov/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nuclear/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -603,6 +606,17 @@
 <video:description>At least 62 people have been killed and 69 injured in days of unrest across Indonesia&#x27;s Papua region, police said on Friday, with more than 11,000 people displaced. The violence followed an arson attack on a Papuan student dormitory and false reports that many more students had died. Narrated summary by Global News Shorts, based on Associated Press and Al Jazeera reporting. File photo: Wamena, Papua, 2019 — Spasimir Pilev, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/papua-riots-kill-62-thousands-displaced-indonesia.mp4</video:content_loc>
 <video:duration>57</video:duration>
+<video:publication_date>2026-12-04</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/sarov-nuclear-centre-explosion-kills-five-russia/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/sarov-nuclear-centre-explosion-kills-five-russia.jpg</video:thumbnail_loc>
+<video:title>Explosion at Russia&#x27;s Main Nuclear Weapons Research Centre Kills Five</video:title>
+<video:description>An explosion and fire killed five people at Russia&#x27;s main nuclear weapons research centre in the closed city of Sarov, Russian authorities said on Friday. The blast struck a workshop making conventional munitions, not a nuclear facility, and officials say no radiation was released. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting. File photo: research equipment at the Russian Federal Nuclear Center, Sarov, 2009 — Rosatom State Atomic Energy Corporation via AP.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/sarov-nuclear-centre-explosion-kills-five-russia.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-04</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
