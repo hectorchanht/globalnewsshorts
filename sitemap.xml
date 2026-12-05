@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/militants-seize-hostages-reko-diq-mine-pakistan/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/tankers-attacked-off-fujairah-uae/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/edmundo-gonzalez-returns-venezuela-exile/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/papua-riots-kill-62-thousands-displaced-indonesia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/sarov-nuclear-centre-explosion-kills-five-russia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -203,6 +204,9 @@
 <url><loc>https://globalnewsshorts.com/tags/barrick/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/hostages/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/australia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/fujairah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/united-arab-emirates/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/india/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -650,6 +654,17 @@
 <video:description>Separatist militants attacked the Reko Diq copper and gold mine in Pakistan&#x27;s Balochistan province, killing five people and taking around 30 workers hostage, including at least two Australians. Security forces rescued about 950 people, but roughly two dozen hostages remain held as the rescue operation continues. Narrated summary by Global News Shorts, based on Associated Press and AFP reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/militants-seize-hostages-reko-diq-mine-pakistan.mp4</video:content_loc>
 <video:duration>52</video:duration>
+<video:publication_date>2026-12-05</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/tankers-attacked-off-fujairah-uae/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/tankers-attacked-off-fujairah-uae.jpg</video:thumbnail_loc>
+<video:title>Tankers Attacked off UAE&#x27;s Fujairah in Latest Wave of Gulf Shipping Strikes</video:title>
+<video:description>An unidentified projectile struck the Indian-flagged crude oil tanker MT Desh Viraat at the Fujairah anchorage in the UAE on Saturday, and all 33 Indian seafarers aboard are safe. It is the latest in a series of attacks on commercial shipping near the Strait of Hormuz, following a strike on Friday that injured crew members. No one has claimed responsibility. Narrated summary by Global News Shorts, based on Reuters, Marine Insight and The Hindu BusinessLine reporting. File photo: U.S. Navy ships transit the Strait of Hormuz in 2012. Photo: Alex R. Forster / U.S. Navy, public domain, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/tankers-attacked-off-fujairah-uae.mp4</video:content_loc>
+<video:duration>53</video:duration>
 <video:publication_date>2026-12-05</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
