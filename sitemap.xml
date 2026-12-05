@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/militants-seize-hostages-reko-diq-mine-pakistan/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/tankers-attacked-off-fujairah-uae/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/mi6-chief-600000-russian-troops-killed-ukraine/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/edmundo-gonzalez-returns-venezuela-exile/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/papua-riots-kill-62-thousands-displaced-indonesia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/sarov-nuclear-centre-explosion-kills-five-russia/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -207,6 +208,9 @@
 <url><loc>https://globalnewsshorts.com/tags/fujairah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/united-arab-emirates/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/india/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/mi6/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/blaise-metreweli/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/doha-forum/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -665,6 +669,17 @@
 <video:description>An unidentified projectile struck the Indian-flagged crude oil tanker MT Desh Viraat at the Fujairah anchorage in the UAE on Saturday, and all 33 Indian seafarers aboard are safe. It is the latest in a series of attacks on commercial shipping near the Strait of Hormuz, following a strike on Friday that injured crew members. No one has claimed responsibility. Narrated summary by Global News Shorts, based on Reuters, Marine Insight and The Hindu BusinessLine reporting. File photo: U.S. Navy ships transit the Strait of Hormuz in 2012. Photo: Alex R. Forster / U.S. Navy, public domain, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/tankers-attacked-off-fujairah-uae.mp4</video:content_loc>
 <video:duration>53</video:duration>
+<video:publication_date>2026-12-05</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/mi6-chief-600000-russian-troops-killed-ukraine/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/mi6-chief-600000-russian-troops-killed-ukraine.jpg</video:thumbnail_loc>
+<video:title>MI6 Chief Says Over 600,000 Russian Troops Killed in Ukraine</video:title>
+<video:description>MI6 chief Blaise Metreweli said on Saturday that more than 600,000 Russian troops have been killed in Ukraine since 2022, with total Russian casualties above 1.6 million. She told the Doha Forum that Russia captured just over 0.3 percent of Ukrainian territory this year. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/mi6-chief-600000-russian-troops-killed-ukraine.mp4</video:content_loc>
+<video:duration>49</video:duration>
 <video:publication_date>2026-12-05</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
