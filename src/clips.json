@@ -700,5 +700,26 @@
       "Europe",
       "World"
     ]
+  },
+  {
+    "slug": "militants-seize-hostages-reko-diq-mine-pakistan",
+    "title": "Militants Seize Hostages at Pakistan's Reko Diq Mine, Killing Five",
+    "hook": "Two dozen hostages still held at one of the world's biggest copper and gold mines.",
+    "description": "Separatist militants attacked the Reko Diq copper and gold mine in Pakistan's Balochistan province, killing five people and taking around 30 workers hostage, including at least two Australians. Security forces rescued about 950 people, but roughly two dozen hostages remain held as the rescue operation continues. Narrated summary by Global News Shorts, based on Associated Press and AFP reporting.",
+    "src_file": "militants_seize_hostages_reko_diq_mine_pakistan_gns.mp4",
+    "duration_s": 52,
+    "duration_iso": "PT52S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-05",
+    "source": "Global News Shorts — based on Associated Press and AFP reporting",
+    "tags": [
+      "Pakistan",
+      "Balochistan",
+      "Reko Diq",
+      "Barrick",
+      "Hostages",
+      "Australia",
+      "World"
+    ]
   }
 ]
