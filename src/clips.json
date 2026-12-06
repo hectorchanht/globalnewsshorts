@@ -802,5 +802,25 @@
       "United States",
       "World"
     ]
+  },
+  {
+    "slug": "israel-kills-hamas-military-chief-gaza-strike",
+    "title": "Israel Kills Hamas Military Chief in Gaza Airstrike",
+    "hook": "Hamas's military chief killed in Gaza — the third commander lost in just over a year.",
+    "description": "An Israeli airstrike early Sunday killed Hamas military chief Nafiz Sobaih in Gaza City, Israel and Hamas both said. The strike hit an apartment building before dawn, killing six people and wounding eight, hospital officials said. Sobaih had led Hamas's military wing for about six months. Narrated summary by Global News Shorts, based on Associated Press and Al Jazeera reporting.",
+    "src_file": "israel_kills_hamas_military_chief_gaza_strike_gns.mp4",
+    "duration_s": 55,
+    "duration_iso": "PT55S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-06",
+    "source": "Global News Shorts — based on Associated Press and Al Jazeera reporting",
+    "tags": [
+      "Gaza",
+      "Hamas",
+      "Israel",
+      "Nafiz Sobaih",
+      "Ceasefire",
+      "World"
+    ]
   }
 ]
