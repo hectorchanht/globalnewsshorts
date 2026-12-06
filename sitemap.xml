@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/china-shiyan-33-space-weapon-test/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/tianwen-2-samples-asteroid-kamooalewa/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/militants-seize-hostages-reko-diq-mine-pakistan/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/tankers-attacked-off-fujairah-uae/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -215,6 +216,8 @@
 <url><loc>https://globalnewsshorts.com/tags/tianwen-2/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kamo'oalewa/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/asteroid/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/shiyan-33/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/missile-defense/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -696,6 +699,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/tianwen-2-samples-asteroid-kamooalewa.mp4</video:content_loc>
 <video:duration>65</video:duration>
 <video:publication_date>2026-12-05</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/china-shiyan-33-space-weapon-test/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/china-shiyan-33-space-weapon-test.jpg</video:thumbnail_loc>
+<video:title>China Fired a Weapon From a Satellite at a Missile in First Known Space Test</video:title>
+<video:description>China attempted to shoot down a ground-launched missile with a projectile fired from its Shiyan-33 satellite in late October, in the first publicly known test of a space-based weapon. It is not known whether the projectile hit. The head of US Indo-Pacific Command publicly confirmed the test on December 5. Narrated summary by Global News Shorts, based on Reuters and The New York Times reporting. File photo: a Long March rocket lifts off from Jiuquan (Shenzhou 13, 2021). Photo: ForrestXYC, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/china-shiyan-33-space-weapon-test.mp4</video:content_loc>
+<video:duration>55</video:duration>
+<video:publication_date>2026-12-06</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
