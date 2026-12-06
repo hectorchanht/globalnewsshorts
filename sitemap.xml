@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-shiyan-33-space-weapon-test/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hamas-military-chief-gaza-strike/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/us-f-16-downed-incorrect-targeting-strait-of-hormuz/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/tianwen-2-samples-asteroid-kamooalewa/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/militants-seize-hostages-reko-diq-mine-pakistan/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/tankers-attacked-off-fujairah-uae/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -220,6 +221,8 @@
 <url><loc>https://globalnewsshorts.com/tags/shiyan-33/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/missile-defense/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/nafiz-sobaih/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/f-16/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/centcom/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -722,6 +725,17 @@
 <video:description>An Israeli airstrike early Sunday killed Hamas military chief Nafiz Sobaih in Gaza City, Israel and Hamas both said. The strike hit an apartment building before dawn, killing six people and wounding eight, hospital officials said. Sobaih had led Hamas&#x27;s military wing for about six months. Narrated summary by Global News Shorts, based on Associated Press and Al Jazeera reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/israel-kills-hamas-military-chief-gaza-strike.mp4</video:content_loc>
 <video:duration>55</video:duration>
+<video:publication_date>2026-12-06</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/us-f-16-downed-incorrect-targeting-strait-of-hormuz/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/us-f-16-downed-incorrect-targeting-strait-of-hormuz.jpg</video:thumbnail_loc>
+<video:title>U.S. F-16 Downed by &#x27;Incorrect Targeting&#x27; From Another U.S. Aircraft Near Strait of Hormuz</video:title>
+<video:description>U.S. Central Command said on Sunday that an Air Force F-16 that went down near the Strait of Hormuz on December 4 was brought down by incorrect targeting from another American aircraft. The pilot ejected safely and is in good condition, and a full investigation is under way. Narrated summary by Global News Shorts, based on Associated Press and Bloomberg reporting. File photo: a U.S. Air Force F-16 in flight (Aviano Air Base, 2020). Photo: Airman 1st Class Thomas Keisler, U.S. Air Force, public domain, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/us-f-16-downed-incorrect-targeting-strait-of-hormuz.mp4</video:content_loc>
+<video:duration>56</video:duration>
 <video:publication_date>2026-12-06</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

@@ -1321,5 +1321,30 @@
         "url": "https://stluciachronicle.com/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack/"
       }
     ]
+  },
+  {
+    "slug": "us-f-16-downed-incorrect-targeting-strait-of-hormuz",
+    "title": "U.S. F-16 Downed by 'Incorrect Targeting' From Another U.S. Aircraft Near Strait of Hormuz",
+    "summary": "U.S. Central Command said on Sunday that an Air Force F-16 that went down near the Strait of Hormuz on December 4 was brought down by 'incorrect targeting' by another American aircraft, and the pilot ejected safely and is in good condition. The incident followed Iranian Revolutionary Guard drone and missile threats against commercial shipping and U.S. forces in and around the strait, and a full investigation is still under way. The Pentagon said it will stop using the term 'friendly fire' and will call such incidents 'incorrect targeting' instead. U.S. forces also disabled a tanker in the Gulf of Oman on Sunday that was trying to breach the blockade of Iranian ports.",
+    "why": "The admission matters because the jet was first feared to have been shot down by Iran, which could have forced a wider U.S. response nine months into the Iran war — instead, the loss exposes the risks of the crowded, high-tempo U.S. military presence around the world's most important oil chokepoint.",
+    "categories": [
+      "F-16",
+      "Strait of Hormuz",
+      "Iran",
+      "United States",
+      "CENTCOM",
+      "World"
+    ],
+    "published_at": "2026-12-06",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.wcia.com/news/national/ap-us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/"
+      }
+    ]
   }
 ]
