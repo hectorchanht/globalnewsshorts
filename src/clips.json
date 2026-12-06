@@ -762,5 +762,25 @@
       "Doha Forum",
       "World"
     ]
+  },
+  {
+    "slug": "tianwen-2-samples-asteroid-kamooalewa",
+    "title": "China's Tianwen-2 Collects First Samples From Tiny Asteroid Kamo'oalewa",
+    "hook": "China just grabbed a piece of Earth's tiny travelling companion — the smallest body ever sampled.",
+    "description": "China's Tianwen-2 spacecraft has collected its first samples from Kamo'oalewa, a tiny asteroid that travels alongside Earth. The probe touched the surface on December 5, sweeping up material with brushes and high-velocity gas before lifting off again. The samples are due back on Earth by the end of 2027. Narrated summary by Global News Shorts, based on Xinhua and SpaceNews reporting. Image: CNSA.",
+    "src_file": "tianwen_2_samples_asteroid_kamooalewa_gns.mp4",
+    "duration_s": 65,
+    "duration_iso": "PT1M5S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-05",
+    "source": "Global News Shorts — based on Xinhua and SpaceNews reporting. Image: CNSA.",
+    "tags": [
+      "China",
+      "Tianwen-2",
+      "Kamo'oalewa",
+      "Asteroid",
+      "Space",
+      "World"
+    ]
   }
 ]

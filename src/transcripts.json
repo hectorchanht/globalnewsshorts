@@ -2580,5 +2580,62 @@
    "end": 55.04,
    "text": "figures, and Metroelli gave no estimate of Ukraine's losses."
   }
+ ],
+ "tianwen-2-samples-asteroid-kamooalewa": [
+  {
+   "start": 0.0,
+   "end": 4.8,
+   "text": "China's Tianwen II spacecraft has collected its first samples from an asteroid that travels"
+  },
+  {
+   "start": 4.8,
+   "end": 9.6,
+   "text": "alongside Earth. The China National Space Administration says the probe carried out"
+  },
+  {
+   "start": 9.6,
+   "end": 17.12,
+   "text": "its first sampling of asteroid 2016-03, also known as Kamo Alewa, on Saturday,"
+  },
+  {
+   "start": 17.12,
+   "end": 22.72,
+   "text": "December 5th. Hovering about 30 meters above the surface, the spacecraft used autonomous"
+  },
+  {
+   "start": 22.72,
+   "end": 28.88,
+   "text": "navigation to match the asteroid's spin, then descended and touched the sampling site at 1159"
+  },
+  {
+   "start": 28.88,
+   "end": 34.96,
+   "text": "Beijing time. A sampler fitted with brushes and high velocity gas swept up material before the probe"
+  },
+  {
+   "start": 34.96,
+   "end": 42.24,
+   "text": "lifted off again. Video confirmed the samples were acquired. Tianwen, two launched in May 2025,"
+  },
+  {
+   "start": 42.24,
+   "end": 49.04,
+   "text": "and reached the asteroid in July 2026. It is China's first asteroid sample return mission,"
+  },
+  {
+   "start": 49.04,
+   "end": 55.12,
+   "text": "and Kamaulewa is the smallest celestial body anyone has ever sampled. The spacecraft will keep"
+  },
+  {
+   "start": 55.12,
+   "end": 60.88,
+   "text": "sampling until April 2027, when it begins its journey home, with a capsule expected to"
+  },
+  {
+   "start": 60.88,
+   "end": 64.48,
+   "text": "bring the samples to Earth by the end of 2027."
+  }
  ]
 }
