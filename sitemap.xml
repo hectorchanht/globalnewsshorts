@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-forms-government-netanyahu-exit/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-drone-hits-riyadh-faisaliah-tower/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/nigeria-plateau-village-attacks-death-toll-98/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-shiyan-33-space-weapon-test/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hamas-military-chief-gaza-strike/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-f-16-downed-incorrect-targeting-strait-of-hormuz/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -232,6 +233,9 @@
 <url><loc>https://globalnewsshorts.com/tags/yashar/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/riyadh/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/faisaliah-tower/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nigeria/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/plateau-state/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/barkin-ladi/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -777,6 +781,17 @@
 <video:title>Houthi Drone Strikes Riyadh&#x27;s Landmark Faisaliah Tower, Fifth Tower Attack in a Month</video:title>
 <video:description>A drone struck Riyadh&#x27;s landmark Faisaliah Tower on Sunday evening, causing limited damage and no injuries — the fifth Houthi strike on an office tower in the Saudi capital since November. The Houthis claimed responsibility, calling it retaliation for a coalition strike on Sanaa. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/houthi-drone-hits-riyadh-faisaliah-tower.mp4</video:content_loc>
+<video:duration>55</video:duration>
+<video:publication_date>2026-12-07</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/nigeria-plateau-village-attacks-death-toll-98/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/nigeria-plateau-village-attacks-death-toll-98.jpg</video:thumbnail_loc>
+<video:title>Death Toll Rises to 98 in Coordinated Attacks on Villages in Nigeria&#x27;s Plateau State</video:title>
+<video:description>Gunmen carried out coordinated attacks on villages in Barkin Ladi, in Nigeria&#x27;s central Plateau State, killing at least 98 people, with 11 still missing and more than 1,000 homes destroyed. No group has claimed responsibility. Narrated summary by Global News Shorts, based on Associated Press, Reuters and Anadolu reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/nigeria-plateau-village-attacks-death-toll-98.mp4</video:content_loc>
 <video:duration>55</video:duration>
 <video:publication_date>2026-12-07</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
