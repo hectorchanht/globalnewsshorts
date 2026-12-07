@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-forms-government-netanyahu-exit/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/houthi-drone-hits-riyadh-faisaliah-tower/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-shiyan-33-space-weapon-test/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hamas-military-chief-gaza-strike/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-f-16-downed-incorrect-targeting-strait-of-hormuz/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -229,6 +230,8 @@
 <url><loc>https://globalnewsshorts.com/tags/benjamin-netanyahu/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/knesset/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/yashar/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/riyadh/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/faisaliah-tower/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -764,6 +767,17 @@
 <video:description>Former army chief Gadi Eisenkot says he has formed a government, setting up a Knesset confidence vote that could end Benjamin Netanyahu&#x27;s record-long tenure. His four-party bloc holds 47 of 120 seats, so he is betting on a minority government backed by Arab-led parties. Narrated summary by Global News Shorts, based on Reuters and Al Jazeera reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/eisenkot-forms-government-netanyahu-exit.mp4</video:content_loc>
 <video:duration>57</video:duration>
+<video:publication_date>2026-12-07</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/houthi-drone-hits-riyadh-faisaliah-tower/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/houthi-drone-hits-riyadh-faisaliah-tower.jpg</video:thumbnail_loc>
+<video:title>Houthi Drone Strikes Riyadh&#x27;s Landmark Faisaliah Tower, Fifth Tower Attack in a Month</video:title>
+<video:description>A drone struck Riyadh&#x27;s landmark Faisaliah Tower on Sunday evening, causing limited damage and no injuries — the fifth Houthi strike on an office tower in the Saudi capital since November. The Houthis claimed responsibility, calling it retaliation for a coalition strike on Sanaa. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/houthi-drone-hits-riyadh-faisaliah-tower.mp4</video:content_loc>
+<video:duration>55</video:duration>
 <video:publication_date>2026-12-07</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
