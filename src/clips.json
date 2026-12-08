@@ -921,5 +921,25 @@
       "Africa",
       "World"
     ]
+  },
+  {
+    "slug": "lg-energy-solution-cyberattack-halts-global-production",
+    "title": "Cyberattack Halts Production at All of LG Energy Solution's Battery Plants Worldwide",
+    "hook": "A cyberattack has frozen production at every battery plant run by the world's third-largest EV battery maker.",
+    "description": "LG Energy Solution suspended production at all 15 of its battery plants worldwide after detecting a cyberattack early on December 6, shutting its networks to stop the attack spreading. The world's third-largest EV battery maker supplies Toyota, Tesla, GM, Hyundai and VW. By late Monday in South Korea, 10 of the 15 plants had resumed. Narrated summary by Global News Shorts, based on BleepingComputer and Dow Jones reporting.",
+    "src_file": "lg_energy_solution_cyberattack_halts_global_production_gns.mp4",
+    "duration_s": 56,
+    "duration_iso": "PT56S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-07",
+    "source": "Global News Shorts — based on BleepingComputer and Dow Jones reporting",
+    "tags": [
+      "LG Energy Solution",
+      "Cyberattack",
+      "South Korea",
+      "Electric Vehicles",
+      "Technology",
+      "World"
+    ]
   }
 ]

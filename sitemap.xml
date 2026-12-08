@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/eisenkot-forms-government-netanyahu-exit/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-drone-hits-riyadh-faisaliah-tower/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/nigeria-plateau-village-attacks-death-toll-98/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/lg-energy-solution-cyberattack-halts-global-production/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-shiyan-33-space-weapon-test/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hamas-military-chief-gaza-strike/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-f-16-downed-incorrect-targeting-strait-of-hormuz/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -236,6 +237,11 @@
 <url><loc>https://globalnewsshorts.com/tags/nigeria/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/plateau-state/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/barkin-ladi/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/lg-energy-solution/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/cyberattack/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/south-korea/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/electric-vehicles/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/technology/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -793,6 +799,17 @@
 <video:description>Gunmen carried out coordinated attacks on villages in Barkin Ladi, in Nigeria&#x27;s central Plateau State, killing at least 98 people, with 11 still missing and more than 1,000 homes destroyed. No group has claimed responsibility. Narrated summary by Global News Shorts, based on Associated Press, Reuters and Anadolu reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/nigeria-plateau-village-attacks-death-toll-98.mp4</video:content_loc>
 <video:duration>55</video:duration>
+<video:publication_date>2026-12-07</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/lg-energy-solution-cyberattack-halts-global-production/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/lg-energy-solution-cyberattack-halts-global-production.jpg</video:thumbnail_loc>
+<video:title>Cyberattack Halts Production at All of LG Energy Solution&#x27;s Battery Plants Worldwide</video:title>
+<video:description>LG Energy Solution suspended production at all 15 of its battery plants worldwide after detecting a cyberattack early on December 6, shutting its networks to stop the attack spreading. The world&#x27;s third-largest EV battery maker supplies Toyota, Tesla, GM, Hyundai and VW. By late Monday in South Korea, 10 of the 15 plants had resumed. Narrated summary by Global News Shorts, based on BleepingComputer and Dow Jones reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/lg-energy-solution-cyberattack-halts-global-production.mp4</video:content_loc>
+<video:duration>56</video:duration>
 <video:publication_date>2026-12-07</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
