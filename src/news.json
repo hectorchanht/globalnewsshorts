@@ -1556,5 +1556,29 @@
         "url": "https://www.morningstar.com/news/dow-jones/202612071200/lg-energy-partly-resumes-production-after-cyberattack-2nd-update"
       }
     ]
+  },
+  {
+    "slug": "china-trade-surplus-record-1-16-trillion",
+    "title": "China's Trade Surplus Hits a Record $1.16 Trillion as Exports Stay Strong",
+    "summary": "China's trade surplus reached a record $1.16 trillion in the first 11 months of 2026, customs data released on Tuesday showed, putting the world's second-largest economy on track to surpass last year's record of about $1.19 trillion. Exports rose 30.2 percent in November from a year earlier, to $429.7 billion, while imports jumped 41.8 percent — their fastest rise in more than five years — leaving a November surplus of $117.5 billion. Strong overseas demand for high-tech goods, including semiconductors and electric vehicles, has powered the export boom even as demand at home stays weak.",
+    "why": "The record gap shows how central exports have become to China's growth — and why it risks renewed trade friction with its partners, with the US-China tariff truce due to expire in January and a meeting between Presidents Xi and Trump expected later this month.",
+    "categories": [
+      "China",
+      "Trade",
+      "Economy",
+      "Exports",
+      "World"
+    ],
+    "published_at": "2026-12-08",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.tbsnews.net/worldbiz/china/chinas-trade-surplus-hits-record-116t-exports-remain-strong-1626611"
+      },
+      {
+        "name": "Associated Press",
+        "url": "https://www.barchart.com/story/news/9178816/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar"
+      }
+    ]
   }
 ]
