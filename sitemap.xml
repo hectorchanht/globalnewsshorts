@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/thailand-airstrikes-cambodia-border-ceasefire-collapses/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-strike-riyadh-kingdom-tower-injures-13/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/afd-siegmund-elected-saxony-anhalt-premier/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/qatar-lng-carrier-umm-slal-struck-hormuz/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/pakistan-airstrikes-nimroz-afghanistan-retaliation/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afd-siegmund-saxony-anhalt-premier/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -263,6 +264,7 @@
 <url><loc>https://globalnewsshorts.com/tags/thailand/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/cambodia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/border-conflict/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/far-right/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -897,6 +899,17 @@
 <video:description>A projectile struck Riyadh&#x27;s Kingdom Tower in the early hours of Wednesday, injuring 13 people — seven Saudis and six foreign residents. The Houthis had warned people to evacuate the 99-storey landmark hours earlier, calling it a legitimate target. The Saudi-led coalition said it intercepted two ballistic missiles, and the tower&#x27;s owner said repairs begin tomorrow. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Kingdom Centre, Riyadh, October 2024. Photo: Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/houthi-strike-riyadh-kingdom-tower-injures-13.mp4</video:content_loc>
 <video:duration>52</video:duration>
+<video:publication_date>2026-12-09</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/afd-siegmund-elected-saxony-anhalt-premier/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/afd-siegmund-elected-saxony-anhalt-premier.jpg</video:thumbnail_loc>
+<video:title>Far-Right AfD Takes Power in a German State for the First Time Since World War II</video:title>
+<video:description>Lawmakers in Saxony-Anhalt have elected AfD politician Ulrich Siegmund as state premier — the first time the far right has led a German state government since World War II. He won 44 votes in the 83-seat parliament, with backing from at least five lawmakers outside his party. Narrated summary by Global News Shorts, based on Reuters and BBC reporting. File photo: Ulrich Siegmund campaigning in Magdeburg, July 2026. Photo: Roy Zuo, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/afd-siegmund-elected-saxony-anhalt-premier.mp4</video:content_loc>
+<video:duration>56</video:duration>
 <video:publication_date>2026-12-09</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
