@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/thailand-airstrikes-cambodia-border-ceasefire-collapses/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/houthi-strike-riyadh-kingdom-tower-injures-13/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/qatar-lng-carrier-umm-slal-struck-hormuz/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/pakistan-airstrikes-nimroz-afghanistan-retaliation/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afd-siegmund-saxony-anhalt-premier/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -885,6 +886,17 @@
 <video:description>Thailand launched airstrikes into Cambodia on Monday, December 8, after border fighting killed at least one Thai soldier and wounded eight, shattering a ceasefire signed only weeks earlier. Cambodia reported three civilians seriously injured, and more than 385,000 people are being evacuated from Thai border districts. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. Photo: Royal Thai Army handout via Reuters.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/thailand-airstrikes-cambodia-border-ceasefire-collapses.mp4</video:content_loc>
 <video:duration>56</video:duration>
+<video:publication_date>2026-12-09</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/houthi-strike-riyadh-kingdom-tower-injures-13/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/houthi-strike-riyadh-kingdom-tower-injures-13.jpg</video:thumbnail_loc>
+<video:title>Houthi Strike Damages Riyadh&#x27;s Kingdom Tower, Injuring 13</video:title>
+<video:description>A projectile struck Riyadh&#x27;s Kingdom Tower in the early hours of Wednesday, injuring 13 people — seven Saudis and six foreign residents. The Houthis had warned people to evacuate the 99-storey landmark hours earlier, calling it a legitimate target. The Saudi-led coalition said it intercepted two ballistic missiles, and the tower&#x27;s owner said repairs begin tomorrow. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Kingdom Centre, Riyadh, October 2024. Photo: Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/houthi-strike-riyadh-kingdom-tower-injures-13.mp4</video:content_loc>
+<video:duration>52</video:duration>
 <video:publication_date>2026-12-09</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
