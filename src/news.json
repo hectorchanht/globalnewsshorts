@@ -1654,5 +1654,31 @@
         "url": "https://theghanareport.com/far-right-takes-power-in-german-state-for-first-time-since-world-war-two/"
       }
     ]
+  },
+  {
+    "slug": "sumatra-floods-death-toll-883-rescuers-reach-cut-off-villages",
+    "title": "Sumatra Flood Death Toll Reaches 883 as Rescuers Reach Cut-Off Villages",
+    "summary": "Indonesia's disaster agency said on Saturday, December 6, that floods and landslides across the island of Sumatra have killed at least 883 people, with 520 still missing, as rescue teams slowly reach villages cut off for days. The disaster was triggered by Cyclone Senyar, a rare tropical storm that formed over the Malacca Strait and dumped extraordinary rain on Sumatra from November 22, striking hardest between November 25 and 27. About 3.3 million people have been affected and around 1.1 million displaced across Aceh, North Sumatra and West Sumatra; Aceh has recorded the highest toll, with 345 dead and 174 missing, followed by North Sumatra with 312 dead and West Sumatra with 226. Fresh flash floods struck Bener Meriah regency in Aceh early on Sunday, cutting roads and damaging homes and a mosque, and Aceh's governor has warned that people in villages rescuers have not yet reached face starvation.",
+    "why": "It is already one of the deadliest natural disasters Asia has seen in years, and the toll is still rising as rescuers reach cut-off areas — the same storm system has claimed more than 1,500 lives across the region, including at least 410 in Sri Lanka and 181 in Thailand — while the focus now is reaching isolated villages before hunger adds to the toll.",
+    "categories": [
+      "Indonesia",
+      "Sumatra",
+      "Floods",
+      "Cyclone Senyar",
+      "Asia",
+      "Disaster",
+      "World"
+    ],
+    "published_at": "2026-12-09",
+    "sources": [
+      {
+        "name": "Al Jazeera News",
+        "url": "https://www.aljazeera-news.com/news/sumatra-floods-death-toll-rises/"
+      },
+      {
+        "name": "Sona Times",
+        "url": "https://www.sonatimes.com/post/floods-and-landslides-in-indonesia-s-sumatra-kill-at-least-883-as-toll-keeps-rising"
+      }
+    ]
   }
 ]
