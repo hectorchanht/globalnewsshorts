@@ -1709,5 +1709,35 @@
         "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
       }
     ]
+  },
+  {
+    "slug": "south-korea-impeaches-chief-justice-jo-hee-de-first-time",
+    "title": "South Korea Impeaches Its Chief Justice for the First Time in Modern History",
+    "summary": "South Korea's parliament voted on Thursday to impeach Supreme Court Chief Justice Jo Hee-de, the first time a chief justice has been impeached in the country's modern history. The motion passed with 169 votes in favour and four against, backed by the ruling Democratic Party and four allied minor parties despite fierce opposition protests. Jo is suspended from his duties while the Constitutional Court decides whether to remove him, in a process that could take up to 180 days. The motion accuses him of failing to protect judicial authority during former President Yoon Suk Yeol's December 2024 martial law declaration and of irregularities in politically sensitive trials, allegations the opposition calls political retaliation and an attack on judicial independence.",
+    "why": "It puts South Korea's legislature and judiciary on an unprecedented constitutional collision course, two years after martial law threw the country into political turmoil.",
+    "categories": [
+      "South Korea",
+      "Jo Hee-de",
+      "Impeachment",
+      "Supreme Court",
+      "Martial Law",
+      "Asia",
+      "World"
+    ],
+    "published_at": "2026-12-10",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://krro.com/2026/12/10/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/"
+      },
+      {
+        "name": "Chosun Biz",
+        "url": "https://prod.chosunbiz.com/en/en-policy/2026/12/10/JCRPBJYCPBBYZDVUCSZAGRCT2Q/"
+      },
+      {
+        "name": "Aju Press",
+        "url": "https://m.ajupress.com/view/20261210172413076"
+      }
+    ]
   }
 ]
