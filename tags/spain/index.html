@@ -25,13 +25,7 @@
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
-.top .wrap{display:flex;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
-.brand img{width:34px;height:34px;border-radius:50%}
-nav.links{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
-nav.links a{text-decoration:none;color:var(--muted)}
-nav.links a:hover{color:var(--ink)}
+.dawn-header__brand img{border-radius:50%}
 .hero{padding:56px 0 36px;text-align:center}
 .hero .kicker{color:var(--accent);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0 10px}
@@ -49,10 +43,6 @@ nav.links a:hover{color:var(--ink)}
 .card h2{font-size:1.08rem;line-height:1.35;margin-bottom:6px}
 .card .hook{color:var(--muted);font-size:.9rem}
 .card .meta{color:var(--muted);font-size:.78rem;margin-top:10px}
-footer.site{border-top:1px solid #1f2745;padding:34px 0 46px;color:var(--muted);font-size:.88rem}
-footer.site .wrap{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-footer.site a{text-decoration:none}
-footer.site a:hover{color:var(--ink)}
 .clip{padding:34px 0 60px}
 .crumb{color:var(--muted);font-size:.85rem;margin-bottom:14px}
 .crumb a{color:var(--muted);text-decoration:none}
@@ -145,13 +135,42 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .player .plyr{border-radius:14px;overflow:hidden;--plyr-color-main:#e63946}
 .embedpage .plyr{border-radius:8px;overflow:hidden;--plyr-color-main:#e63946}
 </style>
+<!--dawn-chrome:style-->
+<style data-dawn-chrome="style" data-v="1">
+header.dawn-header[data-dawn-chrome],footer.dawn-footer[data-dawn-chrome]{box-sizing:border-box;display:block;position:relative;width:100%;max-width:none;min-height:0;margin:0;padding:14px var(--dawn-pad,20px);background:var(--dawn-bg,transparent);color:inherit;font:inherit;border:0;flex:none}
+header.dawn-header[data-dawn-chrome]{margin-bottom:var(--dawn-gap,0);border-bottom:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent))}
+header.dawn-header--fixed[data-dawn-chrome]{position:fixed;top:0;left:0;right:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+header.dawn-header--sticky[data-dawn-chrome]{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dawn-header__inner,.dawn-footer__inner{max-width:var(--dawn-max,1080px);margin:0 auto}
+.dawn-header__inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;min-height:44px}
+.dawn-header[data-dawn-chrome] .dawn-header__brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;color:inherit;font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.dawn-header__brand img{width:32px;height:32px;border-radius:8px;flex:none}
+.dawn-header__nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a{color:inherit;opacity:.75;font-weight:600;text-decoration:none;white-space:nowrap}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a:hover,.dawn-header[data-dawn-chrome] .dawn-header__nav a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-header__actions{display:flex;align-items:center;gap:8px}
+@media (max-width:640px){.dawn-header__nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}}
+footer.dawn-footer[data-dawn-chrome]{margin-top:48px;padding-top:26px;padding-bottom:40px;border-top:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent));font-size:.875rem;line-height:1.6}
+.dawn-footer__inner{display:flex;flex-direction:column;gap:10px}
+.dawn-footer[data-dawn-chrome] p{margin:0;color:inherit}
+.dawn-footer__links,.dawn-footer__fleet{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0}
+.dawn-footer[data-dawn-chrome] a{color:inherit;opacity:.75;text-decoration:none}
+.dawn-footer[data-dawn-chrome] a:hover,.dawn-footer[data-dawn-chrome] a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-footer[data-dawn-chrome] .dawn-footer__fleet a:first-child{font-weight:700;opacity:.9}
+.dawn-footer[data-dawn-chrome] .dawn-footer__legal{opacity:.6}
+</style>
+<!--/dawn-chrome:style-->
 </head>
 <body>
 
-<header class="top"><div class="wrap">
-<a class="brand" href="/"><img src="/logo.png" alt="Global News Shorts logo"><span>Global News Shorts</span></a>
-<nav class="links"><a href="/">Clips</a><a href="/news/">News</a><a href="/about/">About</a><a href="https://www.instagram.com/globalnewsshorts/" rel="noopener">Instagram</a></nav>
-</div></header>
+<!--dawn-chrome:header-->
+<header class="dawn-header dawn-header--sticky" data-dawn-chrome="header" style="--dawn-accent:#e63946;--dawn-max:1040px;--dawn-line:#1f2745;--dawn-bg:rgba(11,16,32,.92)">
+  <div class="dawn-header__inner">
+    <a class="dawn-header__brand" href="/" aria-label="Global News Shorts home"><img src="/logo.png" alt="" width="32" height="32"><span>Global News Shorts</span></a>
+    <nav class="dawn-header__nav" aria-label="Global News Shorts"><a href="/">Clips</a><a href="/news/">News</a><a href="/about/">About</a><a href="https://www.instagram.com/globalnewsshorts/" rel="noopener">Instagram</a></nav>
+  </div>
+</header>
+<!--/dawn-chrome:header-->
 
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Clips</a> / Spain</div>
@@ -594,10 +613,16 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 <p class="meta">2026-12-10</p></div></a></section>
 </main>
 
-<footer class="site"><div class="wrap">
-<span>© 2026 Global News Shorts — USA & world, in shorts.</span>
-<span><a href="/feed.xml">RSS</a> · <a href="/news/">News</a> · <a href="/tags/">Tags</a> · <a href="/about/">About</a> · Follow <a href="https://www.instagram.com/globalnewsshorts/" rel="noopener">@globalnewsshorts</a> on Instagram</span>
-</div></footer>
+<!--dawn-chrome:footer-->
+<footer class="dawn-footer" data-dawn-chrome="footer" style="--dawn-accent:#e63946;--dawn-max:1040px;--dawn-line:#1f2745;--dawn-bg:rgba(11,16,32,.92)">
+  <div class="dawn-footer__inner">
+    <p class="dawn-footer__product"><strong>Global News Shorts</strong> · USA &amp; world, in shorts · a Dawn Studio product</p>
+    <nav class="dawn-footer__links" aria-label="Global News Shorts"><a href="/feed.xml">RSS</a><a href="/news/">News</a><a href="/tags/">Tags</a><a href="/about/">About</a><a href="https://www.instagram.com/globalnewsshorts/" rel="noopener">Instagram · @globalnewsshorts</a></nav>
+    <nav class="dawn-footer__fleet" aria-label="Dawn Studio"><a href="https://dawnstudio.app/">Dawn Studio</a><a href="https://dawnstudio.app/apps">Apps</a><a href="https://dawnstudio.app/games">Games</a><a href="https://dawnstudio.app/open">Open Series</a><a href="https://dawnstudio.app/blog">Blog</a><a href="https://dawnstudio.app/changelog">Changelog</a><a href="https://dawnstudio.app/privacy">Privacy</a></nav>
+    <p class="dawn-footer__legal">© 2026 Dawn Studio · Built in the open by one human + AI</p>
+  </div>
+</footer>
+<!--/dawn-chrome:footer-->
 <script>
 function copyLink(btn,url){navigator.clipboard.writeText(url).then(()=>{const t=btn.querySelector('.t');const o=t.textContent;t.textContent='Copied!';setTimeout(()=>t.textContent=o,1500);});}
 function copyEmbed(btn){const ta=document.getElementById('embedcode');ta.select();navigator.clipboard.writeText(ta.value).then(()=>{const o=btn.textContent;btn.textContent='Copied!';setTimeout(()=>btn.textContent=o,1500);});}
