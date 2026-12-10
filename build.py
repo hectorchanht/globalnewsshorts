@@ -158,7 +158,13 @@ CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.dawn-header__brand img{border-radius:50%}
+header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
+.top .wrap{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+.brand img{width:34px;height:34px;border-radius:50%}
+nav.links{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--ink)}
 .hero{padding:56px 0 36px;text-align:center}
 .hero .kicker{color:var(--accent);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0 10px}
@@ -176,6 +182,10 @@ a{color:inherit}
 .card h2{font-size:1.08rem;line-height:1.35;margin-bottom:6px}
 .card .hook{color:var(--muted);font-size:.9rem}
 .card .meta{color:var(--muted);font-size:.78rem;margin-top:10px}
+footer.site{border-top:1px solid #1f2745;padding:34px 0 46px;color:var(--muted);font-size:.88rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+footer.site a{text-decoration:none}
+footer.site a:hover{color:var(--ink)}
 .clip{padding:34px 0 60px}
 .crumb{color:var(--muted);font-size:.85rem;margin-bottom:14px}
 .crumb a{color:var(--muted);text-decoration:none}
@@ -351,32 +361,23 @@ def head(title, desc, canonical, extra=""):
 <link rel="alternate" type="application/rss+xml" title="{BRAND} clips" href="/feed.xml">
 {extra}
 <style>{CSS}</style>
-{CHROME["style"]}
 </head>
 <body>
 """
 
 
-# The shared Dawn chrome (https://dawnstudio.app/lib/dawn-chrome/v1/dawn-chrome.mjs):
-# `node scripts/dawn-chrome.mjs sync` writes the regions into src/dawn-chrome.html from
-# dawn-chrome.json; every page carries them verbatim. Never a hand-rolled header/footer.
-def _chrome_regions(path=os.path.join(SRC, "dawn-chrome.html")):
-    src = open(path, encoding="utf-8").read()
-    out = {}
-    for n in ("style", "header", "footer"):
-        a, b = f"<!--dawn-chrome:{n}-->", f"<!--/dawn-chrome:{n}-->"
-        i, j = src.find(a), src.find(b)
-        if i < 0 or j < 0 or f'data-dawn-chrome="{n}"' not in src[i:j]:
-            raise SystemExit(f"src/dawn-chrome.html lacks the dawn-chrome:{n} region — run: node scripts/dawn-chrome.mjs sync")
-        out[n] = src[i:j + len(b)]
-    return out
+HEADER = f"""
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/logo.png" alt="Global News Shorts logo"><span>Global News Shorts</span></a>
+<nav class="links"><a href="/">Clips</a><a href="/news/">News</a><a href="/about/">About</a><a href="{IG}" rel="noopener">Instagram</a></nav>
+</div></header>
+"""
 
-
-CHROME = _chrome_regions()
-
-HEADER = "\n" + CHROME["header"] + "\n"
-
-FOOTER = "\n" + CHROME["footer"] + f"""
+FOOTER = f"""
+<footer class="site"><div class="wrap">
+<span>© {date.today().year} {BRAND} — {TAGLINE}.</span>
+<span><a href="/feed.xml">RSS</a> · <a href="/news/">News</a> · <a href="/tags/">Tags</a> · <a href="/about/">About</a> · Follow <a href="{IG}" rel="noopener">@globalnewsshorts</a> on Instagram</span>
+</div></footer>
 <script>
 function copyLink(btn,url){{navigator.clipboard.writeText(url).then(()=>{{const t=btn.querySelector('.t');const o=t.textContent;t.textContent='Copied!';setTimeout(()=>t.textContent=o,1500);}});}}
 function copyEmbed(btn){{const ta=document.getElementById('embedcode');ta.select();navigator.clipboard.writeText(ta.value).then(()=>{{const o=btn.textContent;btn.textContent='Copied!';setTimeout(()=>btn.textContent=o,1500);}});}}
