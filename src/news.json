@@ -1680,5 +1680,34 @@
         "url": "https://www.sonatimes.com/post/floods-and-landslides-in-indonesia-s-sumatra-kill-at-least-883-as-toll-keeps-rising"
       }
     ]
+  },
+  {
+    "slug": "fed-raises-rates-again-signals-more-hikes-2027",
+    "title": "Fed Raises Rates Again and Signals at Least Two More Hikes in 2027",
+    "summary": "The U.S. Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, December 9, lifting the target range to 4 percent to 4.25 percent in a unanimous 12-0 vote. The central bank said economic activity is expanding at a strong pace but inflation remains elevated, and its latest projections point to at least another half a percentage point of increases in 2027, with eight of 18 officials expecting a further quarter-point rise beyond that. The decision came despite repeated calls from President Donald Trump for lower borrowing costs.",
+    "why": "Because the Fed's benchmark rate shapes borrowing costs, the dollar and financial conditions far beyond the United States, a signal that tightening is not finished resets expectations for households, companies and governments worldwide in 2027.",
+    "categories": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Inflation",
+      "United States",
+      "Economy",
+      "World"
+    ],
+    "published_at": "2026-12-10",
+    "sources": [
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.businesstoday.com.my/2026/12/10/fed-raises-rates-again-signals-more-hikes-ahead-in-2027/"
+      },
+      {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+      }
+    ]
   }
 ]
