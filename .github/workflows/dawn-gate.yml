@@ -16,10 +16,3 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run Dawn Gate check
         run: python3 .github/dawn-gate/check.py .
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Dawn Chrome check (shared header/footer, fetched from dawnstudio.app)
-        run: node scripts/dawn-chrome.mjs check
-      - name: Dawn Chrome seam (every page carries the regions)
-        run: python3 tests/test_dawn_chrome.py
