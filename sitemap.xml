@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/japan-deploys-type-25-missiles-hokkaido-russia-china-protest/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/iran-hormuz-ban-ships-israeli-ports-24-months/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/fed-raises-rates-again-signals-more-hikes-2027/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-korea-impeaches-chief-justice-jo-hee-de-first-time/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -289,6 +290,7 @@
 <url><loc>https://globalnewsshorts.com/tags/missiles/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/serhii-sirchenko/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/car-bomb/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/persian-gulf-strait-authority/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1011,6 +1013,17 @@
 <video:description>A car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three others on Friday, in the first such attack targeting top security personnel in the capital since 2022. Ukraine opened a terrorism investigation and blamed Russia&#x27;s destabilisation campaign; Russia had not commented. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/kyiv-car-bomb-kills-general-sirchenko-four-dead.mp4</video:content_loc>
 <video:duration>55</video:duration>
+<video:publication_date>2026-12-11</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/iran-hormuz-ban-ships-israeli-ports-24-months/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/iran-hormuz-ban-ships-israeli-ports-24-months.jpg</video:thumbnail_loc>
+<video:title>Iran to Bar Ships That Call at Israeli Ports From Hormuz for 24 Months</video:title>
+<video:description>Iran&#x27;s Persian Gulf Strait Authority says ships calling at Israeli ports from January 1, 2027 will be barred from the Strait of Hormuz for up to 24 months, extending an existing ban on Israel-linked vessels. Analysts warn the move could escalate the conflict and raise maritime trade costs with Israel. Narrated summary by Global News Shorts, based on Al Jazeera and Seatrade Maritime reporting. File photo: Strait of Hormuz satellite image by the MODIS Land Rapid Response Team, NASA GSFC, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/iran-hormuz-ban-ships-israeli-ports-24-months.mp4</video:content_loc>
+<video:duration>50</video:duration>
 <video:publication_date>2026-12-11</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

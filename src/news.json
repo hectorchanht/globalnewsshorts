@@ -1841,5 +1841,35 @@
         "url": "https://www.tbsnews.net/world/four-killed-kyiv-car-blast-russian-strikes-hit-ukraine-power-grid-1630181"
       }
     ]
+  },
+  {
+    "slug": "iran-hormuz-ban-ships-israeli-ports-24-months",
+    "title": "Iran to Bar Ships That Call at Israeli Ports From Hormuz for 24 Months",
+    "summary": "Iran's Persian Gulf Strait Authority announced on Friday, December 11, that any ship calling at an Israeli port from January 1, 2027 will be barred from transiting the Strait of Hormuz for up to 24 months. The authority said vessels tied to Israel through origin, destination, ownership or chartering remain completely barred, extending an existing ban on Israel-linked ships to any vessel that stops at an Israeli port. The announcement comes as the US and Israel's war on Iran stretches into its tenth month with competing blockades in the strait, and neither the United States nor Israel had responded when Al Jazeera reported the measure.",
+    "why": "The strait once carried one-fifth of global oil and natural gas supplies, so a two-year ban tied to Israeli port calls could raise costs for maritime trade with Israel and deepen Iran's control over a critical global energy chokepoint.",
+    "categories": [
+      "Iran",
+      "Strait of Hormuz",
+      "Israel",
+      "Shipping",
+      "Oil",
+      "Persian Gulf Strait Authority",
+      "World"
+    ],
+    "published_at": "2026-12-11",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://bahamasspectator.com/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know/"
+      },
+      {
+        "name": "Seatrade Maritime",
+        "url": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports"
+      },
+      {
+        "name": "The Maritime Executive",
+        "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports"
+      }
+    ]
   }
 ]
