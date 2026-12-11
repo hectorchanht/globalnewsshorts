@@ -1764,5 +1764,29 @@
         "url": "https://aapnews.aap.com.au/news/israeli-mps-set-to-vote-on-eisenkot-government-proposal"
       }
     ]
+  },
+  {
+    "slug": "ukrainian-strike-taganrog-kills-14-drone-plant",
+    "title": "Ukrainian Strike on Russia's Taganrog Kills 14, Authorities Say",
+    "summary": "Fourteen people were killed in a Ukrainian strike on the southern Russian city of Taganrog on Wednesday, Rostov region Governor Yuri Slyusar said on Thursday, with nine people still unaccounted for and 69 hospitalised as rescue crews cleared rubble. Ukraine's military said its target was the Altant-Aero drone plant, which it said develops and produces combat drones. Russian authorities said private homes, commercial properties, vehicles, a college building and a workshop were damaged. Neither Reuters nor the BBC could independently verify the competing accounts.",
+    "why": "The attack is among the deadliest Ukrainian strikes inside Russia since the full-scale invasion began in 2022, showing how Kyiv's long-range strikes are reaching deeper into Russian territory even as casualty claims remain unverified.",
+    "categories": [
+      "Ukraine",
+      "Russia",
+      "Taganrog",
+      "Ukraine War",
+      "World"
+    ],
+    "published_at": "2026-12-10",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://kwsn.com/2026/12/10/death-toll-from-ukrainian-attack-on-russias-taganrog-rises-to-14-governor-says/"
+      },
+      {
+        "name": "BBC via Geneva Times",
+        "url": "https://thegenevatimes.ch/ukrainian-strike-on-russian-city-of-taganrog-kills-14-authorities-say/"
+      }
+    ]
   }
 ]

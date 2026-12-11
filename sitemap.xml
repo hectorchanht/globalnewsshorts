@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/fed-raises-rates-again-signals-more-hikes-2027/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-korea-impeaches-chief-justice-jo-hee-de-first-time/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/ukrainian-strike-taganrog-kills-14-drone-plant/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/thailand-airstrikes-cambodia-border-ceasefire-collapses/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthi-strike-riyadh-kingdom-tower-injures-13/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/afd-siegmund-elected-saxony-anhalt-premier/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -278,6 +279,8 @@
 <url><loc>https://globalnewsshorts.com/tags/impeachment/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/supreme-court/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/martial-law/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/taganrog/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ukraine-war/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -967,6 +970,17 @@
 <video:description>Gadi Eisenkot was sworn in as Israel&#x27;s prime minister after the Knesset approved his government 58 to 50, ending Benjamin Netanyahu&#x27;s latest term and sending him into opposition. Eisenkot leads a fragile minority coalition and has promised an inquiry into the October 7, 2023 failures. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting. Photo: AP, via Scripps News.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted.mp4</video:content_loc>
 <video:duration>54</video:duration>
+<video:publication_date>2026-12-10</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/ukrainian-strike-taganrog-kills-14-drone-plant/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/ukrainian-strike-taganrog-kills-14-drone-plant.jpg</video:thumbnail_loc>
+<video:title>Ukrainian Strike on Russia&#x27;s Taganrog Kills 14, Authorities Say</video:title>
+<video:description>Fourteen people were killed in a Ukrainian strike on Taganrog, Russian authorities said, with nine unaccounted for and 69 hospitalised. Ukraine said it targeted the Altant-Aero drone plant; neither account could be independently verified. Narrated summary by Global News Shorts, based on Reuters and BBC reporting. File photo: Port of Taganrog by MrPanyGoff, CC0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/ukrainian-strike-taganrog-kills-14-drone-plant.mp4</video:content_loc>
+<video:duration>48</video:duration>
 <video:publication_date>2026-12-10</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
