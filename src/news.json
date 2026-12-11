@@ -1815,5 +1815,31 @@
         "url": "http://www.chinaview.cn/20261211/07c405a0314f4663afc96d1175d0c185/c.html"
       }
     ]
+  },
+  {
+    "slug": "kyiv-car-bomb-kills-general-sirchenko-four-dead",
+    "title": "Car Bomb in Central Kyiv Kills Ukrainian General and Three Others",
+    "summary": "A car bomb in central Kyiv killed four people on Friday, December 11, including Brigadier General Serhii Sirchenko, deputy commander of Ukraine's Operational Command North, a law enforcement source said. The blast on Velyka Zhytomyrska Street around noon also killed Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and Serhii Ohiy, a former national guardsman, and injured one other person, according to Reuters reporting. Sirchenko, awarded the Hero of Ukraine honour in 2023, previously led the 11th Army Corps and commanded the 56th Separate Motorised Brigade when Russia began its full-scale invasion. Ukraine's Prosecutor General's Office opened a terrorism investigation, and the Security Service of Ukraine said the explosion was part of Russia's campaign to destabilise the country, while Russia had not commented on the attack.",
+    "why": "It is the first such attack targeting top security personnel in Kyiv since Russia launched its full-scale war in 2022, showing how the battlefield now extends into Ukraine's capital, far behind the front line.",
+    "categories": [
+      "Ukraine",
+      "Kyiv",
+      "Serhii Sirchenko",
+      "Car Bomb",
+      "Russia",
+      "Ukraine War",
+      "World"
+    ],
+    "published_at": "2026-12-11",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.military.com/car-bomb-in-central-kyiv-kills-4-including-a-senior-ukrainian-military-commander"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.tbsnews.net/world/four-killed-kyiv-car-blast-russian-strikes-hit-ukraine-power-grid-1630181"
+      }
+    ]
   }
 ]

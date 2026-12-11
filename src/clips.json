@@ -1205,5 +1205,26 @@
       "Asia",
       "World"
     ]
+  },
+  {
+    "slug": "kyiv-car-bomb-kills-general-sirchenko-four-dead",
+    "title": "Car Bomb in Central Kyiv Kills Ukrainian General and Three Others",
+    "hook": "A car bomb in central Kyiv killed a general — the first such attack in the capital since 2022.",
+    "description": "A car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three others on Friday, in the first such attack targeting top security personnel in the capital since 2022. Ukraine opened a terrorism investigation and blamed Russia's destabilisation campaign; Russia had not commented. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.",
+    "src_file": "kyiv_car_bomb_kills_general_sirchenko_four_dead_gns.mp4",
+    "duration_s": 55,
+    "duration_iso": "PT55S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-11",
+    "source": "Global News Shorts — based on Associated Press and Reuters reporting",
+    "tags": [
+      "Ukraine",
+      "Kyiv",
+      "Serhii Sirchenko",
+      "Car Bomb",
+      "Russia",
+      "Ukraine War",
+      "World"
+    ]
   }
 ]

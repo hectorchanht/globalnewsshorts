@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/japan-deploys-type-25-missiles-hokkaido-russia-china-protest/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/fed-raises-rates-again-signals-more-hikes-2027/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-korea-impeaches-chief-justice-jo-hee-de-first-time/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -286,6 +287,8 @@
 <url><loc>https://globalnewsshorts.com/tags/hokkaido/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/type-25/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/missiles/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/serhii-sirchenko/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/car-bomb/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -997,6 +1000,17 @@
 <video:description>Japan&#x27;s Type-25 Hyper Velocity Gliding Projectile system started operations at Camp Kamifurano in Hokkaido on Friday, its second site after Camp Fuji. Russia protested and warned of countermeasures, and China expressed great concern, while Tokyo says the missiles strengthen deterrence. Narrated summary by Global News Shorts, based on AFP and Xinhua reporting. File photo: a Type-25 launcher at Camp Fuji in March 2026. Photo: Japan Ministry of Defense / Japan Ground Self-Defense Force, CC BY 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/japan-deploys-type-25-missiles-hokkaido-russia-china-protest.mp4</video:content_loc>
 <video:duration>54</video:duration>
+<video:publication_date>2026-12-11</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/kyiv-car-bomb-kills-general-sirchenko-four-dead.jpg</video:thumbnail_loc>
+<video:title>Car Bomb in Central Kyiv Kills Ukrainian General and Three Others</video:title>
+<video:description>A car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three others on Friday, in the first such attack targeting top security personnel in the capital since 2022. Ukraine opened a terrorism investigation and blamed Russia&#x27;s destabilisation campaign; Russia had not commented. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/kyiv-car-bomb-kills-general-sirchenko-four-dead.mp4</video:content_loc>
+<video:duration>55</video:duration>
 <video:publication_date>2026-12-11</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
