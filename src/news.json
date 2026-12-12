@@ -1956,5 +1956,30 @@
         "url": "https://lapresse.us/world/2026/12/12/spain-puigdemont-has-arrived-in-barcelona-after-nine-years/"
       }
     ]
+  },
+  {
+    "slug": "north-korea-warns-japan-missile-sites-strategic-targets",
+    "title": "North Korea Warns Japan's Long-Range Missile Sites Will Become Strategic Targets",
+    "summary": "North Korea warned on Saturday, December 12, that Japanese military sites hosting long-range strike weapons would become major targets for its strategic weapons, state media KCNA reported. Senior Workers' Party official Kim Jong Sik said Japan's deployment a day earlier of the Type-25 hyper-velocity gliding projectile system in Hokkaido, a missile with a range of several hundred kilometres, showed its Self-Defence Forces shifting toward preemptive attack capabilities. Kim said North Korea would add the deployment locations to its strategic weapons' target coordinates and assign them a new mission, with the measures to be adopted at important meetings later this year. Japan deployed the system at its Kamifurano base in Hokkaido, the third location for ground-launched long-range missiles after Fuji and Kengun, as part of its counterstrike capability.",
+    "why": "The warning puts Japan's new long-range missile bases explicitly in North Korea's strategic target set, raising the stakes of Tokyo's counterstrike build-up for security across Northeast Asia.",
+    "categories": [
+      "North Korea",
+      "Japan",
+      "Hokkaido",
+      "Missiles",
+      "KCNA",
+      "World"
+    ],
+    "published_at": "2026-12-12",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://northlandnewsradio.com/2026/12/12/north-korea-warns-japans-missile-deployments-will-become-targets-for-its-strategic-weapons/"
+      },
+      {
+        "name": "ChosunBiz",
+        "url": "https://prod.chosunbiz.com/en/en-policy/2026/12/12/2FVX6LYNONAW3OCI2J3VVFNNTY/"
+      }
+    ]
   }
 ]
