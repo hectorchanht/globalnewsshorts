@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/serbia-baric-explosives-factory-blasts-kill-11-injure-1600/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/puigdemont-returns-spain-nine-year-exile-catalonia/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/japan-deploys-type-25-missiles-hokkaido-russia-china-protest/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-hormuz-ban-ships-israeli-ports-24-months/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -301,6 +302,10 @@
 <url><loc>https://globalnewsshorts.com/tags/belgrade/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/baric/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/prva-iskra/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/catalonia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/carles-puigdemont/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/barcelona/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/amnesty/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1056,6 +1061,17 @@
 <video:description>Explosions at the Prva Iskra factory in Baric, near Belgrade, killed at least 11 people, including a firefighter, and sent 1,642 people seeking medical help. The blasts damaged houses across the town, forced a full evacuation, and left 122 people in hospital. The cause is under investigation, with sabotage not ruled out. Narrated summary by Global News Shorts, based on Associated Press, Xinhua and Reuters reporting. File photo: aerial view of Baric and the explosives plant by the Sava River, 2015, by Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/serbia-baric-explosives-factory-blasts-kill-11-injure-1600.mp4</video:content_loc>
 <video:duration>53</video:duration>
+<video:publication_date>2026-12-12</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/puigdemont-returns-spain-nine-year-exile-catalonia/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/puigdemont-returns-spain-nine-year-exile-catalonia.jpg</video:thumbnail_loc>
+<video:title>Catalan Separatist Puigdemont Returns to Spain After Nine Years in Exile</video:title>
+<video:description>Carles Puigdemont returned to Barcelona on December 12 after nine years of exile in Belgium, after Spain&#x27;s Supreme Court applied an amnesty law and shelved the remaining criminal case against him. He promised a new independence drive, even as support for secession has ebbed and right-wing parties prepare to govern in Madrid. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/puigdemont-returns-spain-nine-year-exile-catalonia.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-12</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
