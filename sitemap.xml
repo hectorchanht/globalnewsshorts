@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/japan-deploys-type-25-missiles-hokkaido-russia-china-protest/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-hormuz-ban-ships-israeli-ports-24-months/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/russia-ukraine-holiday-ceasefires-prisoner-exchange-3404/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/fed-raises-rates-again-signals-more-hikes-2027/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-korea-impeaches-chief-justice-jo-hee-de-first-time/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -291,6 +292,10 @@
 <url><loc>https://globalnewsshorts.com/tags/serhii-sirchenko/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/car-bomb/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/persian-gulf-strait-authority/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/prisoner-exchange/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/donald-trump/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/vladimir-putin/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/volodymyr-zelenskyy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1024,6 +1029,17 @@
 <video:description>Iran&#x27;s Persian Gulf Strait Authority says ships calling at Israeli ports from January 1, 2027 will be barred from the Strait of Hormuz for up to 24 months, extending an existing ban on Israel-linked vessels. Analysts warn the move could escalate the conflict and raise maritime trade costs with Israel. Narrated summary by Global News Shorts, based on Al Jazeera and Seatrade Maritime reporting. File photo: Strait of Hormuz satellite image by the MODIS Land Rapid Response Team, NASA GSFC, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/iran-hormuz-ban-ships-israeli-ports-24-months.mp4</video:content_loc>
 <video:duration>50</video:duration>
+<video:publication_date>2026-12-11</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/russia-ukraine-holiday-ceasefires-prisoner-exchange-3404/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/russia-ukraine-holiday-ceasefires-prisoner-exchange-3404.jpg</video:thumbnail_loc>
+<video:title>Russia and Ukraine Back Holiday Ceasefires and a 3,404-Prisoner Exchange</video:title>
+<video:description>Trump said Russia agreed to Ukraine ceasefires from December 31 to January 2 and January 6 to 8, Moscow confirmed, and Ukraine said it supports the holiday truce, with December 24 to 26 under discussion. A 3,404-prisoner exchange was also finalized. Narrated summary by Global News Shorts, based on Reuters, Al Jazeera and CNN reporting. File photo: Saint Sophia Cathedral, Kyiv, by Rbrechko, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/russia-ukraine-holiday-ceasefires-prisoner-exchange-3404.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-11</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
