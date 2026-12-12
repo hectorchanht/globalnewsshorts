@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/serbia-baric-explosives-factory-blasts-kill-11-injure-1600/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/japan-deploys-type-25-missiles-hokkaido-russia-china-protest/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/kyiv-car-bomb-kills-general-sirchenko-four-dead/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-hormuz-ban-ships-israeli-ports-24-months/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -296,6 +297,10 @@
 <url><loc>https://globalnewsshorts.com/tags/donald-trump/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/vladimir-putin/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/volodymyr-zelenskyy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/serbia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/belgrade/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/baric/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/prva-iskra/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1041,6 +1046,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/russia-ukraine-holiday-ceasefires-prisoner-exchange-3404.mp4</video:content_loc>
 <video:duration>51</video:duration>
 <video:publication_date>2026-12-11</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/serbia-baric-explosives-factory-blasts-kill-11-injure-1600/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/serbia-baric-explosives-factory-blasts-kill-11-injure-1600.jpg</video:thumbnail_loc>
+<video:title>Explosions at Serbian Explosives Factory Kill at Least 11 and Injure More Than 1,600</video:title>
+<video:description>Explosions at the Prva Iskra factory in Baric, near Belgrade, killed at least 11 people, including a firefighter, and sent 1,642 people seeking medical help. The blasts damaged houses across the town, forced a full evacuation, and left 122 people in hospital. The cause is under investigation, with sabotage not ruled out. Narrated summary by Global News Shorts, based on Associated Press, Xinhua and Reuters reporting. File photo: aerial view of Baric and the explosives plant by the Sava River, 2015, by Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/serbia-baric-explosives-factory-blasts-kill-11-injure-1600.mp4</video:content_loc>
+<video:duration>53</video:duration>
+<video:publication_date>2026-12-12</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>

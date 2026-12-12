@@ -1902,5 +1902,34 @@
         "url": "https://live-keyt.pantheonsite.io/politics/cnn-us-politics/2026/12/11/trump-says-putin-has-agreed-to-two-temporary-ceasefires-in-ukraine-war-over-the-holidays/"
       }
     ]
+  },
+  {
+    "slug": "serbia-baric-explosives-factory-blasts-kill-11-injure-1600",
+    "title": "Explosions at Serbian Explosives Factory Kill at Least 11 and Injure More Than 1,600",
+    "summary": "A series of powerful blasts at the Prva Iskra explosives factory in Baric, about 29 kilometres from Belgrade, killed at least 11 people, including a firefighter, early on Saturday, December 12, and 1,642 people sought medical help for injuries, Serbian officials said. Health authorities said 122 people remained in hospital, including 41 children, one of them in intensive care, while the explosions ripped through houses and forced the evacuation of the entire town. The first blast reportedly occurred in an automated explosives-drying building and triggered a chain reaction; the cause is under investigation, and the defence minister said sabotage has not been ruled out.",
+    "why": "The scale of the casualties and damage puts the safety of defence-industry plants beside residential areas under intense scrutiny, and whether investigators find an accident or sabotage will shape Serbia's response during a sensitive political transition.",
+    "categories": [
+      "Serbia",
+      "Belgrade",
+      "Baric",
+      "Explosion",
+      "Prva Iskra",
+      "World"
+    ],
+    "published_at": "2026-12-12",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.guardonline.com/news/national/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1-600/article_853cd57a-e6cc-5eb3-8841-cadc496ac5bf.html"
+      },
+      {
+        "name": "Xinhua",
+        "url": "http://www.chinaview.cn/20261212/6550f84a1346449bb751aa16678b8be0/c.html"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://q106fm.com/2026/12/12/powerful-explosions-rip-through-industrial-area-in-serbia/"
+      }
+    ]
   }
 ]
