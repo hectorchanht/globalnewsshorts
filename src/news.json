@@ -2007,5 +2007,35 @@
         "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
       }
     ]
+  },
+  {
+    "slug": "xi-jinping-heads-miami-g20-trump-dinner-trade-truce",
+    "title": "Xi Jinping Heads to Miami G20 as Trump Dinner Puts Trade Truce on Table",
+    "summary": "Chinese President Xi Jinping left Beijing on Sunday, December 13, for the 21st G20 Summit in Miami at the invitation of US President Donald Trump, China's Foreign Ministry said, accompanied by Cai Qi, Foreign Minister Wang Yi and Vice Premier He Lifeng. Xi will be in the United States from December 13 to 16 and will deliver a speech setting out China's positions and proposals on promoting economic growth and prosperity, Reuters reported, with the leaders' summit taking place on Monday and Tuesday at Trump National Doral Miami. The White House said Trump will host Xi for a small bilateral dinner on Tuesday night, their fourth meeting this year, where they are expected to discuss extending the US-China trade truce that expires on January 10.",
+    "why": "The dinner puts the world's two largest economies face to face weeks before their trade truce expires, with rare earths in supply chains also on the agenda.",
+    "categories": [
+      "China",
+      "United States",
+      "G20",
+      "Xi Jinping",
+      "Donald Trump",
+      "Trade",
+      "World"
+    ],
+    "published_at": "2026-12-13",
+    "sources": [
+      {
+        "name": "China Ministry of Foreign Affairs",
+        "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261213_12078901.html"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://wncy.com/2026/12/11/chinas-xi-will-attend-g20-summit-in-miami-from-december-13-to-16-beijing-says/"
+      },
+      {
+        "name": "Reuters — White House dinner report",
+        "url": "https://spillrphl.com/trump-to-host-xi-for-dinner-as-g20-wraps-with-us-china-trade-truce-on-the-table/"
+      }
+    ]
   }
 ]
