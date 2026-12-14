@@ -2117,5 +2117,32 @@
         "url": "https://d33fn5lypxzr2z.cloudfront.net/news/live/cq0l3r6kw1kwt"
       }
     ]
+  },
+  {
+    "slug": "iran-claims-drone-attack-kuwait-ali-al-salem-air-base",
+    "title": "Iran Claims Drone Attack on US-Used Air Base in Kuwait",
+    "summary": "Kuwait came under drone attack early on Monday, with Iran claiming the attack and saying it targeted Ali Al Salem Air Base, a Kuwaiti base used by the US military, the Associated Press and Reuters reported. Iran's Revolutionary Guard, cited by state news agency IRNA, said the target was a radio command-and-control centre for American drones, while Kuwait's army said its air defences were responding to hostile drone threats without giving further details. Kuwait's Foreign Ministry condemned the attack as a violation of its sovereignty and a dangerous escalation threatening regional security. Tehran said the strike followed a reported US airstrike late on Sunday on a telecommunications tower on Hengam Island in the Strait of Hormuz, which the Guard called unsuccessful.",
+    "why": "It is the first reported Iranian attack on Kuwait in weeks, widening the regional war again just as efforts to reach a deal to end it have made no progress.",
+    "categories": [
+      "Iran",
+      "Kuwait",
+      "Ali Al Salem",
+      "Drone Attack",
+      "United States",
+      "Strait of Hormuz",
+      "Middle East",
+      "World"
+    ],
+    "published_at": "2026-12-14",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://www.wcia.com/news/national/ap-iran-claims-a-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://wtbx.com/2026/12/13/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/"
+      }
+    ]
   }
 ]
