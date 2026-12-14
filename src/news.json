@@ -2090,5 +2090,32 @@
         "url": "https://www.wol.com/2026/12/13/iran-claims-three-oil-tankers-hit-mines-and-caught-fire-in-hormuz/"
       }
     ]
+  },
+  {
+    "slug": "gansu-earthquake-kills-39-huining-41-trapped",
+    "title": "Earthquake in Northwest China Kills at Least 39, Trapping Dozens",
+    "summary": "A magnitude 5.8 earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13 a.m. local time on Monday at a depth of 10 kilometres, Chinese authorities said. State media reported at least 39 people killed — 37 in Gansu and two in Xiji county in neighbouring Ningxia — with 88 injured and 41 people trapped in collapsed houses. More than 1,000 rescue and emergency medical personnel were mobilised, but snow, icy roads and rural roads blocked by collapses and landslides were complicating the search, Reuters and the BBC reported. President Xi Jinping, in Miami for the G20 summit, ordered all-out rescue efforts, state media said.",
+    "why": "With 41 people still trapped in freezing, snow-covered conditions, the toll could rise as rescuers reach outlying villages in one of China's most earthquake-prone regions.",
+    "categories": [
+      "China",
+      "Gansu",
+      "Earthquake",
+      "Huining",
+      "Ningxia",
+      "Rescue",
+      "Asia",
+      "World"
+    ],
+    "published_at": "2026-12-13",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://kwsn.com/2026/12/13/earthquake-in-northwest-china-kills-39-trapping-dozens/"
+      },
+      {
+        "name": "BBC News",
+        "url": "https://d33fn5lypxzr2z.cloudfront.net/news/live/cq0l3r6kw1kwt"
+      }
+    ]
   }
 ]
