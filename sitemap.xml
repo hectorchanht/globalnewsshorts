@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-claims-drone-attack-kuwait-ali-al-salem-air-base/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-approves-state-inquiry-october-7-failures/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/uk-almost-certain-russia-fsb-energy-cyberattack-june/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/xi-jinping-heads-miami-g20-trump-dinner-trade-truce/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/pope-leo-xiv-names-first-seven-cardinals/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-says-five-tankers-hit-hormuz-mines-us-denies/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -333,6 +334,11 @@
 <url><loc>https://globalnewsshorts.com/tags/drone-attack/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/october-7/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/state-inquiry/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/united-kingdom/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/fsb/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/energy-security/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/andy-burnham/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/sanctions/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1187,6 +1193,17 @@
 <video:description>Israel&#x27;s new government unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas&#x27;s October 7, 2023 attack. The five-member panel will examine about a decade before the attack and aims to report within two years. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/israel-approves-state-inquiry-october-7-failures.mp4</video:content_loc>
 <video:duration>56</video:duration>
+<video:publication_date>2026-12-14</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/uk-almost-certain-russia-fsb-energy-cyberattack-june/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/uk-almost-certain-russia-fsb-energy-cyberattack-june.jpg</video:thumbnail_loc>
+<video:title>UK &#x27;Almost Certain&#x27; Russia&#x27;s FSB Attacked Its Energy Sector in June</video:title>
+<video:description>Britain is &quot;almost certain&quot; Russia&#x27;s FSB launched a cyberattack on the UK energy sector in June, Prime Minister Andy Burnham said Monday. The attack had limited impact and did not threaten supply, and Britain sanctioned the FSB&#x27;s Centre 16 unit. The Kremlin dismissed the allegations as groundless. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Prime Minister Andy Burnham official portrait by Alecsandra Dragoi / No 10 Downing Street, Open Government Licence v3.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/uk-almost-certain-russia-fsb-energy-cyberattack-june.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-14</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

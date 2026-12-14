@@ -2172,5 +2172,33 @@
     "summary": "Israel's new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas's October 7, 2023 attack, the Associated Press and Reuters reported. The five-member commission, to be appointed in consultation with the head of Israel's Supreme Court, will examine about a decade leading up to the attack, including Prime Minister Gadi Eisenkot's years as military chief of staff, and aims to publish its results within two years. Former Prime Minister Benjamin Netanyahu, who had refused to launch an inquiry while in office, dismissed the commission as a political whitewash. The October 7 attack killed about 1,200 people and saw 251 others taken hostage to Gaza.",
     "title": "Israel Approves State Inquiry Into October 7 Failures",
     "why": "It opens the first independent reckoning with the failures behind the deadliest day in Israel's history, more than three years after victims' families began demanding one."
+  },
+  {
+    "slug": "uk-almost-certain-russia-fsb-energy-cyberattack-june",
+    "title": "UK 'Almost Certain' Russia's FSB Attacked Its Energy Sector in June",
+    "summary": "Britain is \"almost certain\" Russia's FSB security service launched a cyberattack on the UK energy sector in June, Prime Minister Andy Burnham said on Monday, Reuters and the Associated Press reported. Burnham called it the first Russian state-inspired attack on British energy infrastructure, but said it had only a limited impact and did not threaten energy supply. Britain imposed sanctions on the FSB's Centre 16 unit, which it says also carried out an offensive cyber operation against Poland's energy grid in December 2025. The Kremlin dismissed the allegations as groundless.",
+    "why": "It is the first time Britain has publicly blamed Russia for a state-inspired attack on its energy infrastructure, widening the hybrid-warfare confrontation between Moscow and Europe beyond Ukraine's borders.",
+    "categories": [
+      "United Kingdom",
+      "Russia",
+      "FSB",
+      "Cyberattack",
+      "Energy Security",
+      "Andy Burnham",
+      "Sanctions",
+      "Europe",
+      "World"
+    ],
+    "published_at": "2026-12-14",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.sowetan.co.za/news/world/2026-12-14-uk-almost-certain-russia-behind-energy-cyberattack-says-burnham/"
+      },
+      {
+        "name": "Associated Press",
+        "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
+      }
+    ]
   }
 ]
