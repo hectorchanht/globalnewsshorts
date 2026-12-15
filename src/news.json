@@ -2200,5 +2200,34 @@
         "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
       }
     ]
+  },
+  {
+    "slug": "us-india-interim-trade-deal-500-billion-g20",
+    "title": "US and India Announce Interim Trade Deal Aiming for $500 Billion in Annual Trade by 2030",
+    "summary": "The United States and India announced on Monday, on the sidelines of the G20 Leaders' Summit in Miami, the substantial conclusion of negotiations on an interim bilateral trade agreement, after nearly two years of talks. President Donald Trump said the deal was worth at least $500 billion, including Indian purchases of new Boeing aircraft, while India's government said it aims to more than double annual bilateral trade to $500 billion by 2030. India intends to buy $500 billion of US products over the next five years — including energy, aircraft and engines, graphics processing units, data centre equipment and coking coal — subject to availability, technical feasibility and commercial terms, and the deal protects sensitive Indian farm products such as dairy, meat, poultry, corn, ethanol and genetically modified foods. Final tariff rates for Indian goods were not announced, and the agreement will take effect only after both countries sign the final text and complete their domestic legal procedures.",
+    "why": "The pact could put ties between the world's two largest democracies back on track after months of tension over shifting US tariffs on Indian goods, and it sets the scale of one of the biggest bilateral trade relationships for the rest of the decade.",
+    "categories": [
+      "United States",
+      "India",
+      "Trade",
+      "G20",
+      "Tariffs",
+      "World"
+    ],
+    "published_at": "2026-12-14",
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/14/trump-says-he-will-sign-trade-deal-with-india-after-months-of-negotiations/1562659/?refer-section=business"
+      },
+      {
+        "name": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/economy/trump-modi-announce-conclusion-of-india-us-interim-trade-pact-negotiations/article71815698.ece"
+      },
+      {
+        "name": "U.S. Embassy in India",
+        "url": "https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations/"
+      }
+    ]
   }
 ]
