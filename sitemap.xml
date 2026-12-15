@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/putin-tells-g20-ukraine-war-not-invasion-europe-pushback/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/russia-ukraine-largest-prisoner-swap-500-each-belarus/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/iran-claims-drone-attack-kuwait-ali-al-salem-air-base/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-approves-state-inquiry-october-7-failures/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/uk-almost-certain-russia-fsb-energy-cyberattack-june/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -342,6 +343,8 @@
 <url><loc>https://globalnewsshorts.com/tags/andy-burnham/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/sanctions/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/tariffs/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/prisoner-swap/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/belarus/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1229,6 +1232,17 @@
 <video:description>Vladimir Putin told the G20 summit in Miami by video link that Russia&#x27;s war in Ukraine is not an invasion, framing it as self-determination and setting legitimacy conditions for a settlement. European leaders pushed back, saying he alone could end the killing and urging a lasting ceasefire, while President Trump said it takes two to tango. Narrated summary by Global News Shorts, based on Associated Press and France 24 reporting.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/putin-tells-g20-ukraine-war-not-invasion-europe-pushback.mp4</video:content_loc>
 <video:duration>47</video:duration>
+<video:publication_date>2026-12-15</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/russia-ukraine-largest-prisoner-swap-500-each-belarus/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/russia-ukraine-largest-prisoner-swap-500-each-belarus.jpg</video:thumbnail_loc>
+<video:title>Russia and Ukraine Begin Largest Prisoner Swap of the War, Freeing 500 Each</video:title>
+<video:description>Russia and Ukraine exchanged 500 prisoners each on Tuesday at the Ukraine-Belarus border, the first wave of the largest swap of the war. Some returnees were seriously ill or severely wounded, or held since 2022. The full plan would bring home 3,404 people, 1,702 from each side. Narrated summary by Global News Shorts, based on Reuters and CNN reporting. File photo: Ukrainian soldiers released in a January 2024 exchange, by the State Border Guard Service of Ukraine, CC BY 4.0, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/russia-ukraine-largest-prisoner-swap-500-each-belarus.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-15</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
