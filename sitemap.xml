@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/g20-doral-declaration-omits-climate-ukraine-brazil-refuses/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/india-eu-sign-free-trade-agreement-mother-of-all-deals/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/putin-tells-g20-ukraine-war-not-invasion-europe-pushback/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-ukraine-largest-prisoner-swap-500-each-belarus/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/venezuela-frees-140-prisoners-rodriguez-pardons-1000/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -358,6 +359,8 @@
 <url><loc>https://globalnewsshorts.com/tags/el-salvador/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/climate-change/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/south-africa/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ursula-von-der-leyen/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/brussels/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1289,6 +1292,17 @@
 <video:description>The G20&#x27;s Doral Declaration, published December 15, focuses on deregulation, energy abundance, trade and artificial intelligence, but names neither climate change nor Ukraine. Brazil refused to endorse it, calling it entirely silent on climate change and the energy transition, and objected to forced-labour wording it says legitimizes unilateral tariffs. Narrated summary by Global News Shorts, based on The White House, Brazil Ministry of Foreign Affairs and Xinhua reporting. File photo: G20 leaders at the 2017 Hamburg summit, Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/g20-doral-declaration-omits-climate-ukraine-brazil-refuses.mp4</video:content_loc>
 <video:duration>58</video:duration>
+<video:publication_date>2026-12-16</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/india-eu-sign-free-trade-agreement-mother-of-all-deals/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/india-eu-sign-free-trade-agreement-mother-of-all-deals.jpg</video:thumbnail_loc>
+<video:title>India and EU Sign &#x27;Mother of All Deals&#x27; Free Trade Agreement in Brussels</video:title>
+<video:description>India and the European Union signed a landmark free trade agreement in Brussels on Wednesday, the largest trade deal either side has ever concluded. Covering around two billion people and about a quarter of the global economy, it will eliminate or reduce tariffs on 96.6 percent of EU goods exports to India and save European exporters around €4 billion a year. Narrated summary by Global News Shorts, based on Associated Press, EU Perspectives and European Commission reporting.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/india-eu-sign-free-trade-agreement-mother-of-all-deals.mp4</video:content_loc>
+<video:duration>49</video:duration>
 <video:publication_date>2026-12-16</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
