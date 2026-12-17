@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-leaders-open-all-ukraine-membership-negotiations/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/philippine-senate-convicts-sara-duterte-removes-vice-president/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israeli-shell-kills-four-nepalese-un-peacekeepers-syria/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/g20-doral-declaration-omits-climate-ukraine-brazil-refuses/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/india-eu-sign-free-trade-agreement-mother-of-all-deals/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -372,6 +373,8 @@
 <url><loc>https://globalnewsshorts.com/tags/lana-nusseibeh/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/eu-enlargement/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/moldova/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/sara-duterte/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ferdinand-marcos-jr/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1347,6 +1350,17 @@
 <video:description>EU leaders agreed in Brussels on Wednesday to open all remaining membership negotiations with Ukraine after Hungary and Slovakia dropped their objections, clearing the final two clusters to open by year-end for Ukraine and Moldova. Narrated summary by Global News Shorts, based on Reuters and Bloomberg News reporting. File photo: European and Ukrainian flags at the Berlaymont building, Brussels, by Xavier Lejeune, © European Union 2026, CC BY, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/eu-leaders-open-all-ukraine-membership-negotiations.mp4</video:content_loc>
 <video:duration>53</video:duration>
+<video:publication_date>2026-12-17</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/philippine-senate-convicts-sara-duterte-removes-vice-president/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/philippine-senate-convicts-sara-duterte-removes-vice-president.jpg</video:thumbnail_loc>
+<video:title>Philippine Senate Convicts Sara Duterte and Removes Her as Vice President</video:title>
+<video:description>The Philippine Senate convicted Vice President Sara Duterte 15-4 in her impeachment trial over unexplained wealth, removing her from office and disqualifying her from public office. She is only the second official convicted by a Senate impeachment court, and President Marcos must now nominate a replacement. Narrated summary by Global News Shorts, based on Philippine News Agency and CNN reporting. File photo: Sara Duterte delivering a speech in Davao City in 2022, by the Presidential Communications Operations Office, public domain, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/philippine-senate-convicts-sara-duterte-removes-vice-president.mp4</video:content_loc>
+<video:duration>55</video:duration>
 <video:publication_date>2026-12-17</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
