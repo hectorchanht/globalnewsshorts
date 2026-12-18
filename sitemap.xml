@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-leaders-open-all-ukraine-membership-negotiations/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/philippine-senate-convicts-sara-duterte-removes-vice-president/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-fines-tiktok-record-191-billion-addictive-design/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -383,6 +384,9 @@
 <url><loc>https://globalnewsshorts.com/tags/social-media/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/oil-tankers/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/basra/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/crimea/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/crimean-bridge/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/kerch-bridge/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1392,6 +1396,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/iran-hits-eight-oil-tankers-single-day-record.mp4</video:content_loc>
 <video:duration>45</video:duration>
 <video:publication_date>2026-12-17</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire.jpg</video:thumbnail_loc>
+<video:title>Ukraine Attacks Crimean Bridge Less Than a Week Before Holiday Ceasefires</video:title>
+<video:description>Ukraine attacked the Crimean Bridge on Friday, suspending traffic on the 19-kilometre link between Russia and Crimea, which Moscow annexed in 2014. Damage was unclear, no injuries were reported, and rail traffic later resumed, days before three planned 48-hour holiday ceasefires. Narrated summary by Global News Shorts, based on Reuters, Associated Press and BBC News reporting. File photo: Crimean Bridge in 2019, Rosavtodor.ru, via Wikimedia Commons, CC BY licence.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire.mp4</video:content_loc>
+<video:duration>52</video:duration>
+<video:publication_date>2026-12-18</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
