@@ -2497,5 +2497,62 @@
     "url": "https://live-kvia.pantheonsite.io/news/us-world/cnn-world/2026/12/17/philippine-vice-president-sara-duterte-convicted-in-impeachment-trial/"
    }
   ]
+ },
+ {
+  "slug": "eu-fines-tiktok-record-191-billion-addictive-design",
+  "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design, Orders Infinite Scroll Disabled",
+  "summary": "The European Commission fined TikTok a record €1.91 billion on Thursday for failing to protect users, especially children, from what it called the harmful impact of its addictive design — the largest penalty so far under the EU's Digital Services Act. Brussels ordered the ByteDance-owned platform, which has 189 million users in the 27-country EU, to disable key addictive features including infinite scroll, implement effective screen-time breaks and prevent minors from using the service at night, citing data showing users watching more than 500 videos a day and 15% of minors spending more than four hours a day on the app. TikTok must pay the fine within three months and submit an action plan by May or risk further fines of up to 5% of its average daily worldwide turnover for each day of delay. TikTok said it strongly disagreed with the decision and would appeal it before the EU courts.",
+  "why": "It is the EU's first landmark decision targeting a platform's design itself rather than its content, and Brussels has warned the same rules will be enforced against other social media companies accused of addictive design.",
+  "categories": [
+   "European Union",
+   "TikTok",
+   "ByteDance",
+   "Digital Services Act",
+   "Social media",
+   "Europe",
+   "World"
+  ],
+  "published_at": "2026-12-17",
+  "sources": [
+   {
+    "name": "Reuters",
+    "url": "https://wncy.com/2026/12/17/tiktok-fined-e1-91-billion-by-eu-over-harmful-addictive-designs/"
+   },
+   {
+    "name": "AFP via TechXplore",
+    "url": "https://techxplore.com/news/2026-12-eu-fines-tiktok-billion-euros.html"
+   },
+   {
+    "name": "Associated Press via Glasgow Times",
+    "url": "https://www.glasgowtimes.co.uk/news/national/26826786.eu-hits-tiktok-record-1-9-billion-euro-fine-addictive-design-features/"
+   }
+  ]
+ },
+ {
+  "slug": "iran-hits-eight-oil-tankers-single-day-record",
+  "title": "Iran Hits at Least Eight Oil Tankers in a Day, the Most Since the War Began",
+  "summary": "Iran hit at least eight oil tankers across the Middle East in 24 hours, the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources told Reuters on Thursday. Six of the eight tankers were carrying crude oil; drone attacks hit two tankers near Iraq's Basra port, setting one ablaze and prompting both crews to evacuate, at least two more were damaged near a ship-to-ship transfer area off Fujairah in the United Arab Emirates, and another was struck by an unknown projectile while crossing the Strait of Hormuz, according to the British navy-affiliated UKMTO. The strikes come as Washington maintains an oil blockade meant to pressure Tehran into a deal, while Iran increasingly targets Gulf oil cargoes routed through channels on the Omani side of the strait before transfer in the Gulf of Oman. Iranian officials did not immediately respond to a request for comment.",
+  "why": "The record day of attacks shows the fight over Gulf oil exports widening well beyond the Strait of Hormuz itself, raising the risk to the crude shipments Gulf producers are trying to keep moving under the US blockade of Iran.",
+  "categories": [
+   "Iran",
+   "Oil tankers",
+   "Strait of Hormuz",
+   "Fujairah",
+   "Basra",
+   "Middle East",
+   "Energy",
+   "World"
+  ],
+  "published_at": "2026-12-17",
+  "sources": [
+   {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+   },
+   {
+    "name": "Al Jazeera via The Business Standard",
+    "url": "https://www.tbsnews.net/world/iran-hits-least-8-oil-tankers-24-hours-across-gulf-highest-daily-toll-war-1636356"
+   }
+  ]
  }
 ]

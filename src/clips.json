@@ -1726,5 +1726,48 @@
       "Asia",
       "World"
     ]
+  },
+  {
+    "slug": "eu-fines-tiktok-record-191-billion-addictive-design",
+    "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design, Orders Infinite Scroll Disabled",
+    "hook": "The EU says TikTok works like a slot machine minors can access around the clock — and fined it a record €1.91 billion.",
+    "description": "The European Commission fined TikTok a record €1.91 billion, the largest penalty yet under the Digital Services Act, over addictive design features including infinite scroll and autoplay. Brussels ordered TikTok to disable key addictive features, add screen-time breaks and stop minors using the app at night. TikTok says it will appeal. Narrated summary by Global News Shorts, based on Reuters, AFP and Associated Press reporting.",
+    "src_file": "eu_fines_tiktok_record_191_billion_addictive_design_gns.mp4",
+    "duration_s": 52,
+    "duration_iso": "PT52S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-17",
+    "source": "Global News Shorts — based on Reuters, AFP and Associated Press reporting",
+    "tags": [
+      "European Union",
+      "TikTok",
+      "ByteDance",
+      "Digital Services Act",
+      "Social media",
+      "Europe",
+      "World"
+    ]
+  },
+  {
+    "slug": "iran-hits-eight-oil-tankers-single-day-record",
+    "title": "Iran Hits at Least Eight Oil Tankers in a Day, the Most Since the War Began",
+    "hook": "Eight tankers hit in 24 hours — the widest single day of attacks on Gulf oil shipping since the war began.",
+    "description": "Iran hit at least eight oil tankers in 24 hours, the most in a single day since the US-Israeli war began in February, maritime security sources told Reuters. Six were carrying crude; tankers were hit near Basra, off Fujairah and in the Strait of Hormuz, as Washington maintains its oil blockade on Iran. Narrated summary by Global News Shorts, based on Reuters and Al Jazeera reporting. File photo: Strait of Hormuz and Musandam Peninsula, MODIS Land Rapid Response Team, NASA GSFC, via Wikimedia Commons.",
+    "src_file": "iran_hits_eight_oil_tankers_single_day_record_gns.mp4",
+    "duration_s": 45,
+    "duration_iso": "PT45S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-17",
+    "source": "Global News Shorts — based on Reuters and Al Jazeera reporting. File photo: MODIS Land Rapid Response Team, NASA GSFC, via Wikimedia Commons",
+    "tags": [
+      "Iran",
+      "Oil tankers",
+      "Strait of Hormuz",
+      "Fujairah",
+      "Basra",
+      "Middle East",
+      "Energy",
+      "World"
+    ]
   }
 ]
