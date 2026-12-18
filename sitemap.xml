@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/japan-approves-new-security-strategy-record-410-billion-defence-plan/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-leaders-open-all-ukraine-membership-negotiations/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/philippine-senate-convicts-sara-duterte-removes-vice-president/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/eu-fines-tiktok-record-191-billion-addictive-design/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -387,6 +388,9 @@
 <url><loc>https://globalnewsshorts.com/tags/crimea/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/crimean-bridge/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kerch-bridge/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/defence/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/sanae-takaichi/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/submarines/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1406,6 +1410,17 @@
 <video:description>Ukraine attacked the Crimean Bridge on Friday, suspending traffic on the 19-kilometre link between Russia and Crimea, which Moscow annexed in 2014. Damage was unclear, no injuries were reported, and rail traffic later resumed, days before three planned 48-hour holiday ceasefires. Narrated summary by Global News Shorts, based on Reuters, Associated Press and BBC News reporting. File photo: Crimean Bridge in 2019, Rosavtodor.ru, via Wikimedia Commons, CC BY licence.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/ukraine-attacks-crimean-bridge-week-before-holiday-ceasefire.mp4</video:content_loc>
 <video:duration>52</video:duration>
+<video:publication_date>2026-12-18</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/japan-approves-new-security-strategy-record-410-billion-defence-plan/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/japan-approves-new-security-strategy-record-410-billion-defence-plan.jpg</video:thumbnail_loc>
+<video:title>Japan Approves New Security Strategy Backed by Record $410 Billion Defence Plan</video:title>
+<video:description>Japan&#x27;s Cabinet approved a new national security strategy on Friday, preparing its military, industry and society for a possible prolonged conflict, backed by record defence spending of 66.3 trillion yen, about $410 billion, over five years. The plan includes wartime conversion of civilian production, munitions stockpiles, mass-produced drones and a decision by March 2028 on nuclear-powered submarines. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File photo: Japanese submarine JS Unryu at Iwakuni in October 2025, U.S. Marine Corps photo by Cpl. Brian Long, via Wikimedia Commons, public domain.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/japan-approves-new-security-strategy-record-410-billion-defence-plan.mp4</video:content_loc>
+<video:duration>59</video:duration>
 <video:publication_date>2026-12-18</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
