@@ -2643,5 +2643,32 @@
         "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2815898-2815898"
       }
     ]
+  },
+  {
+    "slug": "un-security-council-approves-phased-unifil-withdrawal-lebanon",
+    "title": "UN Security Council Approves Phased Withdrawal of UNIFIL Peacekeepers From Lebanon",
+    "summary": "The UN Security Council on Friday approved a French-drafted resolution setting out a phased, security-dependent withdrawal of UNIFIL, the UN peacekeeping force in Lebanon, over about a year after its mission ends on December 31. The vote was 13-0, with China and Russia abstaining, and the roughly 7,500-member force will keep some duties during the drawdown, including escorting humanitarian convoys and helping the Lebanese armed forces with demining, engineering and ordnance disposal. UNIFIL was created in 1978 after Israel invaded southern Lebanon, and the resolution puts off a decision on future international support for Lebanon until the end of March. Lebanon's prime minister welcomed the resolution but said it fell short of expectations, including a call for a permanent ceasefire, while Israel said full responsibility for disarming Hezbollah now rests with the Lebanese government and its armed forces.",
+    "why": "Ending a nearly 50-year peacekeeping mission on the volatile Lebanese-Israeli border, with no future security arrangement yet agreed, risks a vacuum in southern Lebanon even as the phased exit is meant to avoid one.",
+    "categories": [
+      "Lebanon",
+      "UNIFIL",
+      "United Nations",
+      "Security Council",
+      "Israel",
+      "Hezbollah",
+      "Peacekeepers",
+      "World"
+    ],
+    "published_at": "2026-12-18",
+    "sources": [
+      {
+        "name": "Associated Press via Reflector",
+        "url": "https://www.reflector.com/news/national/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/article_a0b714e7-604f-50ed-99c1-7325c25426fa.html"
+      },
+      {
+        "name": "Reuters via Northland News Radio",
+        "url": "https://northlandnewsradio.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon/"
+      }
+    ]
   }
 ]
