@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/cuba-diaz-canel-hell-on-earth-us-invader-warning/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-senate-blocks-defense-bill-iran-limits-65-year-streak/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/ukraine-kerch-bridge-attack-russia-zaporizhzhia-four-killed/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/trump-warns-us-troops-could-leave-south-korea-plans-kim-meeting/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -424,6 +425,13 @@
 <url><loc>https://globalnewsshorts.com/tags/congress/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/pentagon/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/war-powers/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/cuba/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/miguel-diaz-canel/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/guantanamo-bay/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/caribbean/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/military/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/diplomacy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/havana/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1542,6 +1550,17 @@
 <video:description>The US Senate voted 56-42 early Sunday, four votes short of 60, failing to advance the annual National Defense Authorization Act after an all-night session. Democrats sought limits on further offensive action against Iran. The bill, renewed every year since 1961, sets Pentagon policy and troop pay. Narrated summary by Global News Shorts, based on Associated Press and Reuters reporting. File photo: US Capitol by Mike Peel, CC BY-SA 4.0, via Wikimedia Commons.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/us-senate-blocks-defense-bill-iran-limits-65-year-streak.mp4</video:content_loc>
 <video:duration>51</video:duration>
+<video:publication_date>2026-12-20</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/cuba-diaz-canel-hell-on-earth-us-invader-warning/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/cuba-diaz-canel-hell-on-earth-us-invader-warning.jpg</video:thumbnail_loc>
+<video:title>Cuba&#x27;s Diaz-Canel Warns Any US Invader Would Face &#x27;Hell on Earth&#x27; as Military Planning Is Reported</video:title>
+<video:description>Cuban President Miguel Diaz-Canel told the National Assembly on Saturday that Cuba does not seek confrontation with the United States, but has prepared so any invader would face &quot;hell on Earth.&quot; He said Havana remains willing to resolve differences through serious dialogue. The warning followed reported US military planning; no operation has been announced or ordered. Narrated summary by Global News Shorts, based on Xinhua, ANI and Sociedad Media reporting. File photo: Miguel Diaz-Canel by Esteban Collazo, CC BY 2.5 Argentina, via Wikimedia Commons.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/cuba-diaz-canel-hell-on-earth-us-invader-warning.mp4</video:content_loc>
+<video:duration>54</video:duration>
 <video:publication_date>2026-12-20</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
