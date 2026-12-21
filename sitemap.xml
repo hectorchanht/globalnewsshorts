@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-sudan-famine-projected-jonglei-nyirol-uror-akobo-west/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/cuba-diaz-canel-hell-on-earth-us-invader-warning/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-senate-blocks-defense-bill-iran-limits-65-year-streak/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -442,6 +443,14 @@
 <url><loc>https://globalnewsshorts.com/tags/ipc/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/famine-review-committee/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/reuters/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nyala/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/south-darfur/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/derig/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/drone-strikes/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/displacement-camp/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ocha/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/emergency-lawyers/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/rapid-support-forces/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1583,6 +1592,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/south-sudan-famine-projected-jonglei-nyirol-uror-akobo-west.mp4</video:content_loc>
 <video:duration>54</video:duration>
 <video:publication_date>2026-12-20</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un.jpg</video:thumbnail_loc>
+<video:title>UN Says Drone Strikes on Nyala Displacement Camp Reportedly Killed Dozens of Civilians</video:title>
+<video:description>Drone strikes on Nyala in South Darfur reportedly killed dozens of civilians and injured hundreds on Saturday, the UN humanitarian office said, hitting a market in the Derig displacement camp and young people playing football. Emergency Lawyers counted 13 dead, including four children, at a camp football pitch and blamed Sudan&#x27;s military, which had not commented. Narrated summary by Global News Shorts, based on UN OCHA and Al Jazeera reporting. File photo: displaced people&#x27;s shelters near Nyala, circa 2005, USAID via Wikimedia Commons, public domain — not the December 2026 strikes.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un.mp4</video:content_loc>
+<video:duration>49</video:duration>
+<video:publication_date>2026-12-21</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
