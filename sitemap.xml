@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/china-vows-resolute-measures-us-senate-ai-chip-export-controls/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/south-sudan-famine-projected-jonglei-nyirol-uror-akobo-west/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/cuba-diaz-canel-hell-on-earth-us-invader-warning/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -451,6 +452,13 @@
 <url><loc>https://globalnewsshorts.com/tags/ocha/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/emergency-lawyers/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/rapid-support-forces/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ai-chips/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/export-controls/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/nvidia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/semiconductors/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ai-overwatch-act/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/chip-security-act/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/match-act/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1602,6 +1610,17 @@
 <video:description>Drone strikes on Nyala in South Darfur reportedly killed dozens of civilians and injured hundreds on Saturday, the UN humanitarian office said, hitting a market in the Derig displacement camp and young people playing football. Emergency Lawyers counted 13 dead, including four children, at a camp football pitch and blamed Sudan&#x27;s military, which had not commented. Narrated summary by Global News Shorts, based on UN OCHA and Al Jazeera reporting. File photo: displaced people&#x27;s shelters near Nyala, circa 2005, USAID via Wikimedia Commons, public domain — not the December 2026 strikes.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un.mp4</video:content_loc>
 <video:duration>49</video:duration>
+<video:publication_date>2026-12-21</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/china-vows-resolute-measures-us-senate-ai-chip-export-controls/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/china-vows-resolute-measures-us-senate-ai-chip-export-controls.jpg</video:thumbnail_loc>
+<video:title>China Vows &#x27;Resolute Measures&#x27; After US Senate Passes AI Chip Export Controls</video:title>
+<video:description>China vowed &#x27;resolute measures&#x27; after the US Senate unanimously approved controls on advanced AI chip exports to China and other countries of concern, with a House vote expected Monday. The bills would tighten export restrictions, require location tracking on exported chips and press allies on chipmaking equipment. Narrated summary by Global News Shorts, based on Associated Press, AFP and BBC News reporting. File photo: a Palit GeForce RTX 5090 graphics card, PantheraLeo1359531 via Wikimedia Commons, CC BY 4.0 — illustrative, not a chip covered by the bills.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/china-vows-resolute-measures-us-senate-ai-chip-export-controls.mp4</video:content_loc>
+<video:duration>55</video:duration>
 <video:publication_date>2026-12-21</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

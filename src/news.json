@@ -1,5 +1,38 @@
 [
  {
+  "categories": [
+   "China",
+   "United States",
+   "AI Chips",
+   "Export Controls",
+   "Nvidia",
+   "Semiconductors",
+   "AI Overwatch Act",
+   "Chip Security Act",
+   "MATCH Act",
+   "World"
+  ],
+  "published_at": "2026-12-21",
+  "slug": "china-vows-resolute-measures-us-senate-ai-chip-export-controls",
+  "sources": [
+   {
+    "name": "Associated Press via SecurityWeek",
+    "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+   },
+   {
+    "name": "AFP via Business Today Malaysia",
+    "url": "https://www.businesstoday.com.my/2026/12/21/china-vows-resolute-measures-over-us-chip-export-bills/"
+   },
+   {
+    "name": "BBC News",
+    "url": "https://huelv.com/newsroom/112024-china-threatens-measures-against-us-laws-to-restrict-ai-chip-exports"
+   }
+  ],
+  "summary": "China on Monday vowed to take 'resolute measures' after the US Senate unanimously approved a package of export controls designed to stem the flow of advanced artificial intelligence chips to China and other countries of concern, with the House of Representatives expected to vote on Monday. The trio of bipartisan bills passed without objection early on Sunday: the AI Overwatch Act would tighten restrictions on advanced chip exports, the Chip Security Act would require exported chips to include location verification or other tracking so they are not improperly diverted, and the MATCH Act would press US allies to keep semiconductor manufacturing equipment from countries of concern. Foreign ministry spokesman Guo Jiakun accused Washington of overstretching the concept of national security and abusing export controls, saying Beijing would safeguard its sovereignty, security and development interests and the legitimate rights of Chinese enterprises. The push follows investigations into Nvidia's most advanced AI chips reaching China despite US restrictions, and Singapore on Monday widened its investigation into suspected illegal shipments of advanced AI chips to China.",
+  "title": "China Vows 'Resolute Measures' After US Senate Passes AI Chip Export Controls",
+  "why": "Writing chip tracking and allied equipment controls into law would reshape the global AI supply chain and force US partners to align with Washington, while Beijing's warning raises the risk of retaliation as a suspended rare-earths ban nears its 10 January 2027 expiry."
+ },
+ {
   "slug": "sudan-nyala-drone-strikes-displacement-camp-dozens-killed-un",
   "title": "UN Says Drone Strikes on Nyala Displacement Camp Reportedly Killed Dozens of Civilians",
   "summary": "Drone strikes on Nyala, the capital of Sudan's South Darfur State, on Saturday 19 December reportedly killed dozens of civilians and injured hundreds more, the UN humanitarian office OCHA said on Sunday. One strike hit a market in the Derig displacement camp, while another reportedly killed several young people playing football, OCHA said, noting the victims were people who had sought safety after fleeing conflict. The Sudanese rights group Emergency Lawyers said a drone attack on a football pitch in a displacement camp killed 13 civilians, including four children, and blamed Sudan's military, which had not commented on the reports. Nyala was seized by the paramilitary Rapid Support Forces in October 2023 and has become its de facto capital, and Al Jazeera reported the strikes came during a months-long intensification of the Sudanese armed forces' air campaign against the RSF, especially targeting Nyala.",
