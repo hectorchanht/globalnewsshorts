@@ -6,6 +6,17 @@ USA & world, in shorts.
 
 https://globalnewsshorts.com
 
+## Clip standard
+
+Every generated clip uses slow-moving motion pictures and shows the real newspaper page with the
+relevant passage highlighted. `make_short.py` takes both in its spec (`motion`, `newspaper`; see the
+top of that file) and writes the evidence to `src/manifests/<slug>.json`. `clip_gate.py` fails a clip
+that lacks either: before the voice is paid for, before the clip is registered, in `build.py`, and in
+CI. No real page found means no clip: publish the text story only.
+
+Tests: `python3 tests/test_clip_gate.py` (needs ffmpeg with drawtext; set `GNS_FONT` where DejaVu is
+not in `/usr/share/fonts`).
+
 ## Contact
 
 - hello@globalnewsshorts.com

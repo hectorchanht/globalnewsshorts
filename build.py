@@ -498,6 +498,10 @@ def all_tags():
 
 
 def build():
+    # Clip standard (conv-616): no clip goes out without real motion and the highlighted newspaper page
+    import clip_gate
+    if not clip_gate.report(clip_gate.check_clips(CLIPS)):
+        raise SystemExit("build refused: a clip breaks the clip standard (see clip_gate.py)")
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
     os.makedirs(DIST)

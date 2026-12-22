@@ -1,0 +1,24 @@
+# Clip standard (Dawn conv-616): every news clip has real slow motion and shows the
+# real newspaper page with the passage highlighted. Logic: clip_gate.py. The same gate
+# runs before publish in make_short.py and build.py; this job catches a push that
+# went around them.
+name: clip-gate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  clip-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Published clips keep the standard
+        run: python3 clip_gate.py --measure 4
+      - name: Gate and pipeline seams
+        if: always()
+        run: python3 tests/test_clip_gate.py
