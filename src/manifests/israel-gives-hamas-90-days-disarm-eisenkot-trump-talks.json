@@ -1,0 +1,40 @@
+{
+ "slug": "israel-gives-hamas-90-days-disarm-eisenkot-trump-talks",
+ "video": {
+  "file": "israel_gives_hamas_90_days_disarm_eisenkot_trump_talks_gns.mp4",
+  "sha256": "a29cd4973ad2e418dd6c78460439770ef3534a68388a4d74258410a0433f5182"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:US_Drone_Observes_Aid_Truck_Looted_by_Hamas_in_Gaza.webm",
+   "credit": "File footage: U.S. Central Command Public Affairs via Wikimedia Commons, public domain",
+   "sha256": "d627c0b6f8f30782d24a915bd82fc9d957aba4ff62a564404b0e150f5d72d4cd"
+  }
+ ],
+ "newspaper": {
+  "publication": "Haaretz",
+  "date": "2026-12-22",
+  "source_url": "https://www.frontpages.com/haaretz/",
+  "passage": "Eisenkot tells Peace Board: Hamas must disarm soon",
+  "box": [
+   5,
+   672,
+   672,
+   48
+  ],
+  "image": "israel-gives-hamas-90-days-disarm-eisenkot-trump-talks.jpg",
+  "sha256": "cc0f20ba1a127a26ea1c256edf4da19aa0110875a0b99306bcb46bc40d9576c5",
+  "shown": [
+   13.63,
+   24.99
+  ]
+ },
+ "measured": {
+  "video_sha256": "a29cd4973ad2e418dd6c78460439770ef3534a68388a4d74258410a0433f5182",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 11.37,
+  "highlight_share": 0.0321
+ }
+}
