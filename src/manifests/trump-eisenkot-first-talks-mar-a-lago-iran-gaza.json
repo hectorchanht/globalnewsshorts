@@ -1,0 +1,40 @@
+{
+ "slug": "trump-eisenkot-first-talks-mar-a-lago-iran-gaza",
+ "video": {
+  "file": "trump_eisenkot_first_talks_mar_a_lago_iran_gaza_gns.mp4",
+  "sha256": "6bbc0b5970ab44a07c6cba35764c189078b71837305a101e02411ac56567e914"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Arrives_Tel_Aviv,_Israel_(20251013).webm",
+   "credit": "File footage: President Trump arriving in Tel Aviv, 13 October 2025, The White House via Wikimedia Commons, public domain",
+   "sha256": "36d17b1d0c10c7538965d6e4e6c98858443a4b2459d85dbe9d0a15935c455f48"
+  }
+ ],
+ "newspaper": {
+  "publication": "Der Standard",
+  "date": "2026-12-23",
+  "source_url": "https://www.frontpages.com/der-standard/",
+  "passage": "USA und Israel richten Kurs für Iran und Gaza neu aus",
+  "box": [
+   738,
+   403,
+   456,
+   291
+  ],
+  "image": "trump-eisenkot-first-talks-mar-a-lago-iran-gaza.jpg",
+  "sha256": "ccede0f5079e10e4aea5f9d3006833e7086388e1cbe552a6152717f2b7bb119a",
+  "shown": [
+   14.67,
+   26.67
+  ]
+ },
+ "measured": {
+  "video_sha256": "6bbc0b5970ab44a07c6cba35764c189078b71837305a101e02411ac56567e914",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.2009
+ }
+}
