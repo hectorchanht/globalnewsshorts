@@ -1,0 +1,40 @@
+{
+ "slug": "peru-landslide-san-gaban-death-toll-54-el-nino",
+ "video": {
+  "file": "peru_landslide_san_gaban_death_toll_54_el_nino_gns.mp4",
+  "sha256": "ee7d4bdf213d2b6543e9706acfc45628e2a2150244bbe7d153e09e78ab3d1ff6"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Naga_Landslide_Aerial_Survey_-_OPAV.webm",
+   "credit": "File footage: 2018 Naga landslide aerial survey, Office of the Presidential Assistant for the Visayas via Wikimedia Commons, public domain — illustrative, not the Peru disaster",
+   "sha256": "5be06f0245abe61c2c9cf5b4e264918106429dba041b5e7235baf01612cded96"
+  }
+ ],
+ "newspaper": {
+  "publication": "El Comercio (Peru)",
+  "date": "2026-12-23",
+  "source_url": "https://www.frontpages.com/el-comercio-peru/",
+  "passage": "Huaico en Puno deja al menos 32 fallecidos y 60 heridos",
+  "box": [
+   15,
+   270,
+   570,
+   75
+  ],
+  "image": "peru-landslide-san-gaban-death-toll-54-el-nino.jpg",
+  "sha256": "0e0efc81a9d74c8fad585e23315b0387cfe4b6f990774a505610d0b5b8e605cc",
+  "shown": [
+   14.09,
+   25.84
+  ]
+ },
+ "measured": {
+  "video_sha256": "ee7d4bdf213d2b6543e9706acfc45628e2a2150244bbe7d153e09e78ab3d1ff6",
+  "frozen_s": 0.9,
+  "shots": 3,
+  "shortest_shot_s": 11.73,
+  "highlight_share": 0.0569
+ }
+}
