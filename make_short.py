@@ -64,6 +64,21 @@ FPS = 30
 SLOW = 1.5            # footage plays at 1/1.5 speed
 HIGHLIGHT = "0xffe600"
 
+# Layout, top to bottom, on the 720x1280 frame. The apps draw their own tabs over the top
+# 200/1920 and their caption and buttons over the bottom 450/1920 (RealUFO showcase clip
+# standard, showcase/lib.py): every word of ours stays between SAFE_TOP and SAFE_BOTTOM.
+SAFE_TOP, SAFE_BOTTOM = 134, 980
+MARGIN = 36                                   # text keeps this far from the left and right edge
+LINE = 1.17                                   # DejaVu line height / font size
+KICKER_Y, KICKER_SIZE = 140, 27               # brand left, domain right, on one row
+DOMAIN_Y, DOMAIN_SIZE = 145, 20
+HEAD_Y, HEAD_SIZE, HEAD_GAP, HEAD_WRAP, HEAD_LINES = 182, 44, 10, 19, 5
+CAP_Y, CAP_SIZE, CAP_WRAP, CAP_LINES, CAP_PAD = 830, 38, 24, 3, 12
+PAGE_TOP, PAGE_BOTTOM = 490, 808              # free band: the highlighted passage sits here
+PAGE_ZOOM = 0.10
+SHADE = 0.52                                  # behind the text; darker footage reads as a still to clip_gate
+PAGE_SHADE = 0.5                              # on top of SHADE while the page is shown: newsprint is white
+
 
 def run(cmd, **kw):
     print("+", " ".join(cmd)[:220], flush=True)
@@ -126,6 +141,37 @@ def caption_chunks(script, duration):
     return out
 
 
+def fit(text, wrap, size, max_lines):
+    """Wrap `text`; a text with too many lines gets longer lines in a smaller font instead."""
+    chars = wrap
+    while len(lines := textwrap.wrap(text, width=chars)) > max_lines:
+        chars += 1
+    return lines, size * wrap // chars
+
+
+def text_boxes(title, captions):
+    """[(name, top, bottom)] in px of every text this clip will show, as laid out by overlay()."""
+    head, head_size = fit(title, HEAD_WRAP, HEAD_SIZE, HEAD_LINES)
+    boxes = [("kicker", KICKER_Y, KICKER_Y + KICKER_SIZE * LINE),
+             ("domain mark", DOMAIN_Y, DOMAIN_Y + DOMAIN_SIZE * LINE),
+             ("headline", HEAD_Y, HEAD_Y + len(head) * head_size * LINE + (len(head) - 1) * HEAD_GAP)]
+    for i, text in enumerate(captions):
+        lines, size = fit(text, CAP_WRAP, CAP_SIZE, CAP_LINES)
+        boxes.append((f"caption {i + 1}", CAP_Y - CAP_PAD, CAP_Y + len(lines) * size * LINE + CAP_PAD))
+    return boxes
+
+
+def check_layout(title, captions):
+    """Every text inside the safe zone, and the band of the highlighted passage clear of text."""
+    errs = []
+    for name, top, bottom in text_boxes(title, captions):
+        if top < SAFE_TOP or bottom > SAFE_BOTTOM:
+            errs.append(f"{name} at y {top:.0f}-{bottom:.0f} is outside the safe zone {SAFE_TOP}-{SAFE_BOTTOM}")
+        if top < PAGE_BOTTOM and bottom > PAGE_TOP:
+            errs.append(f"{name} at y {top:.0f}-{bottom:.0f} covers the newspaper passage {PAGE_TOP}-{PAGE_BOTTOM}")
+    return errs
+
+
 def fetch(src, out):
     """Copy a local path or download a URL to `out`."""
     if not src.startswith(("http://", "https://")):
@@ -158,9 +204,10 @@ def segment(out, inputs, vf, secs):
 
 
 def push(frames, still, cx="iw/2", cy="ih/2", zoom=0.10):
-    """Slow push-in. `still` = one input image makes every frame; else one frame in, one out."""
+    """Slow push-in. `still` = one input image makes every frame; else one frame in, one out.
+    The point (cx, cy) stays where it is on screen."""
     return (f"zoompan=z='1+{zoom}*on/{frames}':d={frames if still else 1}:"
-            f"x='{cx}-(iw/zoom/2)':y='{cy}-(ih/zoom/2)':s={W}x{H}:fps={FPS}")
+            f"x='{cx}*(1-1/zoom)':y='{cy}*(1-1/zoom)':s={W}x{H}:fps={FPS}")
 
 
 def footage_segment(src, secs, out):
@@ -174,17 +221,19 @@ def paper_segment(page, box, secs, out):
     """The page with the passage marked, framed so the passage sits between headline and captions."""
     pw, ph = clip_gate.image_size(page)
     x, y, w, h = [int(round(v)) for v in box]
-    # the free band is 720x402 around y=671; keep the passage inside it after the push
-    view_w = max(w / 0.82, h * W / 330, pw * 0.45)
+    # the passage fills at most the free band, also at the end of the push
+    middle = (PAGE_TOP + PAGE_BOTTOM) / 2
+    room = (PAGE_BOTTOM - PAGE_TOP) / (1 + PAGE_ZOOM) - 4
+    view_w = max(w / 0.82, h * W / room, pw * 0.45)
     view_h = view_w * H / W
-    left, top = x + w / 2 - view_w / 2, y + h / 2 - view_h * 671 / H
+    left, top = x + w / 2 - view_w / 2, y + h / 2 - view_h * middle / H
     pad = int(max(view_w, view_h)) + 8          # room to frame a passage at the edge of the page
     n = round(secs * FPS)
     vf = (f"format=rgb24,drawbox=x={x}:y={y}:w={w}:h={h}:color={HIGHLIGHT}@0.45:t=fill,"
           f"drawbox=x={x}:y={y}:w={w}:h={h}:color={HIGHLIGHT}:t={max(2, pw // 300)},"
           f"pad={pw + 2 * pad}:{ph + 2 * pad}:{pad}:{pad}:color=0x1c1a17,"
           f"crop={int(view_w)}:{int(view_h)}:{int(left + pad)}:{int(top + pad)},"
-          f"scale=1440:2560:flags=lanczos,{push(n, True, cy=f'ih*{671 / H:.4f}')},setsar=1")
+          f"scale=1440:2560:flags=lanczos,{push(n, True, cy=f'ih*{middle / H:.4f}', zoom=PAGE_ZOOM)},setsar=1")
     return segment(out, ["-i", page], vf, secs)
 
 
@@ -209,10 +258,42 @@ def background(slug, footage, page, box, dur):
     return out, [a, b]
 
 
+def overlay(slug, title, chunks, shown):
+    """Filter graph [0:v] -> [vout]: shading, kicker, headline, timed captions, domain mark.
+    `shown` = [start, end] of the newspaper page."""
+    def textfile(name, lines):
+        path = os.path.join(WORK, f"{slug}-{name}.txt")
+        with open(path, "w") as f:
+            f.write("\n".join(lines))
+        return path
+
+    def drawtext(src, size, y, x=MARGIN, color="white", font=FONT, extra=""):
+        return f"drawtext=fontfile={font}:{src}:fontsize={size}:fontcolor={color}:x={x}:y={y}{extra}"
+
+    head, head_size = fit(title, HEAD_WRAP, HEAD_SIZE, HEAD_LINES)
+    filters = [
+        *(f"drawbox=x=0:y={y}:w={W}:h={h}:color=black@{shade}:t=fill{when}"
+          for shade, when in ((SHADE, ""), (PAGE_SHADE, f":enable=between(t\\,{shown[0]}\\,{shown[1]})"))
+          for y, h in ((0, PAGE_TOP), (PAGE_BOTTOM, H - PAGE_BOTTOM))),
+        drawtext("text='GLOBAL NEWS SHORTS'", KICKER_SIZE, KICKER_Y, color="#e63946"),
+        drawtext("text='globalnewsshorts.com'", DOMAIN_SIZE, DOMAIN_Y, x=f"w-text_w-{MARGIN}",
+                 color="white@0.9", font=FONT_REG),
+        drawtext(f"textfile='{textfile('headline', head)}':expansion=none", head_size, HEAD_Y,
+                 extra=f":line_spacing={HEAD_GAP}"),
+    ]
+    for i, (a, b, text) in enumerate(chunks):
+        lines, size = fit(text, CAP_WRAP, CAP_SIZE, CAP_LINES)
+        filters.append(drawtext(
+            f"textfile='{textfile(f'cap{i}', lines)}':expansion=none", size, CAP_Y, x="(w-text_w)/2",
+            extra=f":box=1:boxcolor=black@0.45:boxborderw={CAP_PAD}:enable=between(t\\,{a:.2f}\\,{b:.2f})"))
+    return "[0:v]" + ",".join(filters) + "[vout]"
+
+
 def main():
     spec = json.load(open(sys.argv[1]))
     slug = spec["slug"]
-    errs = clip_gate.check_sources(spec)
+    errs = clip_gate.check_sources(spec) + check_layout(
+        spec["title"], [text for _, _, text in caption_chunks(spec["script"], 1)])
     if errs:
         refuse(slug, errs)
     os.makedirs(WORK, exist_ok=True)
@@ -245,46 +326,9 @@ def main():
     bg, shown = background(slug, footage, page, paper["box"], dur)
 
     # 3) ffmpeg assembly
-    filters = []
-    cur = "[0:v]"
-    # headline zone + caption zone shading
-    filters.append(f"{cur}drawbox=x=0:y=0:w={W}:h=470:color=black@0.52:t=fill[b1]")
-    cur = "[b1]"
-    filters.append(f"{cur}drawbox=x=0:y=872:w={W}:h=360:color=black@0.55:t=fill[b2]")
-    cur = "[b2]"
-
-    def drawtext(textfile=None, text=None, size=40, color="white", x="36",
-                 y="100", bold=True, extra=""):
-        src = f"textfile='{textfile}'" if textfile else f"text='{text}'"
-        font = FONT if bold else FONT_REG
-        return (f"drawtext=fontfile={font}:{src}:fontsize={size}:"
-                f"fontcolor={color}:x={x}:y={y}{extra}")
-
-    # kicker
-    filters.append(f"{cur}{drawtext(text='GLOBAL NEWS SHORTS', size=30, color='#e63946', y='46')}[k]")
-    cur = "[k]"
-    # headline (pre-wrapped)
-    head_path = os.path.join(WORK, slug + "-headline.txt")
-    with open(head_path, "w") as f:
-        f.write("\n".join(textwrap.wrap(spec["title"], width=19)))
-    filters.append(f"{cur}{drawtext(textfile=head_path, size=47, y='104', extra=':line_spacing=14')}[t]")
-    cur = "[t]"
-    # caption chunks (burned in)
-    chunks = caption_chunks(spec["script"], dur)
-    for i, (a, b, text) in enumerate(chunks):
-        cf = os.path.join(WORK, f"{slug}-cap{i}.txt")
-        with open(cf, "w") as f:
-            f.write("\n".join(textwrap.wrap(text, width=24)))
-        nxt = f"[c{i}]"
-        filters.append(
-            f"{cur}{drawtext(textfile=cf, size=39, x='(w-text_w)/2', y='946', extra=f':box=1:boxcolor=black@0.45:boxborderw=12:enable=between(t\\,{a:.2f}\\,{b:.2f})')}{nxt}")
-        cur = nxt
-    # domain mark
-    filters.append(f"{cur}{drawtext(text='globalnewsshorts.com', size=23, color='white@0.9', x='w-text_w-24', y='h-38', bold=False)}[vout]")
-
     out_mp4 = os.path.join(SRC, "videos", src_file)
     run(["ffmpeg", "-y", "-i", bg, "-i", mp3,
-         "-filter_complex", ";".join(filters),
+         "-filter_complex", overlay(slug, spec["title"], caption_chunks(spec["script"], dur), shown),
          "-map", "[vout]", "-map", "1:a",
          "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
          "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(FPS),

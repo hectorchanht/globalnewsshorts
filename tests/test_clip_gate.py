@@ -200,6 +200,78 @@ class Picture(Base):
         self.assertEqual(clip_gate.shape_of(upright), (720, 1280))
 
 
+class SafeZone(Base):
+    """Our words stay clear of the app's own tabs, caption and buttons, and of the passage."""
+    TITLE5 = "Ukraine Hits Kerch Bridge With More Than 200 Drones and Missiles as Russia Attacks"
+    TITLE6 = ("Ukraine Hits Kerch Bridge With More Than 200 Drones and Missiles as Russian Attacks "
+              "Kill Four in Zaporizhzhia")
+    CAPTION3 = "The Revolutionary Guards announced further missile strikes Thursday"
+    LONG = "Intergovernmental representatives characteristically misunderstood telecommunications infrastructure responsibilities"
+
+    def rows(self, video, at, hit, w=make_short.W, h=make_short.H):
+        """(first, last) row and (first, last) column holding a pixel for which hit(r, g, b)."""
+        raw = subprocess.run([clip_gate.FFMPEG, "-v", "error", "-ss", str(at), "-i", video, "-frames:v", "1",
+                              "-pix_fmt", "rgb24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+        self.assertEqual(len(raw), w * h * 3)
+        px = [i // 3 for i in range(0, len(raw), 3) if hit(*raw[i:i + 3])]
+        self.assertTrue(px, "nothing drawn")
+        ys, xs = [i // w for i in px], [i % w for i in px]
+        return (min(ys), max(ys)), (min(xs), max(xs))
+
+    def ink(self, title, caption):
+        """Where the text really lands: the overlay drawn on a black frame."""
+        out = os.path.join(self.root, "ink.mp4")
+        with mock.patch.object(make_short, "WORK", self.root):
+            graph = make_short.overlay("ink", title, [(0, 1, caption)], [0, 1])
+        ff("-f", "lavfi", "-i", f"color=black:s={make_short.W}x{make_short.H}:d=1:r=30",
+           "-filter_complex", graph, "-map", "[vout]", "-pix_fmt", "yuv420p", out)
+        return self.rows(out, 0.5, lambda r, g, b: max(r, g, b) > 70)
+
+    def test_the_zone_is_the_showcase_standard(self):
+        self.assertGreaterEqual(make_short.SAFE_TOP * 1920 / make_short.H, 200)
+        self.assertGreaterEqual((make_short.H - make_short.SAFE_BOTTOM) * 1920 / make_short.H, 450)
+
+    def test_longest_headline_and_caption_stay_inside(self):
+        lines = lambda text, *a: len(make_short.fit(text, *a)[0])
+        head = (make_short.HEAD_WRAP, make_short.HEAD_SIZE, 99)
+        self.assertEqual((lines(self.TITLE5, *head), lines(self.TITLE6, *head)), (5, 6))
+        self.assertEqual(lines(self.CAPTION3, make_short.CAP_WRAP, make_short.CAP_SIZE, 99), 3)
+        for title, caption in ((self.TITLE5, self.CAPTION3), (self.TITLE6, self.LONG)):
+            self.assertEqual(make_short.check_layout(title, [caption]), [])
+            (top, bottom), (left, right) = self.ink(title, caption)
+            self.assertGreaterEqual(top, make_short.SAFE_TOP)
+            self.assertLessEqual(bottom, make_short.SAFE_BOTTOM)
+            self.assertGreaterEqual(left, 20)
+            self.assertLessEqual(right, make_short.W - 20)
+
+    def test_every_headline_published_so_far_would_fit(self):
+        for c in json.load(open(os.path.join(ROOT, "src", "clips.json"))):
+            self.assertEqual(make_short.check_layout(c["title"], [self.LONG]), [], c["title"])
+
+    def test_text_outside_the_zone_is_refused_before_the_paid_voice(self):
+        # the positions used until 2026-12-23
+        for name, old in (("KICKER_Y", 46), ("HEAD_Y", 104), ("CAP_Y", 946), ("DOMAIN_Y", 1242)):
+            with mock.patch.object(make_short, name, old):
+                with self.assertRaises(SystemExit) as e:
+                    self.make({**self.spec(), "title": self.TITLE5})
+                self.assertIn("outside the safe zone", str(e.exception), name)
+                self.tts.assert_not_called()
+                (top, bottom), _ = self.ink(self.TITLE5, self.CAPTION3)      # and the picture agrees
+                self.assertTrue(top < make_short.SAFE_TOP or bottom > make_short.SAFE_BOTTOM, name)
+        with mock.patch.object(make_short, "CAP_Y", 700):
+            self.assertIn("covers the newspaper passage", " ".join(make_short.check_layout("t", ["c"])))
+
+    def test_the_passage_sits_between_headline_and_captions(self):
+        yellow = lambda r, g, b: r > 110 and g > 100 and b < 0.5 * min(r, g)
+        for i, box in enumerate(([80, 300, 700, 120], [300, 500, 300, 600], [0, 0, 1000, 60], [700, 1300, 290, 90])):
+            with mock.patch.object(make_short, "run", lambda cmd, **k: ff(*cmd[1:])):
+                seg = make_short.paper_segment(self.page, box, 1, os.path.join(self.root, f"p{i}.mp4"))
+            for at in (0, 0.9):                                                   # before and after the push
+                (top, bottom), _ = self.rows(seg, at, yellow)
+                self.assertGreaterEqual(top, make_short.PAGE_TOP, box)
+                self.assertLessEqual(bottom, make_short.PAGE_BOTTOM, box)
+
+
 class Legacy(unittest.TestCase):
     def test_clips_without_a_standard_reference_are_frozen(self):
         slugs = json.load(open(os.path.join(ROOT, "clip-standard-legacy.json")))["no_standard_reference"]

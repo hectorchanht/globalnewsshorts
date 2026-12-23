@@ -23,6 +23,11 @@ Two more rules sit in the same gate:
   standard (hectorchanht/realufo `showcase/README.md`) the job followed. Known revisions:
   `STANDARDS` in `clip_gate.py`.
 
+Text layout: kicker, domain, headline and captions stay inside y 134-980 of the 720x1280 frame, clear of
+the app's own tabs, caption and buttons, and the highlighted passage sits in the free band between
+headline and captions. The positions are the constants at the top of `make_short.py`; a long headline or
+caption gets a smaller font, and a text outside the zone stops the run before the voice is paid for.
+
 Tests: `python3 tests/test_clip_gate.py` (needs ffmpeg with drawtext; set `GNS_FONT` where DejaVu is
 not in `/usr/share/fonts`).
 
