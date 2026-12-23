@@ -3103,5 +3103,34 @@
         "url": "https://srnnews.com/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda/"
       }
     ]
+  },
+  {
+    "slug": "spacex-catches-both-starship-stages-first-full-orbital-recovery",
+    "title": "SpaceX Catches Both Starship Stages in First Full Recovery of an Orbital Rocket",
+    "summary": "SpaceX caught the upper stage of its Starship rocket, Ship 43, in the mechanical arms of its launch tower at Starbase, Texas, on Tuesday, completing the first full recovery of a vertically launched two-stage orbital vehicle. The Super Heavy booster had been caught by the same tower about six and a half minutes after liftoff on Monday, while Ship 43 continued into orbit, deployed 24 Starlink satellites, made about 14 orbits and re-entered over the Pacific before being captured after a flight of about 22 and a half hours. Flight 16 was SpaceX's second attempt at the double catch, after the Flight 15 booster diverted to an offshore landing in November when its boostback burn ended early. SpaceX quality director Kate Tice called the achievement the \"holy grail of rocketry\".",
+    "why": "Recovering both stages of an orbital rocket on one flight is the milestone SpaceX needs for full, rapid reusability, which it argues could sharply cut the cost of reaching orbit if the caught vehicles can be reflown.",
+    "categories": [
+      "SpaceX",
+      "Starship",
+      "Ship 43",
+      "Super Heavy",
+      "Starbase",
+      "Texas",
+      "Starlink",
+      "Space",
+      "United States",
+      "World"
+    ],
+    "published_at": "2026-12-22",
+    "sources": [
+      {
+        "name": "FlightGlobal",
+        "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/"
+      },
+      {
+        "name": "Gizmodo",
+        "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+      }
+    ]
   }
 ]

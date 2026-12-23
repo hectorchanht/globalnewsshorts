@@ -2184,5 +2184,29 @@
       "Middle East",
       "World"
     ]
+  },
+  {
+    "slug": "spacex-catches-both-starship-stages-first-full-orbital-recovery",
+    "title": "SpaceX Catches Both Starship Stages in First Full Recovery of an Orbital Rocket",
+    "hook": "Both halves of the rocket came home to the same tower.",
+    "description": "SpaceX caught Starship's upper stage, Ship 43, in its Starbase launch tower on Tuesday, a day after the same tower caught the Super Heavy booster, completing the first full recovery of an orbital rocket. Ship 43 deployed 24 Starlink satellites and made about 14 orbits before returning. Narrated summary by Global News Shorts, based on FlightGlobal and Gizmodo reporting. Footage: SpaceX catch footage via The World Magazine. Newspaper page: Austin American-Statesman, 23 December 2026.",
+    "src_file": "spacex_catches_both_starship_stages_first_full_orbital_recovery_gns.mp4",
+    "duration_s": 44,
+    "duration_iso": "PT44S",
+    "aspect": "9:16",
+    "upload_date": "2026-12-22",
+    "source": "Global News Shorts — based on FlightGlobal and Gizmodo reporting · Footage: SpaceX via The World Magazine · Footage: SpaceX Starship catch footage via The World Magazine · Page: Austin American-Statesman, 2026-12-23",
+    "tags": [
+      "SpaceX",
+      "Starship",
+      "Ship 43",
+      "Super Heavy",
+      "Starbase",
+      "Texas",
+      "Starlink",
+      "Space",
+      "United States",
+      "World"
+    ]
   }
 ]

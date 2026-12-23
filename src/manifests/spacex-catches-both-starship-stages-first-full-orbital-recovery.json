@@ -1,0 +1,40 @@
+{
+ "slug": "spacex-catches-both-starship-stages-first-full-orbital-recovery",
+ "video": {
+  "file": "spacex_catches_both_starship_stages_first_full_orbital_recovery_gns.mp4",
+  "sha256": "27890134aec73dc1ed0e85e9c52956308e6f2bfc2ef6345137afa2aa71ed52cc"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://theworldmag.com/spacex-starship-flight-16-double-catch/",
+   "credit": "Footage: SpaceX Starship catch footage via The World Magazine",
+   "sha256": "fd563f43537f359e5c969f65a6200d978bc565476f13220923d9bf383d8ed080"
+  }
+ ],
+ "newspaper": {
+  "publication": "Austin American-Statesman",
+  "date": "2026-12-23",
+  "source_url": "https://www.frontpages.com/austin-american-statesman/",
+  "passage": "RELEASED AND RETURNED",
+  "box": [
+   6,
+   953,
+   912,
+   74
+  ],
+  "image": "spacex-catches-both-starship-stages-first-full-orbital-recovery.jpg",
+  "sha256": "a21717c841dbbc9707261c4fa07449dfeed74363b406c37fbad638b2ab2fa1cb",
+  "shown": [
+   13.34,
+   24.45
+  ]
+ },
+ "measured": {
+  "video_sha256": "27890134aec73dc1ed0e85e9c52956308e6f2bfc2ef6345137afa2aa71ed52cc",
+  "frozen_s": 0.77,
+  "shots": 3,
+  "shortest_shot_s": 11.1,
+  "highlight_share": 0.0352
+ }
+}
