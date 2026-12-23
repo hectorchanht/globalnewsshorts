@@ -1,0 +1,46 @@
+{
+ "slug": "china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill",
+ "video": {
+  "file": "china_weighs_broader_rare_earth_curbs_possible_ban_us_chip_bill_gns.mp4",
+  "sha256": "86036f98bcceab85769eca3fb03e3a20a21714d3e6cad75bc7943135264968f4"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://www.pexels.com/video/close-up-shot-of-electronic-chip-6755158/",
+   "credit": "Stock footage: microchip close-up by Tima Miroshnichenko via Pexels, illustrative",
+   "sha256": "3b829420f54ae0c0ebd8a366366d3fd4b5fea88e4d50d49c426854b422a3022c"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://www.pexels.com/video/close-up-shot-of-a-motherboard-6755170/",
+   "credit": "Stock footage: motherboard close-up by Tima Miroshnichenko via Pexels, illustrative",
+   "sha256": "782aec192b1f30fe85c7d60e203185c56b9d2b3d755266381c2526b1f55e0112"
+  }
+ ],
+ "newspaper": {
+  "publication": "Khaleej Times",
+  "date": "2026-12-23",
+  "source_url": "https://www.frontpages.com/khaleej-times/",
+  "passage": "China against US chip restrictions. threatens",
+  "box": [
+   11,
+   746,
+   178,
+   40
+  ],
+  "image": "china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill.jpg",
+  "sha256": "686385559f5d759be71a6536a4eb830f0d588a285b26687f3b490460a507b357",
+  "shown": [
+   16.77,
+   28.77
+  ]
+ },
+ "measured": {
+  "video_sha256": "86036f98bcceab85769eca3fb03e3a20a21714d3e6cad75bc7943135264968f4",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.0624
+ }
+}
