@@ -13,6 +13,11 @@ spec.json fields:
               {"src": path or direct video URL, "kind": "footage" or "ai",
                "source_url": page it comes from, "credit": credit line}
               one per 15 s of narration is enough; a still image is refused
+  standard    the clip standard this job follows. Read it first (hectorchanht/realufo
+              showcase/README.md), then name the revision, exactly as in
+              clip_gate.STANDARDS[-1]
+  destinations  where the clip goes, default ["site", "instagram"]; an Instagram
+              clip must come out vertical 9:16
   newspaper   the real newspaper page that carries the story:
               {"image": path or direct image URL of the page,
                "publication", "date", "source_url",
@@ -30,8 +35,9 @@ mark) -> clip gate -> poster frame -> faster-whisper captions appended to
 src/transcripts.json -> clip registered in src/clips.json.
 Then run build.py + push as usual.
 
-Clip standard (Dawn conv-616, clip_gate.py): a clip without real motion or
-without the highlighted newspaper page never reaches src/clips.json. Never
+Clip standard (Dawn conv-616/620/622, clip_gate.py): a clip without real motion,
+without the highlighted newspaper page, without the standard reference, or bound
+for Instagram in any shape but 9:16 never reaches src/clips.json. Never
 invent a page or a passage: no real page found = no clip, text news only.
 
 Exits non-zero on any failure so callers can fall back loudly, never silently.
@@ -132,7 +138,7 @@ def fetch(src, out):
 
 
 def refuse(slug, errs):
-    raise SystemExit(f"CLIP GATE conv-616 FAIL {slug}\n" + "\n".join(f"  - {e}" for e in errs))
+    raise SystemExit(f"CLIP GATE FAIL {slug}\n" + "\n".join(f"  - {e}" for e in errs))
 
 
 def paper_window(dur):
@@ -292,6 +298,8 @@ def main():
     shutil.copy(page, os.path.join(SRC, "newspapers", page_name))
     manifest = {
         "slug": slug,
+        "standard": spec["standard"],
+        "destinations": spec.get("destinations") or list(clip_gate.DESTINATIONS),
         "video": {"file": src_file, "sha256": clip_gate.sha256(out_mp4)},
         "motion": [{**{k: m[k] for k in ("kind", "source_url", "credit")}, "sha256": clip_gate.sha256(p)}
                    for m, p in zip(spec["motion"], footage)],

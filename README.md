@@ -14,6 +14,15 @@ top of that file) and writes the evidence to `src/manifests/<slug>.json`. `clip_
 that lacks either: before the voice is paid for, before the clip is registered, in `build.py`, and in
 CI. No real page found means no clip: publish the text story only.
 
+Two more rules sit in the same gate:
+
+- **Instagram is vertical 9:16.** `destinations` in the spec says where the clip goes (default: site and
+  Instagram). The shape is measured on the finished clip as a viewer sees it. A clip with no
+  `destinations` is judged as an Instagram clip.
+- **Existing standard first.** `standard` in the spec names the revision of the RealUFO showcase clip
+  standard (hectorchanht/realufo `showcase/README.md`) the job followed. Known revisions:
+  `STANDARDS` in `clip_gate.py`.
+
 Tests: `python3 tests/test_clip_gate.py` (needs ffmpeg with drawtext; set `GNS_FONT` where DejaVu is
 not in `/usr/share/fonts`).
 

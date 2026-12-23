@@ -1,5 +1,6 @@
-# Clip standard (Dawn conv-616): every news clip has real slow motion and shows the
-# real newspaper page with the passage highlighted. Logic: clip_gate.py. The same gate
+# Clip standard (Dawn conv-616/620/622): every news clip has real slow motion, shows the
+# real newspaper page with the passage highlighted, names the clip standard it followed,
+# and is vertical 9:16 when it goes to Instagram. Logic: clip_gate.py. The same gate
 # runs before publish in make_short.py and build.py; this job catches a push that
 # went around them.
 name: clip-gate

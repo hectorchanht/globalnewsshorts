@@ -35,6 +35,8 @@
   "frozen_s": 0.0,
   "shots": 3,
   "shortest_shot_s": 12.0,
-  "highlight_share": 0.2009
+  "highlight_share": 0.2009,
+  "width": 720,
+  "height": 1280
  }
 }
