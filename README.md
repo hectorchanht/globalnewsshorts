@@ -17,6 +17,14 @@ CI. No real page found means no clip: publish the text story only.
 Tests: `python3 tests/test_clip_gate.py` (needs ffmpeg with drawtext; set `GNS_FONT` where DejaVu is
 not in `/usr/share/fonts`).
 
+## Source diversity
+
+Global, not personal: `source_gate.py` reads the newest 50 stories and fails when one person or outlet
+is a source of more than half of them. Reuters, Associated Press and AFP may be cited more often, but
+only next to an independent source. `build.py` refuses to build and CI fails on a breach.
+
+See the spread: `python3 source_gate.py --all`. Tests: `python3 tests/test_source_gate.py`.
+
 ## Contact
 
 - hello@globalnewsshorts.com

@@ -1,0 +1,22 @@
+# Source diversity (Dawn conv-625): global, not personal. No single person or outlet is
+# the source of more than half of the newest 50 stories. Logic: source_gate.py. build.py
+# refuses to build on the same rule; this job catches a push that went around it.
+name: source-gate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  source-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Newest stories draw on many sources
+        run: python3 source_gate.py --all
+      - name: Gate and build seams
+        if: always()
+        run: python3 tests/test_source_gate.py
