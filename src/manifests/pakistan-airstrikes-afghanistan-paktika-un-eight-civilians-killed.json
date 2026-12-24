@@ -1,0 +1,40 @@
+{
+ "slug": "pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed",
+ "video": {
+  "file": "pakistan_airstrikes_afghanistan_paktika_un_eight_civilians_killed_gns.mp4",
+  "sha256": "4f7bef73d2d5359263e0ffa3a780f1cbd77c972f8ab4dfc0c7bd798ca6de843c"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_video_of_Hindu_Kush_Range_in_Afghanistan.ogv",
+   "credit": "File footage: Hindu Kush aerial by Obakeneko via Wikimedia Commons, CC BY 3.0, illustrative",
+   "sha256": "f91d298e564c7197f93d34c08d7d547d8a333a61b5d38e7cbd6162434bb1a9ff"
+  }
+ ],
+ "newspaper": {
+  "publication": "Dawn",
+  "date": "2026-12-24",
+  "source_url": "https://www.frontpages.com/dawn/",
+  "passage": "Pakistan hits Afghanistan terror hideouts",
+  "box": [
+   5,
+   148,
+   248,
+   119
+  ],
+  "image": "pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed.jpg",
+  "sha256": "d787b060f43fa948cf20b6a557b40d2410390d516d64e8c9172e1d70acb69070",
+  "shown": [
+   15.02,
+   27.02
+  ]
+ },
+ "measured": {
+  "video_sha256": "4f7bef73d2d5359263e0ffa3a780f1cbd77c972f8ab4dfc0c7bd798ca6de843c",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.1458
+ }
+}
