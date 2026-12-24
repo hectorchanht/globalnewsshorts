@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Clip standard gate (Dawn conv-616, conv-620, conv-622). Runs before a clip can be published.
+"""Clip standard gate (Dawn conv-616, conv-620, conv-622, conv-635). Runs before a clip can be published.
 
 Rule: every generated news clip uses slow-moving motion pictures (never a still,
 never a fast cut) and shows the real newspaper page with the relevant passage
 highlighted (conv-616). A clip that goes to Instagram is vertical 9:16 (conv-620).
 Every run follows the existing RealUFO showcase clip standard and names the revision
-it followed (conv-622).
+it followed (conv-622). Newspaper material is a real report that can be traced: outlet,
+issue date and link. An AI-generated page, a stamp that says nothing ("BREAKING"), or the
+same asset shown again fails (conv-635).
 
 Each clip needs src/manifests/<slug>.json, written by make_short.py:
   slug       the clip slug
@@ -17,6 +19,9 @@ Each clip needs src/manifests/<slug>.json, written by make_short.py:
   newspaper  {"image": "<slug>.jpg" in src/newspapers/, "sha256",
               "publication", "date", "source_url", "passage",
               "box": [x, y, w, h] in page pixels, "shown": [start, end] seconds}
+  overlays   optional, any further newspaper material on screen: a list of
+             {"image", "sha256", "publication", "date", "source_url", "passage"},
+             held to the same rule as `newspaper`
   measured   {"video_sha256", "frozen_s", "shots", "shortest_shot_s",
               "highlight_share", "width", "height"}       filled by measure()
 
@@ -35,6 +40,7 @@ import os
 import re
 import subprocess
 import sys
+from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
@@ -54,6 +60,17 @@ SHAPE_SLACK = 0.01      # encoders round the pixel shape a little
 # revision. When that standard changes, read it, bring make_short.py in line, then add the new
 # revision at the end. Keep the old ones: published manifests name them.
 STANDARDS = ("hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",)
+
+# conv-635. What an image generator calls itself in our own fields ...
+GENERATED = re.compile(r"\bai[-_ ]?(generated|made)|\bgenerated (by|with)\b|midjourney|\bdall[-_ ]?e\b|"
+                       r"stable[-_ ]?diffusion|text[-_ ]to[-_ ]image|\bsynthetic\b", re.I)
+# ... and what it leaves in the file: the IPTC/C2PA source type, or its own name or prompt block.
+GENERATED_BYTES = (b"rainedAlgorithmicMedia", b"Midjourney", b"Stable Diffusion", b"tEXtparameters\0",
+                   b"iTXtparameters\0", b"tEXtprompt\0")
+# A passage made only of these words is a stamp, not a report.
+STAMP_WORDS = set("a alert big breaking bulletin classified confidential confirmed developing exclusive extra "
+                  "flash headline in just latest leaked live new news newspaper now official paper press proof "
+                  "real report secret special stamp story the today top true update urgent verified".split())
 
 
 def sha256(path):
@@ -79,7 +96,86 @@ def for_instagram(destinations):
     return not destinations or "instagram" in destinations
 
 
-def check_sources(d, need_standard=True):
+def newspaper_items(d):
+    """[(name, item)]: every piece of newspaper material the clip shows."""
+    extra = d.get("overlays")
+    return [("newspaper", d.get("newspaper"))] + [
+        (f"overlays[{i}]", o) for i, o in enumerate(extra if isinstance(extra, list) else [])]
+
+
+def _words(text):
+    return re.findall(r"[^\W_]+", text.lower())
+
+
+def check_report(name, item, published=None):
+    """conv-635: one piece of newspaper material is a real, traceable report."""
+    if not isinstance(item, dict):
+        return [f"{name} must be an object with its source"]
+    errs = [f"{name}.{k} is missing" for k in ("image", "publication", "date", "source_url", "passage")
+            if not _text(item, k)]
+    url, day = _text(item, "source_url"), _text(item, "date")
+    if url and not re.match(r"https?://[^/\s]+\.[^/\s]+", url):
+        errs.append(f"{name}.source_url must link the real page")
+    elif re.match(r"https?://([^/]*\.)?globalnewsshorts\.com(/|$)", url, re.I):
+        errs.append(f"{name}.source_url is our own site: link the outlet's page")
+    if day:
+        try:
+            if not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
+                raise ValueError(day)
+            # papers in the east carry tomorrow's date already
+            if date.fromisoformat(day) > date.fromisoformat(published or date.today().isoformat()) + timedelta(1):
+                errs.append(f"{name}.date {day} is after the clip itself: no such issue exists yet")
+        except ValueError:
+            errs.append(f"{name}.date must be the issue date, YYYY-MM-DD")
+    said = " ".join(_text(item, k) for k in ("image", "publication", "source_url", "credit"))
+    if item.get("kind", "scan") != "scan" or item.get("generated") or GENERATED.search(said):
+        errs.append(f"{name} is AI-generated: only a real newspaper page may be shown")
+    words = _words(_text(item, "passage"))
+    if _text(item, "passage") and set(words) <= STAMP_WORDS:
+        errs.append(f"{name}.passage \"{_text(item, 'passage')}\" is a stamp, not a report: it tells the viewer nothing")
+    return errs
+
+
+def check_repeats(d):
+    """The same asset, or the same words, twice in one clip."""
+    errs, seen = [], {}
+    for name, item in newspaper_items(d):
+        if not isinstance(item, dict):
+            continue
+        for key in {("image", _text(item, "image")), ("image", _text(item, "sha256")),
+                    ("passage", " ".join(_words(_text(item, "passage"))))}:
+            if key[1] and seen.setdefault(key, name) != name:
+                errs.append(f"{name} repeats the {key[0]} of {seen[key]}: show each report once")
+    return sorted(set(errs))
+
+
+def generated_file(path):
+    """The page file itself says an image generator made it."""
+    with open(path, "rb") as f:
+        data = f.read()
+    return any(mark in data for mark in GENERATED_BYTES)
+
+
+def shown_before(m, others):
+    """Slug of another clip that already shows the same words from the same page, else None."""
+    def key(x):
+        p = x.get("newspaper") if isinstance(x, dict) else None
+        return (_text(p, "publication").lower(), _text(p, "date"), " ".join(_words(_text(p, "passage"))))
+    return next((o["slug"] for o in others if o.get("slug") != m.get("slug") and key(o) == key(m)), None)
+
+
+def published_manifests(root=ROOT):
+    folder = os.path.join(root, "src", "manifests")
+    out = []
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if name.endswith(".json"):
+            m = json.load(open(os.path.join(folder, name)))
+            if isinstance(m, dict) and m.get("slug"):
+                out.append(m)
+    return out
+
+
+def check_sources(d, need_standard=True, published=None):
     """What every clip must carry; same shape in the spec and the manifest."""
     errs = []
     if need_standard and not _text(d, "standard"):
@@ -107,11 +203,11 @@ def check_sources(d, need_standard=True):
     if not isinstance(paper, dict) or not paper:
         errs.append("no newspaper highlight: give the real page and the passage in `newspaper`")
         return errs
-    for k in ("image", "publication", "date", "source_url", "passage"):
-        if not _text(paper, k):
-            errs.append(f"newspaper.{k} is missing")
-    if _text(paper, "source_url") and not _text(paper, "source_url").startswith(("http://", "https://")):
-        errs.append("newspaper.source_url must link the real page")
+    if not isinstance(d.get("overlays", []), list):
+        errs.append("overlays must be a list")
+    for name, item in newspaper_items(d):
+        errs += check_report(name, item, published or d.get("upload_date"))
+    errs += check_repeats(d)
     box = paper.get("box")
     if not _numbers(box, 4) or min(box[2:]) <= 0 or min(box[:2]) < 0:
         errs.append("newspaper.box must be [x, y, w, h] in page pixels, around the passage")
@@ -128,7 +224,7 @@ def image_size(path):
 
 def check_page(path, box):
     w, h = image_size(path)
-    errs = []
+    errs = ["newspaper page is AI-generated, its own metadata says so"] if generated_file(path) else []
     if w < MIN_PAGE_W:
         errs.append(f"newspaper page is {w}px wide, under {MIN_PAGE_W}: it cannot be read")
     if box[0] + box[2] > w or box[1] + box[3] > h:
@@ -138,7 +234,7 @@ def check_page(path, box):
 
 def check_manifest(m, clip, root=ROOT, need_standard=True):
     """Manifest against the files on disk. No ffmpeg, so build.py can run it every time."""
-    errs = check_sources(m, need_standard)
+    errs = check_sources(m, need_standard, clip.get("upload_date"))
     if m.get("slug") != clip["slug"]:
         errs.append("manifest slug does not match the clip")
     video = m.get("video") or {}
@@ -152,13 +248,19 @@ def check_manifest(m, clip, root=ROOT, need_standard=True):
         actual = sha256(path)
         if video.get("sha256") != actual:
             errs.append("video changed after the manifest was written")
-    paper = m.get("newspaper")
-    if isinstance(paper, dict) and _text(paper, "image"):
-        page = os.path.join(root, "src", "newspapers", os.path.basename(paper["image"]))
+    for name, item in newspaper_items(m):
+        if not isinstance(item, dict) or not _text(item, "image"):
+            continue
+        page = os.path.join(root, "src", "newspapers", os.path.basename(item["image"]))
         if not os.path.exists(page):
-            errs.append(f"newspaper page missing: src/newspapers/{os.path.basename(paper['image'])}")
-        elif paper.get("sha256") != sha256(page):
-            errs.append("newspaper page changed after the manifest was written")
+            errs.append(f"{name} page missing: src/newspapers/{os.path.basename(item['image'])}")
+            continue
+        if item.get("sha256") != sha256(page):
+            errs.append(f"{name} page changed after the manifest was written")
+        if generated_file(page):
+            errs.append(f"{name} page is AI-generated, its own metadata says so")
+    paper = m.get("newspaper")
+    if isinstance(paper, dict):
         shown = paper.get("shown")
         if not _numbers(shown, 2) or shown[1] - shown[0] < MIN_SHOWN_S:
             errs.append(f"newspaper.shown must be [start, end] and last at least {MIN_SHOWN_S:g}s")
@@ -256,8 +358,8 @@ def check_clips(clips, root=ROOT, remeasure=0):
     legacy, no_reference = set(old["slugs"]), set(old.get("no_standard_reference", []))
     todo = [c for c in clips if c["slug"] not in legacy]
     newest = {c["slug"] for c in sorted(todo, key=lambda c: c["upload_date"])[-remeasure:]} if remeasure else set()
-    out = {}
-    for c in todo:
+    out, seen = {}, []
+    for c in sorted(todo, key=lambda c: c["upload_date"]):      # of two clips alike, the later one repeats
         path = os.path.join(root, "src", "manifests", c["slug"] + ".json")
         if not os.path.exists(path):
             out[c["slug"]] = ["no manifest: no motion source and no newspaper highlight on record"]
@@ -266,6 +368,10 @@ def check_clips(clips, root=ROOT, remeasure=0):
             m = json.load(open(path))
             errs = (check_manifest(m, c, root, c["slug"] not in no_reference) if isinstance(m, dict)
                     else ["manifest is not an object"])
+            if isinstance(m, dict):
+                if shown_before(m, seen):
+                    errs.append(f"newspaper passage already shown in {shown_before(m, seen)}: a repeated stamp")
+                seen.append(m)
         except ValueError as e:
             errs = [f"manifest unreadable: {e}"]
         if not errs and c["slug"] in newest:

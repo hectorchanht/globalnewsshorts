@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Seams of the clip standard (conv-616, conv-620, conv-622). Run: python3 tests/test_clip_gate.py
+"""Seams of the clip standard (conv-616, conv-620, conv-622, conv-635). Run: python3 tests/test_clip_gate.py
 Needs ffmpeg with drawtext; every video and page here is made on the spot."""
 import copy
 import json
@@ -140,6 +140,77 @@ class Pipeline(Base):
             self.make(self.spec())
         self.assertIn("1280x720 is not 9:16", str(e.exception))
         self.assertEqual(self.registered(), [])
+
+    def test_newspaper_material_is_a_real_traceable_report(self):        # conv-635
+        def errors(**change):
+            spec = self.spec()
+            spec["newspaper"].update(change)
+            return " / ".join(clip_gate.check_sources(spec))
+        self.assertEqual(errors(), "")
+        self.assertEqual(errors(kind="scan", passage="War ends"), "")
+        self.assertEqual(errors(passage="AI-generated images flood election"), "")     # news about AI is news
+        self.assertEqual(errors(date="2026-12-24"), "")                                # already tomorrow in the east
+        # a generated page fails without a source, and also with one
+        self.assertIn("AI-generated", errors(kind="ai", publication="", date="", source_url=""))
+        self.assertIn("source_url is missing", errors(kind="ai", publication="", date="", source_url=""))
+        for bad in ({"kind": "ai"}, {"generated": True}, {"credit": "AI-generated front page"},
+                    {"publication": "Midjourney"}, {"image": "stable_diffusion_page.png"}):
+            self.assertIn("AI-generated", errors(**bad), bad)
+        for bad in ("yesterday", "December 2026", "2026-13-40", "20261222"):
+            self.assertIn("issue date", errors(date=bad), bad)
+        self.assertIn("no such issue", errors(date="2026-12-25"))
+        for bad in ("https://", "front page", "https://nowhere"):
+            self.assertIn("must link", errors(source_url=bad), bad)
+        self.assertIn("our own site", errors(source_url="https://www.globalnewsshorts.com/news/x/"))
+        for stamp in ("BREAKING NEWS", "Exclusive!", "TOP SECRET", "***"):
+            self.assertIn("is a stamp", errors(passage=stamp), stamp)
+
+    def test_repeated_stamp_asset_fails(self):                            # conv-635
+        stamp = {"image": "stamp.png", "sha256": "ab", "publication": "The Example", "date": "2026-12-22",
+                 "source_url": "https://example.org/2", "passage": "Port order takes effect Monday"}
+        spec = self.spec()
+        spec["overlays"] = [stamp]
+        self.assertEqual(clip_gate.check_sources(spec), [])
+        for again in (stamp, {**stamp, "image": "copy.png", "passage": "Other words here"},
+                      {**stamp, "image": "copy.png", "sha256": "cd"}):
+            spec["overlays"] = [stamp, again]
+            self.assertIn("overlays[1] repeats", " ".join(clip_gate.check_sources(spec)))
+        spec["overlays"] = [{"image": "stamp.png"}]
+        self.assertIn("overlays[0].source_url is missing", " ".join(clip_gate.check_sources(spec)))
+        spec["overlays"] = [stamp]
+        with self.assertRaises(SystemExit) as e:
+            self.make(spec)
+        self.assertIn("draws no overlays", str(e.exception))
+
+    def test_generated_page_and_reused_passage_stop_before_the_paid_voice(self):      # conv-635
+        fake = os.path.join(self.root, "fake.png")
+        real = open(self.page, "rb").read()
+        with open(fake, "wb") as f:
+            f.write(real + b"http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia")
+        spec = self.spec()
+        spec["newspaper"]["image"] = fake
+        with self.assertRaises(SystemExit) as e:
+            self.make(spec)
+        self.assertIn("its own metadata says so", str(e.exception))
+        self.tts.assert_not_called()
+
+        self.make(self.spec())
+        with self.assertRaises(SystemExit) as e:
+            self.make({**self.spec(), "slug": "second-story"})
+        self.assertIn("already shown in harbour-reopens", str(e.exception))
+        self.tts.assert_not_called()
+        self.assertEqual(self.registered(), [CLIP["slug"]])
+
+        # and the same faults in clips that went around make_short.py
+        src = os.path.join(self.root, "src")
+        first = json.load(open(os.path.join(src, "manifests", CLIP["slug"] + ".json")))
+        json.dump({**first, "slug": "second-story"}, open(os.path.join(src, "manifests", "second-story.json"), "w"))
+        clips = [{**CLIP, "slug": "second-story", "upload_date": "2026-12-24"}, CLIP]
+        failed = clip_gate.check_clips(clips, self.root)[0]
+        self.assertEqual(list(failed), ["second-story"])
+        self.assertIn("already shown in harbour-reopens", " ".join(failed["second-story"]))
+        shutil.copy(fake, os.path.join(src, "newspapers", first["newspaper"]["image"]))
+        self.assertIn("its own metadata", " ".join(clip_gate.check_clips([CLIP], self.root)[0][CLIP["slug"]]))
 
     def test_a_still_is_not_a_motion_source(self):
         spec = self.spec()

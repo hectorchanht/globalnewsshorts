@@ -20,7 +20,7 @@ spec.json fields:
               clip must come out vertical 9:16
   newspaper   the real newspaper page that carries the story:
               {"image": path or direct image URL of the page,
-               "publication", "date", "source_url",
+               "publication", "date" (issue date, YYYY-MM-DD), "source_url",
                "passage": the words to highlight, exactly as printed,
                "box": [x, y, w, h] of that passage in page pixels}
   source      source line for the clip page, e.g.
@@ -37,7 +37,9 @@ Then run build.py + push as usual.
 
 Clip standard (Dawn conv-616/620/622, clip_gate.py): a clip without real motion,
 without the highlighted newspaper page, without the standard reference, or bound
-for Instagram in any shape but 9:16 never reaches src/clips.json. Never
+for Instagram in any shape but 9:16 never reaches src/clips.json. The page is a real report
+(conv-635): an AI-generated page, a stamp such as "BREAKING", or a passage an
+earlier clip already showed is refused before the paid voice. Never
 invent a page or a passage: no real page found = no clip, text news only.
 
 Exits non-zero on any failure so callers can fall back loudly, never silently.
@@ -294,6 +296,10 @@ def main():
     slug = spec["slug"]
     errs = clip_gate.check_sources(spec) + check_layout(
         spec["title"], [text for _, _, text in caption_chunks(spec["script"], 1)])
+    if spec.get("overlays"):
+        errs.append("this renderer draws no overlays: put the report in `newspaper`")
+    if before := clip_gate.shown_before(spec, clip_gate.published_manifests(os.path.dirname(SRC))):
+        errs.append(f"newspaper passage already shown in {before}: find the report of this story")
     if errs:
         refuse(slug, errs)
     os.makedirs(WORK, exist_ok=True)
