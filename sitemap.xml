@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-china-extend-trade-truce-six-months-july-2027/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/peru-landslide-san-gaban-death-toll-54-el-nino/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -508,6 +509,7 @@
 <url><loc>https://globalnewsshorts.com/tags/jamieson-greer/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/busan-agreement/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/world-economy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/christmas-ceasefire/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1780,6 +1782,17 @@
 <video:description>The United States and China have extended their trade truce by six months to July 10, 2027, Washington announced on Wednesday and Beijing confirmed on Thursday. The deal keeps tariffs low and eases export restrictions, including on rare earths, though a new US chip bill could still strain it. Narrated summary by Global News Shorts, based on Associated Press, Bloomberg and Xinhua reporting. File footage: container ships at Wando Welch Terminal, South Carolina, USDA media by Lance Cheung via Wikimedia Commons, public domain, illustrative. Newspaper page: China Daily, 25 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/us-china-extend-trade-truce-six-months-july-2027.mp4</video:content_loc>
 <video:duration>49</video:duration>
+<video:publication_date>2026-12-24</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8.jpg</video:thumbnail_loc>
+<video:title>Ukraine Christmas Ceasefire Largely Holds as Kyiv and European Allies Push for Extension to January 8</video:title>
+<video:description>The first of three US-brokered 48-hour holiday ceasefires between Russia and Ukraine largely held on Thursday, with no major assaults or long-range strikes reported, though both sides accused each other of violations. Kyiv and European allies called for one continuous ceasefire to 8 January; the Kremlin said no such decision had been made. Narrated summary by Global News Shorts, based on Reuters, BBC News and President of Ukraine reporting. File footage: Kyiv after Russian shelling, 10 October 2022, State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative. Newspaper page: El País, 25 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8.mp4</video:content_loc>
+<video:duration>58</video:duration>
 <video:publication_date>2026-12-24</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

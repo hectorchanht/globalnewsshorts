@@ -1,0 +1,40 @@
+{
+ "slug": "ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8",
+ "video": {
+  "file": "ukraine_christmas_ceasefire_largely_holds_allies_push_extension_january_8_gns.mp4",
+  "sha256": "bb824edf2add6c31ec8a45897d18a0312df93736c71aa142f83d39c90717d859"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kyiv_after_Russian_shelling,_2022-10-10_(001).webm",
+   "credit": "File footage: Kyiv after Russian shelling, 10 October 2022, State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative",
+   "sha256": "c2cdf5f4c01686ee4c13561c125bb3177dd776d6917ced6a7ecb9c515659a76b"
+  }
+ ],
+ "newspaper": {
+  "publication": "El País",
+  "date": "2026-12-25",
+  "source_url": "https://www.frontpages.com/el-pais/",
+  "passage": "Ucrania cierra su año más sangriento desde el inicio de la invasión",
+  "box": [
+   968,
+   344,
+   202,
+   186
+  ],
+  "image": "ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8.jpg",
+  "sha256": "adebbdeb1b77ccdb4993b38d09e30f1362bec20ba524f76babaa76ec8d28b55e",
+  "shown": [
+   17.5,
+   29.5
+  ]
+ },
+ "measured": {
+  "video_sha256": "bb824edf2add6c31ec8a45897d18a0312df93736c71aa142f83d39c90717d859",
+  "frozen_s": 0.0,
+  "shots": 5,
+  "shortest_shot_s": 4.57,
+  "highlight_share": 0.0827
+ }
+}
