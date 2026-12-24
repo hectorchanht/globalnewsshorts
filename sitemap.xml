@@ -5,6 +5,8 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/peru-landslide-san-gaban-death-toll-54-el-nino/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russian-barrage-kills-at-least-16-ukraine-eve-christmas-ceasefire/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-gives-hamas-90-days-disarm-eisenkot-trump-talks/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -485,6 +487,15 @@
 <url><loc>https://globalnewsshorts.com/tags/starlink/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/rare-earths/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/netherlands/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/san-gabán/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/puno/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/landslide/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/interoceanic-highway/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/huancavelica/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/andes/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/secretary-general/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/antónio-guterres/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/new-york/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1713,6 +1724,28 @@
 <video:description>China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for US legislation targeting its access to advanced AI chips and chipmaking equipment, Reuters reported, citing two people familiar with the matter. Beijing is also weighing controls on foreign-made equipment containing Chinese rare earths. Narrated summary by Global News Shorts, based on Reuters, Xinhua and Dow Jones reporting. Stock footage: microchip and motherboard close-ups by Tima Miroshnichenko via Pexels, illustrative. Newspaper page: Khaleej Times, 23 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill.mp4</video:content_loc>
 <video:duration>56</video:duration>
+<video:publication_date>2026-12-23</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/peru-landslide-san-gaban-death-toll-54-el-nino/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/peru-landslide-san-gaban-death-toll-54-el-nino.jpg</video:thumbnail_loc>
+<video:title>Peru Landslide Death Toll Climbs to 54, With 60 Missing, as El Niño Rains Batter the Andes</video:title>
+<video:description>A landslide near San Gabán in Peru&#x27;s Puno region has killed at least 54 people and left 60 missing after El Niño rains buried vehicles, including two passenger buses, on the Interoceanic Highway on Monday night. More than 100 people were injured. Narrated summary by Global News Shorts, based on Reuters and AFP reporting. File footage: 2018 Naga landslide aerial survey, Office of the Presidential Assistant for the Visayas via Wikimedia Commons, public domain — illustrative, not the Peru disaster. Newspaper page: El Comercio (Peru), 23 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/peru-landslide-san-gaban-death-toll-54-el-nino.mp4</video:content_loc>
+<video:duration>47</video:duration>
+<video:publication_date>2026-12-23</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman.jpg</video:thumbnail_loc>
+<video:title>UN Appoints Catherine Pollard as Caretaker Secretary-General, First Woman to Lead the Organisation</video:title>
+<video:description>Catherine Pollard was sworn in on Wednesday as caretaker secretary-general of the United Nations, the first woman to lead the organisation, after the General Assembly acted on a Security Council recommendation following months of deadlock over a permanent successor to António Guterres. She will serve from 1 January to 28 February 2027. Narrated summary by Global News Shorts, based on UN News, Xinhua and The Hindu BusinessLine reporting. Stock footage: New York City skyscrapers aerial via Mixkit, illustrative. Newspaper page: Dawn, 24 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman.mp4</video:content_loc>
+<video:duration>50</video:duration>
 <video:publication_date>2026-12-23</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
