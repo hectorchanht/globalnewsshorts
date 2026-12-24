@@ -502,6 +502,10 @@ def build():
     import clip_gate
     if not clip_gate.report(clip_gate.check_clips(CLIPS)):
         raise SystemExit("build refused: a clip breaks the clip standard (see clip_gate.py)")
+    # Source diversity (conv-625): no single person or outlet feeds the site
+    import source_gate
+    if not source_gate.report(source_gate.check(NEWS, CLIPS)):
+        raise SystemExit("build refused: the newest stories lean on one source (see source_gate.py)")
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
     os.makedirs(DIST)
