@@ -1,0 +1,40 @@
+{
+ "slug": "us-china-extend-trade-truce-six-months-july-2027",
+ "video": {
+  "file": "us_china_extend_trade_truce_six_months_july_2027_gns.mp4",
+  "sha256": "b4c2b942fe4532f1ba5114759f8bd62679eceedf81e3fcea0d4321638be20851"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20201119-TFAA-LSC-0044-CLIPX2_5.webm",
+   "credit": "File footage: container ships at Wando Welch Terminal, South Carolina, USDA media by Lance Cheung via Wikimedia Commons, public domain, illustrative",
+   "sha256": "bddf78d7c67dff06c69bafe5bda651111b6dce48e5fc8448af0ff4527cf28c88"
+  }
+ ],
+ "newspaper": {
+  "publication": "China Daily",
+  "date": "2026-12-25",
+  "source_url": "https://www.frontpages.com/china-daily/",
+  "passage": "China, US extend trade provisions",
+  "box": [
+   5,
+   195,
+   245,
+   140
+  ],
+  "image": "us-china-extend-trade-truce-six-months-july-2027.jpg",
+  "sha256": "605ca042e6a42e09036fef67fff5a7cdc3439f6a94c2a7d80320fdb36c63b59b",
+  "shown": [
+   14.72,
+   26.72
+  ]
+ },
+ "measured": {
+  "video_sha256": "b4c2b942fe4532f1ba5114759f8bd62679eceedf81e3fcea0d4321638be20851",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.1632
+ }
+}
