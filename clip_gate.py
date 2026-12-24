@@ -18,7 +18,8 @@ Each clip needs src/manifests/<slug>.json, written by make_short.py:
   motion     [{"kind": "footage"|"ai", "source_url", "credit", "sha256"}]
   newspaper  {"image": "<slug>.jpg" in src/newspapers/, "sha256",
               "publication", "date", "source_url", "passage",
-              "box": [x, y, w, h] in page pixels, "shown": [start, end] seconds}
+              "box": [x, y, w, h] in page pixels, "shown": [start, end] seconds,
+              "image_url": where the page image was fetched, when it was a link}
   overlays   optional, any further newspaper material on screen: a list of
              {"image", "sha256", "publication", "date", "source_url", "passage"},
              held to the same rule as `newspaper`

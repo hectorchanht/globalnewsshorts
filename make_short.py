@@ -354,7 +354,9 @@ def main():
         "motion": [{**{k: m[k] for k in ("kind", "source_url", "credit")}, "sha256": clip_gate.sha256(p)}
                    for m, p in zip(spec["motion"], footage)],
         "newspaper": {**{k: paper[k] for k in ("publication", "date", "source_url", "passage", "box")},
-                      "image": page_name, "sha256": clip_gate.sha256(page), "shown": shown},
+                      "image": page_name, "sha256": clip_gate.sha256(page), "shown": shown,
+                      # a front-page site's link shows another issue tomorrow; the image link keeps the day
+                      **({"image_url": paper["image"]} if paper["image"].startswith(("http://", "https://")) else {})},
         "measured": clip_gate.measure(out_mp4, shown),
     }
     errs = clip_gate.check_manifest(manifest, {"slug": slug, "src_file": src_file})

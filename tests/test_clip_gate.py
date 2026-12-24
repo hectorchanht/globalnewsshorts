@@ -212,6 +212,16 @@ class Pipeline(Base):
         shutil.copy(fake, os.path.join(src, "newspapers", first["newspaper"]["image"]))
         self.assertIn("its own metadata", " ".join(clip_gate.check_clips([CLIP], self.root)[0][CLIP["slug"]]))
 
+    def test_the_page_keeps_the_link_it_was_fetched_from(self):           # conv-635
+        url = "https://img.example.org/2026/12/22/the-example.png"
+        real = make_short.fetch
+        spec = self.spec()
+        spec["newspaper"]["image"] = url
+        with mock.patch.object(make_short, "fetch", lambda src, out: real(self.page if src == url else src, out)):
+            self.make(spec)
+        m = json.load(open(os.path.join(self.root, "src", "manifests", CLIP["slug"] + ".json")))
+        self.assertEqual(m["newspaper"]["image_url"], url)
+
     def test_a_still_is_not_a_motion_source(self):
         spec = self.spec()
         spec["motion"][0]["src"] = self.still
