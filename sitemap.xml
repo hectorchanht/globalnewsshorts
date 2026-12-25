@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-china-extend-trade-truce-six-months-july-2027/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/un-appoints-catherine-pollard-caretaker-secretary-general-first-woman/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/peru-landslide-san-gaban-death-toll-54-el-nino/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/china-weighs-broader-rare-earth-curbs-possible-ban-us-chip-bill/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -510,6 +511,9 @@
 <url><loc>https://globalnewsshorts.com/tags/busan-agreement/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/world-economy/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/christmas-ceasefire/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/yanbu/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/oil-refinery/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ballistic-missile/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1793,6 +1797,17 @@
 <video:description>The first of three US-brokered 48-hour holiday ceasefires between Russia and Ukraine largely held on Thursday, with no major assaults or long-range strikes reported, though both sides accused each other of violations. Kyiv and European allies called for one continuous ceasefire to 8 January; the Kremlin said no such decision had been made. Narrated summary by Global News Shorts, based on Reuters, BBC News and President of Ukraine reporting. File footage: Kyiv after Russian shelling, 10 October 2022, State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative. Newspaper page: El País, 25 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8.mp4</video:content_loc>
 <video:duration>58</video:duration>
+<video:publication_date>2026-12-24</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile.jpg</video:thumbnail_loc>
+<video:title>Houthis Claim Attacks on Saudi Energy Sites in Riyadh and Yanbu as Coalition Says It Intercepted Missile and Drones</video:title>
+<video:description>Yemen&#x27;s Houthis claimed attacks on a Riyadh power station and refinery and a distillation tower at the Yanbu refinery, saying a fire broke out, while the Saudi-led coalition said it intercepted a ballistic missile towards eastern Saudi Arabia and four drones fired at Riyadh, with no injuries and no damage independently confirmed. Narrated summary by Global News Shorts, based on Al Jazeera, Reuters and ANI reporting. File footage: oil tanker Niovi in the Strait of Hormuz, 3 May 2023, U.S. Navy via Wikimedia Commons, public domain, illustrative. Newspaper page: Arab News, 25 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-24</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

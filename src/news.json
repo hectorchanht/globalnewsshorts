@@ -3355,5 +3355,38 @@
         "url": "https://www.president.gov.ua/en/news/kozhnu-godinu-tishi-u-vijni-mi-vikoristayemo-dlya-zahistu-zh-107953"
       }
     ]
+  },
+  {
+    "slug": "houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile",
+    "title": "Houthis Claim Attacks on Saudi Energy Sites in Riyadh and Yanbu as Coalition Says It Intercepted Missile and Drones",
+    "summary": "Yemen's Houthis claimed on Thursday that they had attacked three energy sites in Saudi Arabia: power station number 10 in Riyadh, the Riyadh refinery and a distillation tower at the Yanbu refinery on the Red Sea coast, where they said a fire broke out, and they later also claimed an attack on the Shedgum gas plant in the Eastern Province. The Saudi-led coalition said it intercepted and destroyed a ballistic missile fired towards eastern Saudi Arabia, with falling debris causing no injuries, and that hours earlier it had intercepted four Houthi drones fired at Riyadh. Saudi authorities and Aramco did not immediately respond to the damage claims, and no damage at the named sites has been independently confirmed.",
+    "why": "Yanbu is Saudi Arabia's main route for exporting oil without using the Strait of Hormuz, so a confirmed hit there would carry global energy consequences, while the gap between the Houthi claims and any confirmed damage shows how hard the real impact of the resumed cross-border fighting is to establish.",
+    "categories": [
+      "Houthis",
+      "Saudi Arabia",
+      "Yemen",
+      "Riyadh",
+      "Yanbu",
+      "Oil Refinery",
+      "Ballistic Missile",
+      "Red Sea",
+      "Energy",
+      "World"
+    ],
+    "published_at": "2026-12-24",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rssLinked"
+      },
+      {
+        "name": "Reuters via KRRO",
+        "url": "https://krro.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/"
+      },
+      {
+        "name": "ANI via New Kerala",
+        "url": "https://www.newkerala.com/news/a/houthis-claim-attacks-riyadh-power-station-saudi-refineries-985.htm"
+      }
+    ]
   }
 ]

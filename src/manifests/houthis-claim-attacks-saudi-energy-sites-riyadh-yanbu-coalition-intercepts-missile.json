@@ -1,0 +1,40 @@
+{
+ "slug": "houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile",
+ "video": {
+  "file": "houthis_claim_attacks_saudi_energy_sites_riyadh_yanbu_coalition_intercepts_missile_gns.mp4",
+  "sha256": "7eb214c7a7230efb86ca98994fdeaee445f4584a6e580fde983495e83df86e35"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker_Niovi_seized_by_Iran%27s_Islamic_Revolutionary_Guard_Corps_Navy.webm",
+   "credit": "File footage: oil tanker Niovi in the Strait of Hormuz, 3 May 2023, U.S. Navy via Wikimedia Commons, public domain, illustrative",
+   "sha256": "28b965d2797c0ffe18a27f251509874a59ff2ffdcfa0588be81c93aeb5082192"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2026-12-25",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "Meanwhile, a ballistic missile launched by the Houthi militia toward eastern Saudi Arabia was intercepted",
+  "box": [
+   798,
+   1232,
+   182,
+   178
+  ],
+  "image": "houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile.jpg",
+  "sha256": "c84cdbaf6fa90d1ed280a3aed1840c4f69f5f16b2ceab3fd261b6d094586c86d",
+  "shown": [
+   15.36,
+   27.36
+  ]
+ },
+ "measured": {
+  "video_sha256": "7eb214c7a7230efb86ca98994fdeaee445f4584a6e580fde983495e83df86e35",
+  "frozen_s": 0.6,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.0677
+ }
+}
