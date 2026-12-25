@@ -1,0 +1,46 @@
+{
+ "slug": "sudan-army-repels-rsf-cross-border-attack-ethiopia-gedaref",
+ "video": {
+  "file": "sudan_army_repels_rsf_cross_border_attack_ethiopia_gedaref_gns.mp4",
+  "sha256": "15e099df077eeb11f5dbd7b02294171076074d21f1283ecafc52bda5c97e58f4"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khartoum_at_night_from_above_-_Aug_25,_2012.webm",
+   "credit": "File footage: Khartoum at night from above, 2012, amk252 via Wikimedia Commons, CC BY 3.0, illustrative",
+   "sha256": "af64ae961b66aa65192fd0df8d904a60c27f76f82eeab62b7eed0e659713e33e"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:El_Ikhwa_Building_Khartoum_Sudan_1970_Designed_by_Abdel-Moneim_Mustafa_6.webm",
+   "credit": "File footage: El Ikhwa Building, Khartoum, Sudan, via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "345d8e551de27af885bf84b08d1db0d63906c534fdb56443bdf31059764928fa"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2026-12-26",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "Sudanese army repels paramilitary's cross-border attack from Ethiopia",
+  "box": [
+   330,
+   682,
+   460,
+   80
+  ],
+  "image": "sudan-army-repels-rsf-cross-border-attack-ethiopia-gedaref.jpg",
+  "sha256": "0a722ce8580aa4a28c37e2fe9b4260e596bf5dfde852f9cb8030e6b0344470cd",
+  "shown": [
+   15.13,
+   27.13
+  ]
+ },
+ "measured": {
+  "video_sha256": "15e099df077eeb11f5dbd7b02294171076074d21f1283ecafc52bda5c97e58f4",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "highlight_share": 0.0751
+ }
+}
