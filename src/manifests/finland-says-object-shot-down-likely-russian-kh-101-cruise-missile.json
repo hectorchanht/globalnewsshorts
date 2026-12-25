@@ -1,0 +1,46 @@
+{
+ "slug": "finland-says-object-shot-down-likely-russian-kh-101-cruise-missile",
+ "video": {
+  "file": "finland_says_object_shot_down_likely_russian_kh_101_cruise_missile_gns.mp4",
+  "sha256": "9c409623f5affcc96d2ca3bd1996c4d1b5e0ccc49f38f05a4024b9941f1f46b0"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tu-95MS_fired_Kh-101_cruise_missiles_at_ISIS_objects_in_SYRIA.webm",
+   "credit": "File footage: Russian Tu-95MS strategic bomber, 2017, Russian Ministry of Defence via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "718c3fbbefb4b254a312cbc9ba577bfb82c3ece807260b68468c5e5a6ff10ce2"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tu-95MS_fired_Kh-101_cruise_missiles_at_ISIS_objects_in_SYRIA.webm",
+   "credit": "File footage: Russian Tu-95MS strategic bomber, 2017, Russian Ministry of Defence via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "0096bddea6c6c2deedc2ccf057b4e208190196528cce48288c99c2449dbf0086"
+  }
+ ],
+ "newspaper": {
+  "publication": "Hufvudstadsbladet",
+  "date": "2026-12-24",
+  "source_url": "https://www.frontpages.com/hufvudstadsbladet/",
+  "passage": "11 Nyheter. Misstänkt drönare",
+  "box": [
+   40,
+   740,
+   140,
+   48
+  ],
+  "image": "finland-says-object-shot-down-likely-russian-kh-101-cruise-missile.jpg",
+  "sha256": "e9f75bb42fea208638978a593aef999feff40855058e34dc864fa75a32b766a4",
+  "shown": [
+   15.77,
+   27.77
+  ]
+ },
+ "measured": {
+  "video_sha256": "9c409623f5affcc96d2ca3bd1996c4d1b5e0ccc49f38f05a4024b9941f1f46b0",
+  "frozen_s": 0.0,
+  "shots": 4,
+  "shortest_shot_s": 11.3,
+  "highlight_share": 0.0587
+ }
+}
