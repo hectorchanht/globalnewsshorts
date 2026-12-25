@@ -1,0 +1,46 @@
+{
+ "slug": "trump-decide-cuba-military-action-couple-weeks-china-cease-threats",
+ "video": {
+  "file": "trump_decide_cuba_military_action_couple_weeks_china_cease_threats_gns.mp4",
+  "sha256": "36c9f06b3da1ef6e97344135b53c3ee85fa52452571f6e14cfff7c65728c1120"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Strato_en_El_Centro_(Havano).webm",
+   "credit": "File footage: Havana, Cuba, 2017, RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "af20cac92504e38e4df58fcaea63e5cf510f98c7fda2c6beb13584fc3d44a176"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Calzada_de_Managua_(Havana).webm",
+   "credit": "File footage: Havana, Cuba, 2017, RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "5c3449e673cb2bfaa4b113c3c218dcf3a013fc05e4694f757093ecd274bb7eb2"
+  }
+ ],
+ "newspaper": {
+  "publication": "Le Monde",
+  "date": "2026-12-25",
+  "source_url": "https://www.frontpages.com/le-monde/",
+  "passage": "Les Etats-Unis accentuent leur pression sur Cuba",
+  "box": [
+   5,
+   298,
+   785,
+   50
+  ],
+  "image": "trump-decide-cuba-military-action-couple-weeks-china-cease-threats.jpg",
+  "sha256": "9c26c654280e7d913c92b501dc0b58ece56aa2e3486d64b464cbcd5649e807e5",
+  "shown": [
+   14.21,
+   26.06
+  ]
+ },
+ "measured": {
+  "video_sha256": "36c9f06b3da1ef6e97344135b53c3ee85fa52452571f6e14cfff7c65728c1120",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 11.83,
+  "highlight_share": 0.027
+ }
+}
