@@ -1,0 +1,46 @@
+{
+ "slug": "pope-leo-christmas-wake-up-call-ai-gaza-ukraine-sudan",
+ "video": {
+  "file": "pope_leo_christmas_wake_up_call_ai_gaza_ukraine_sudan_gns.mp4",
+  "sha256": "fbc090ca6fe69c8cd4691c1b8bb0b48defacc6d5f4cd081ec1332d6af83ecbe4"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+   "credit": "File footage: St. Peter's Square, Vatican, 2025, Quahadi via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "fdbdbe81b706442aff21a624303abd314115beb6d9c0a6275315aa0fc763a850"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:020250518_inaugutation_mass_of_the_pontificate.webm",
+   "credit": "File footage: inauguration Mass of Pope Leo XIV's pontificate, 2025, Marsilar via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "c8053092994c0027b8d377e57b161a3a9c5fa1f950e40b979ac444e216351398"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2026-12-26",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "Pope prays for end to ‘darkness’ in Gaza",
+  "box": [
+   652,
+   283,
+   140,
+   82
+  ],
+  "image": "pope-leo-christmas-wake-up-call-ai-gaza-ukraine-sudan.jpg",
+  "sha256": "5d3138af08eb32f3a503fb02773b75d136721fe852394aaab4edf179fceda3cb",
+  "shown": [
+   16.09,
+   28.09
+  ]
+ },
+ "measured": {
+  "video_sha256": "fbc090ca6fe69c8cd4691c1b8bb0b48defacc6d5f4cd081ec1332d6af83ecbe4",
+  "frozen_s": 0.0,
+  "shots": 4,
+  "shortest_shot_s": 2.93,
+  "highlight_share": 0.0511
+ }
+}
