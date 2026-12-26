@@ -1,0 +1,7 @@
+/* The one button look of the site (conv-676). Written by build.py; every page links it. */
+.btn{display:inline-flex;align-items:center;gap:7px;background:#1a2242;border:1px solid #2a3568;color:var(--ink);border-radius:20px;padding:7px 14px;font-size:.83rem;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:var(--accent)}
+.btn svg{width:15px;height:15px;fill:currentColor}
+.btn.small{border-radius:16px;padding:5px 12px;font-size:.78rem}
+.btn.time{display:inline-block;color:#8fb4ff;border-radius:12px;padding:1px 8px;font-size:.72rem;font-family:monospace;margin-right:8px;white-space:nowrap}
+.btn.time:hover{color:#fff}

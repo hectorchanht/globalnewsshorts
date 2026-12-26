@@ -120,5 +120,27 @@ class Seams(unittest.TestCase):
         self.assertEqual(g.check(build.NEWS, build.CLIPS)[0], [])
 
 
+
+class OneButtonLook(unittest.TestCase):
+    """conv-676: every page takes its buttons from /buttons.css, which the build writes."""
+
+    def test_published_file_is_what_the_build_writes(self):
+        with open(os.path.join(ROOT, "buttons.css")) as f:
+            self.assertEqual(f.read(), build.BUTTONS_CSS)
+
+    def test_pages_link_it_and_every_button_wears_it(self):
+        self.assertIn('href="/buttons.css"', build.head("t", "d", "https://x.example/"))
+        self.assertNotIn("button{", build.CSS)
+        for top in ("index.html", "404.html", "about", "clips", "news", "tags"):
+            path = os.path.join(ROOT, top)
+            files = [path] if path.endswith(".html") else [
+                os.path.join(d, n) for d, _, names in os.walk(path) for n in names if n.endswith(".html")]
+            for name in files:
+                with open(name) as f:
+                    page = f.read()
+                self.assertIn('href="/buttons.css"', page, name)
+                self.assertEqual(page.count("<button"), page.count('<button class="btn'), name)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
