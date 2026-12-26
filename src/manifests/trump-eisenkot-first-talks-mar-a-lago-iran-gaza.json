@@ -1,8 +1,13 @@
 {
  "slug": "trump-eisenkot-first-talks-mar-a-lago-iran-gaza",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "trump_eisenkot_first_talks_mar_a_lago_iran_gaza_gns.mp4",
-  "sha256": "6bbc0b5970ab44a07c6cba35764c189078b71837305a101e02411ac56567e914"
+  "sha256": "cdf7881620aa634411293dce2cc96ca88fc717882d8f17d66372dd874e3caee1"
  },
  "motion": [
   {
@@ -26,15 +31,17 @@
   "image": "trump-eisenkot-first-talks-mar-a-lago-iran-gaza.jpg",
   "sha256": "ccede0f5079e10e4aea5f9d3006833e7086388e1cbe552a6152717f2b7bb119a",
   "shown": [
-   14.67,
-   26.67
+   13.69,
+   25.11
   ]
  },
  "measured": {
-  "video_sha256": "6bbc0b5970ab44a07c6cba35764c189078b71837305a101e02411ac56567e914",
+  "video_sha256": "cdf7881620aa634411293dce2cc96ca88fc717882d8f17d66372dd874e3caee1",
   "frozen_s": 0.0,
   "shots": 3,
-  "shortest_shot_s": 12.0,
-  "highlight_share": 0.2009
+  "shortest_shot_s": 11.43,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1515
  }
 }

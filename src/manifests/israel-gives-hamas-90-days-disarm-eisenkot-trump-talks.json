@@ -1,8 +1,13 @@
 {
  "slug": "israel-gives-hamas-90-days-disarm-eisenkot-trump-talks",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "israel_gives_hamas_90_days_disarm_eisenkot_trump_talks_gns.mp4",
-  "sha256": "a29cd4973ad2e418dd6c78460439770ef3534a68388a4d74258410a0433f5182"
+  "sha256": "91457560df49e2aa92ee42fca6c5cc2064d9b194b21edd4606b5f963353fccbe"
  },
  "motion": [
   {
@@ -19,22 +24,24 @@
   "passage": "Eisenkot tells Peace Board: Hamas must disarm soon",
   "box": [
    5,
-   672,
-   672,
-   48
+   668,
+   788,
+   44
   ],
   "image": "israel-gives-hamas-90-days-disarm-eisenkot-trump-talks.jpg",
   "sha256": "cc0f20ba1a127a26ea1c256edf4da19aa0110875a0b99306bcb46bc40d9576c5",
   "shown": [
-   13.63,
-   24.99
+   14.86,
+   26.86
   ]
  },
  "measured": {
-  "video_sha256": "a29cd4973ad2e418dd6c78460439770ef3534a68388a4d74258410a0433f5182",
+  "video_sha256": "91457560df49e2aa92ee42fca6c5cc2064d9b194b21edd4606b5f963353fccbe",
   "frozen_s": 0.0,
   "shots": 3,
-  "shortest_shot_s": 11.37,
-  "highlight_share": 0.0321
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0256
  }
 }

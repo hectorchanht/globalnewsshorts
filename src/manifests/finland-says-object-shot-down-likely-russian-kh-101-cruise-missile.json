@@ -1,8 +1,13 @@
 {
  "slug": "finland-says-object-shot-down-likely-russian-kh-101-cruise-missile",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "finland_says_object_shot_down_likely_russian_kh_101_cruise_missile_gns.mp4",
-  "sha256": "9c409623f5affcc96d2ca3bd1996c4d1b5e0ccc49f38f05a4024b9941f1f46b0"
+  "sha256": "0966e882d9b2e3502950c75a88e8e06cf2270bae952910b86f3a5c7ac3f0c50c"
  },
  "motion": [
   {
@@ -32,15 +37,17 @@
   "image": "finland-says-object-shot-down-likely-russian-kh-101-cruise-missile.jpg",
   "sha256": "e9f75bb42fea208638978a593aef999feff40855058e34dc864fa75a32b766a4",
   "shown": [
-   15.77,
-   27.77
+   15.79,
+   27.79
   ]
  },
  "measured": {
-  "video_sha256": "9c409623f5affcc96d2ca3bd1996c4d1b5e0ccc49f38f05a4024b9941f1f46b0",
+  "video_sha256": "0966e882d9b2e3502950c75a88e8e06cf2270bae952910b86f3a5c7ac3f0c50c",
   "frozen_s": 0.0,
   "shots": 4,
-  "shortest_shot_s": 11.3,
-  "highlight_share": 0.0587
+  "shortest_shot_s": 11.33,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.059
  }
 }

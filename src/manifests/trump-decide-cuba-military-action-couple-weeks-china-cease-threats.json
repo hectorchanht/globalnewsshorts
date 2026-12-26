@@ -1,8 +1,13 @@
 {
  "slug": "trump-decide-cuba-military-action-couple-weeks-china-cease-threats",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "trump_decide_cuba_military_action_couple_weeks_china_cease_threats_gns.mp4",
-  "sha256": "36c9f06b3da1ef6e97344135b53c3ee85fa52452571f6e14cfff7c65728c1120"
+  "sha256": "4d69c7cea13a7713f967cd5b217b0b47ed2166aa9b408c98c894ace3281ade3f"
  },
  "motion": [
   {
@@ -32,15 +37,17 @@
   "image": "trump-decide-cuba-military-action-couple-weeks-china-cease-threats.jpg",
   "sha256": "9c26c654280e7d913c92b501dc0b58ece56aa2e3486d64b464cbcd5649e807e5",
   "shown": [
-   14.21,
-   26.06
+   14.39,
+   26.37
   ]
  },
  "measured": {
-  "video_sha256": "36c9f06b3da1ef6e97344135b53c3ee85fa52452571f6e14cfff7c65728c1120",
+  "video_sha256": "4d69c7cea13a7713f967cd5b217b0b47ed2166aa9b408c98c894ace3281ade3f",
   "frozen_s": 0.0,
   "shots": 3,
-  "shortest_shot_s": 11.83,
+  "shortest_shot_s": 11.97,
+  "width": 720,
+  "height": 1280,
   "highlight_share": 0.027
  }
 }

@@ -1,8 +1,13 @@
 {
  "slug": "ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "ukraine_christmas_ceasefire_largely_holds_allies_push_extension_january_8_gns.mp4",
-  "sha256": "bb824edf2add6c31ec8a45897d18a0312df93736c71aa142f83d39c90717d859"
+  "sha256": "4aa8f07aba5466f43539fcada19794cb5879cb0186f4a250eff41c0f2ad09041"
  },
  "motion": [
   {
@@ -26,15 +31,17 @@
   "image": "ukraine-christmas-ceasefire-largely-holds-allies-push-extension-january-8.jpg",
   "sha256": "adebbdeb1b77ccdb4993b38d09e30f1362bec20ba524f76babaa76ec8d28b55e",
   "shown": [
-   17.5,
-   29.5
+   16.9,
+   28.9
   ]
  },
  "measured": {
-  "video_sha256": "bb824edf2add6c31ec8a45897d18a0312df93736c71aa142f83d39c90717d859",
+  "video_sha256": "4aa8f07aba5466f43539fcada19794cb5879cb0186f4a250eff41c0f2ad09041",
   "frozen_s": 0.0,
   "shots": 5,
   "shortest_shot_s": 4.57,
-  "highlight_share": 0.0827
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0824
  }
 }

@@ -1,8 +1,13 @@
 {
  "slug": "pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "pakistan_airstrikes_afghanistan_paktika_un_eight_civilians_killed_gns.mp4",
-  "sha256": "4f7bef73d2d5359263e0ffa3a780f1cbd77c972f8ab4dfc0c7bd798ca6de843c"
+  "sha256": "2698004768bb02fd60a5838aba5d49cf48e5887c565831bde8267ecfba0a871a"
  },
  "motion": [
   {
@@ -26,15 +31,17 @@
   "image": "pakistan-airstrikes-afghanistan-paktika-un-eight-civilians-killed.jpg",
   "sha256": "d787b060f43fa948cf20b6a557b40d2410390d516d64e8c9172e1d70acb69070",
   "shown": [
-   15.02,
-   27.02
+   15.1,
+   27.1
   ]
  },
  "measured": {
-  "video_sha256": "4f7bef73d2d5359263e0ffa3a780f1cbd77c972f8ab4dfc0c7bd798ca6de843c",
+  "video_sha256": "2698004768bb02fd60a5838aba5d49cf48e5887c565831bde8267ecfba0a871a",
   "frozen_s": 0.0,
   "shots": 3,
   "shortest_shot_s": 12.0,
-  "highlight_share": 0.1458
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1461
  }
 }

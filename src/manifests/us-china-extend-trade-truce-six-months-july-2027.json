@@ -1,8 +1,13 @@
 {
  "slug": "us-china-extend-trade-truce-six-months-july-2027",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "us_china_extend_trade_truce_six_months_july_2027_gns.mp4",
-  "sha256": "b4c2b942fe4532f1ba5114759f8bd62679eceedf81e3fcea0d4321638be20851"
+  "sha256": "42797fa3146ff6981953be52d9f79d91f1d84e30f807a6d1bf31a955d775ef81"
  },
  "motion": [
   {
@@ -21,20 +26,22 @@
    5,
    195,
    245,
-   140
+   195
   ],
   "image": "us-china-extend-trade-truce-six-months-july-2027.jpg",
   "sha256": "605ca042e6a42e09036fef67fff5a7cdc3439f6a94c2a7d80320fdb36c63b59b",
   "shown": [
-   14.72,
-   26.72
+   15.28,
+   27.28
   ]
  },
  "measured": {
-  "video_sha256": "b4c2b942fe4532f1ba5114759f8bd62679eceedf81e3fcea0d4321638be20851",
+  "video_sha256": "42797fa3146ff6981953be52d9f79d91f1d84e30f807a6d1bf31a955d775ef81",
   "frozen_s": 0.0,
   "shots": 3,
   "shortest_shot_s": 12.0,
-  "highlight_share": 0.1632
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1233
  }
 }

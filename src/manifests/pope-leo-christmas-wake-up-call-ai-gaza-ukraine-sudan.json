@@ -1,8 +1,13 @@
 {
  "slug": "pope-leo-christmas-wake-up-call-ai-gaza-ukraine-sudan",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "pope_leo_christmas_wake_up_call_ai_gaza_ukraine_sudan_gns.mp4",
-  "sha256": "fbc090ca6fe69c8cd4691c1b8bb0b48defacc6d5f4cd081ec1332d6af83ecbe4"
+  "sha256": "d653762849a06d3444213d4c59b4761414c68fc46effe2e99bee521026537c08"
  },
  "motion": [
   {
@@ -32,15 +37,17 @@
   "image": "pope-leo-christmas-wake-up-call-ai-gaza-ukraine-sudan.jpg",
   "sha256": "5d3138af08eb32f3a503fb02773b75d136721fe852394aaab4edf179fceda3cb",
   "shown": [
-   16.09,
-   28.09
+   15.7,
+   27.7
   ]
  },
  "measured": {
-  "video_sha256": "fbc090ca6fe69c8cd4691c1b8bb0b48defacc6d5f4cd081ec1332d6af83ecbe4",
+  "video_sha256": "d653762849a06d3444213d4c59b4761414c68fc46effe2e99bee521026537c08",
   "frozen_s": 0.0,
-  "shots": 4,
-  "shortest_shot_s": 2.93,
-  "highlight_share": 0.0511
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0522
  }
 }

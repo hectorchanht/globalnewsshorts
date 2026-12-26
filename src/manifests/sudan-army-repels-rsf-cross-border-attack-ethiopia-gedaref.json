@@ -1,8 +1,13 @@
 {
  "slug": "sudan-army-repels-rsf-cross-border-attack-ethiopia-gedaref",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "sudan_army_repels_rsf_cross_border_attack_ethiopia_gedaref_gns.mp4",
-  "sha256": "15e099df077eeb11f5dbd7b02294171076074d21f1283ecafc52bda5c97e58f4"
+  "sha256": "7eb83e3c028380d166e85239d7c6734f7010f31c8ff64fbb9f57ad813a692b1b"
  },
  "motion": [
   {
@@ -32,15 +37,17 @@
   "image": "sudan-army-repels-rsf-cross-border-attack-ethiopia-gedaref.jpg",
   "sha256": "0a722ce8580aa4a28c37e2fe9b4260e596bf5dfde852f9cb8030e6b0344470cd",
   "shown": [
-   15.13,
-   27.13
+   15.33,
+   27.33
   ]
  },
  "measured": {
-  "video_sha256": "15e099df077eeb11f5dbd7b02294171076074d21f1283ecafc52bda5c97e58f4",
+  "video_sha256": "7eb83e3c028380d166e85239d7c6734f7010f31c8ff64fbb9f57ad813a692b1b",
   "frozen_s": 0.0,
   "shots": 3,
   "shortest_shot_s": 12.0,
-  "highlight_share": 0.0751
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0736
  }
 }

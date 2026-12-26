@@ -1,8 +1,13 @@
 {
  "slug": "houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "houthis_claim_attacks_saudi_energy_sites_riyadh_yanbu_coalition_intercepts_missile_gns.mp4",
-  "sha256": "7eb214c7a7230efb86ca98994fdeaee445f4584a6e580fde983495e83df86e35"
+  "sha256": "96a700b3b335ccb6994f0a5e4751e32b1ec38474d757ff41de9c706bf8f91b74"
  },
  "motion": [
   {
@@ -18,23 +23,25 @@
   "source_url": "https://www.frontpages.com/arab-news/",
   "passage": "Meanwhile, a ballistic missile launched by the Houthi militia toward eastern Saudi Arabia was intercepted",
   "box": [
-   798,
-   1232,
-   182,
-   178
+   795,
+   1245,
+   188,
+   70
   ],
   "image": "houthis-claim-attacks-saudi-energy-sites-riyadh-yanbu-coalition-intercepts-missile.jpg",
   "sha256": "c84cdbaf6fa90d1ed280a3aed1840c4f69f5f16b2ceab3fd261b6d094586c86d",
   "shown": [
-   15.36,
-   27.36
+   15.67,
+   27.67
   ]
  },
  "measured": {
-  "video_sha256": "7eb214c7a7230efb86ca98994fdeaee445f4584a6e580fde983495e83df86e35",
+  "video_sha256": "96a700b3b335ccb6994f0a5e4751e32b1ec38474d757ff41de9c706bf8f91b74",
   "frozen_s": 0.6,
   "shots": 3,
   "shortest_shot_s": 12.0,
-  "highlight_share": 0.0677
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0295
  }
 }

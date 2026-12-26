@@ -1,8 +1,13 @@
 {
  "slug": "spacex-catches-both-starship-stages-first-full-orbital-recovery",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
  "video": {
   "file": "spacex_catches_both_starship_stages_first_full_orbital_recovery_gns.mp4",
-  "sha256": "27890134aec73dc1ed0e85e9c52956308e6f2bfc2ef6345137afa2aa71ed52cc"
+  "sha256": "f26d6bdb2f6dfa533d617b8a374152b6bc5761d2e5e33295098f86812f15909a"
  },
  "motion": [
   {
@@ -26,15 +31,17 @@
   "image": "spacex-catches-both-starship-stages-first-full-orbital-recovery.jpg",
   "sha256": "a21717c841dbbc9707261c4fa07449dfeed74363b406c37fbad638b2ab2fa1cb",
   "shown": [
-   13.34,
-   24.45
+   13.86,
+   25.4
   ]
  },
  "measured": {
-  "video_sha256": "27890134aec73dc1ed0e85e9c52956308e6f2bfc2ef6345137afa2aa71ed52cc",
-  "frozen_s": 0.77,
+  "video_sha256": "f26d6bdb2f6dfa533d617b8a374152b6bc5761d2e5e33295098f86812f15909a",
+  "frozen_s": 0.8,
   "shots": 3,
-  "shortest_shot_s": 11.1,
+  "shortest_shot_s": 11.53,
+  "width": 720,
+  "height": 1280,
   "highlight_share": 0.0352
  }
 }
