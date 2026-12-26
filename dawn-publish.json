@@ -1,0 +1,9 @@
+{
+  "host": "globalnewsshorts.com",
+  "functions": [],
+  "private": [
+    "clip-standard-legacy.json",
+    "src/"
+  ],
+  "public": {}
+}

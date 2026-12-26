@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/",
+    "/404",
+    "/79eb1985f7792d305ccce26afe218ed8.txt",
+    "/LICENSE",
+    "/NOTICE",
+    "/about/*",
+    "/apple-touch-icon.png",
+    "/captions/*",
+    "/clips/*",
+    "/embed/*",
+    "/favicon.ico",
+    "/favicon.svg",
+    "/feed.xml",
+    "/icon-192.png",
+    "/icon-512.png",
+    "/llms.txt",
+    "/logo.png",
+    "/news/*",
+    "/og.png",
+    "/posters/*",
+    "/robots.txt",
+    "/search-index.json",
+    "/site.webmanifest",
+    "/sitemap.xml",
+    "/sw.js",
+    "/tags/*",
+    "/videos/*"
+  ]
+}
