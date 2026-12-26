@@ -1,6 +1,8 @@
 {
   "host": "globalnewsshorts.com",
-  "functions": [],
+  "functions": [
+    "/api/top-picks/*"
+  ],
   "private": [
     "clip-standard-legacy.json",
     "src/"

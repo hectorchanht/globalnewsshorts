@@ -1,0 +1,27 @@
+# Space news on /news/ (Spaceflight News API + Pixabay). functions/_lib/dawn-toppicks is a synced copy of
+# dawn-studio lib/dawn-toppicks/v1: never edit it here. Red drift step = copy the shared files over again.
+name: top-picks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  top-picks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Routes, page script, service worker, publish rule
+        run: node --test tests/test_top_picks.mjs
+      - name: The core is the shared one, byte for byte
+        if: always()
+        run: |
+          for f in core spaceflightNews pixabay; do
+            curl -fsSL --retry 5 --retry-all-errors "https://raw.githubusercontent.com/hectorchanht/dawn-studio/main/lib/dawn-toppicks/v1/$f.ts" | cmp - "functions/_lib/dawn-toppicks/$f.ts"
+          done
+        shell: bash

@@ -463,6 +463,59 @@ def load_news():
 NEWS = load_news()
 
 
+# ---- Space news on /news/: Spaceflight News headlines + Pixabay photos (functions/api/top-picks/) ----
+# Loaded after the page. Skeleton while in flight; on "fallback" or an error the whole block hides.
+# Its CSS sits on the news page only, so the other pages stay as they are.
+SPACE_CSS = """.space{border:1px solid #232c52;border-radius:14px;padding:20px 22px;margin-top:24px}
+.space h2{font-size:1.15rem;line-height:1.35}
+.space .by{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.space a{text-underline-offset:3px}
+.space a:focus-visible{outline:2px solid #8fb4ff;outline-offset:3px;border-radius:4px}
+.space ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 28px}
+.space li{min-height:4.1rem}
+.space li a{display:block;font-weight:600;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+.space li a:hover{text-decoration:underline}
+.space li p{color:var(--muted);font-size:.78rem;margin-top:3px}
+.space .bar{height:.95rem;border-radius:6px;background:#1f2a50;margin:4px 0 9px;animation:space-pulse 1.4s ease-in-out infinite}
+.space .bar.short{width:45%;height:.7rem}
+@keyframes space-pulse{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.space .bar{animation:none}}
+.space .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.space .photos a{display:block;color:var(--muted);font-size:.75rem;line-height:1.35;overflow-wrap:anywhere}
+.space .photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#1f2a50;margin-bottom:5px}
+@media (max-width:560px){.space .photos{grid-template-columns:repeat(2,1fr)}}
+.space[hidden],.space [hidden]{display:none}
+"""
+
+SPACE_ROW = '<li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li>'
+SPACE_HTML = f"""<section class="space" id="space" aria-labelledby="space-h" aria-busy="true" hidden>
+<h2 id="space-h">Space news</h2>
+<p class="by">Headlines from other newsrooms, via <a href="https://www.spaceflightnewsapi.net/" rel="noopener">Spaceflight News API</a></p>
+<ul id="space-list">{SPACE_ROW * 4}</ul>
+<div class="photos" id="space-photos" hidden></div>
+</section>"""
+
+# Plain (non-f) string, run right after SPACE_HTML: without JavaScript the block stays hidden.
+SPACE_JS = r"""(function(){
+var box=document.getElementById('space'),list=document.getElementById('space-list'),photos=document.getElementById('space-photos');
+box.hidden=false;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
+function link(u){return /^https?:\/\//i.test(u)?esc(u):'#';}
+function pick(path){return fetch('/api/top-picks/'+path,{signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+function day(iso){return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});}
+pick('space-news').then(function(d){
+if(!d.items.length)throw new Error(d.reason);
+list.innerHTML=d.items.map(function(n){return '<li><a href="'+link(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><p>'+esc(n.site)+' \u00b7 <time datetime="'+esc(n.publishedAt)+'">'+day(n.publishedAt)+'</time></p></li>';}).join('');
+box.setAttribute('data-source',d.source);box.setAttribute('data-status',d.status);box.removeAttribute('aria-busy');
+return pick('images?q=rocket%20launch').then(function(p){
+if(!p.items.length)return;
+photos.innerHTML=p.items.map(function(i){return '<a href="'+link(i.pageUrl)+'" target="_blank" rel="noopener"><img src="'+link(i.imageUrl)+'" alt="Stock photo: '+esc(i.tags)+'" loading="lazy">'+esc(i.user)+' / Pixabay</a>';}).join('');
+photos.setAttribute('data-source',p.source);photos.hidden=false;
+}).catch(function(){});
+}).catch(function(){box.hidden=true;});
+})();"""
+
+
 def news_card(n):
     excerpt = n["summary"]
     if len(excerpt) > 180:
@@ -797,12 +850,15 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                  "Daily text news shorts from Global News Shorts: the top global stories, in brief, with sources.",
                  SITE + "/news/",
                  '<meta property="og:type" content="website">\n'
-                 f'<meta property="og:image" content="{SITE}/logo.png">')
+                 f'<meta property="og:image" content="{SITE}/logo.png">\n'
+                 f'<style>{SPACE_CSS}</style>')
             + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Home</a> / News</div>
 <h1 style="margin:8px 0 4px">News shorts</h1>
 <p style="color:var(--muted)">The top global stories of the day, in brief — every item linked to its sources.</p>
+{SPACE_HTML}
+<script>{SPACE_JS}</script>
 {news_body}
 </main>
 """ + FOOTER)

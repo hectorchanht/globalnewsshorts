@@ -20,6 +20,26 @@
 <link rel="alternate" type="application/rss+xml" title="Global News Shorts clips" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://globalnewsshorts.com/logo.png">
+<style>.space{border:1px solid #232c52;border-radius:14px;padding:20px 22px;margin-top:24px}
+.space h2{font-size:1.15rem;line-height:1.35}
+.space .by{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.space a{text-underline-offset:3px}
+.space a:focus-visible{outline:2px solid #8fb4ff;outline-offset:3px;border-radius:4px}
+.space ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 28px}
+.space li{min-height:4.1rem}
+.space li a{display:block;font-weight:600;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+.space li a:hover{text-decoration:underline}
+.space li p{color:var(--muted);font-size:.78rem;margin-top:3px}
+.space .bar{height:.95rem;border-radius:6px;background:#1f2a50;margin:4px 0 9px;animation:space-pulse 1.4s ease-in-out infinite}
+.space .bar.short{width:45%;height:.7rem}
+@keyframes space-pulse{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.space .bar{animation:none}}
+.space .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.space .photos a{display:block;color:var(--muted);font-size:.75rem;line-height:1.35;overflow-wrap:anywhere}
+.space .photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#1f2a50;margin-bottom:5px}
+@media (max-width:560px){.space .photos{grid-template-columns:repeat(2,1fr)}}
+.space[hidden],.space [hidden]{display:none}
+</style>
 <link rel="stylesheet" href="/buttons.css">
 <style>*{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#0b1020;--card:#141b33;--ink:#eef1f8;--muted:#9aa3bd;--accent:#e63946;--navy:#1d2a5c}
@@ -152,6 +172,30 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 <div class="crumb" style="margin-top:24px"><a href="/">Home</a> / News</div>
 <h1 style="margin:8px 0 4px">News shorts</h1>
 <p style="color:var(--muted)">The top global stories of the day, in brief — every item linked to its sources.</p>
+<section class="space" id="space" aria-labelledby="space-h" aria-busy="true" hidden>
+<h2 id="space-h">Space news</h2>
+<p class="by">Headlines from other newsrooms, via <a href="https://www.spaceflightnewsapi.net/" rel="noopener">Spaceflight News API</a></p>
+<ul id="space-list"><li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li><li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li><li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li><li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li></ul>
+<div class="photos" id="space-photos" hidden></div>
+</section>
+<script>(function(){
+var box=document.getElementById('space'),list=document.getElementById('space-list'),photos=document.getElementById('space-photos');
+box.hidden=false;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
+function link(u){return /^https?:\/\//i.test(u)?esc(u):'#';}
+function pick(path){return fetch('/api/top-picks/'+path,{signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+function day(iso){return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});}
+pick('space-news').then(function(d){
+if(!d.items.length)throw new Error(d.reason);
+list.innerHTML=d.items.map(function(n){return '<li><a href="'+link(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><p>'+esc(n.site)+' \u00b7 <time datetime="'+esc(n.publishedAt)+'">'+day(n.publishedAt)+'</time></p></li>';}).join('');
+box.setAttribute('data-source',d.source);box.setAttribute('data-status',d.status);box.removeAttribute('aria-busy');
+return pick('images?q=rocket%20launch').then(function(p){
+if(!p.items.length)return;
+photos.innerHTML=p.items.map(function(i){return '<a href="'+link(i.pageUrl)+'" target="_blank" rel="noopener"><img src="'+link(i.imageUrl)+'" alt="Stock photo: '+esc(i.tags)+'" loading="lazy">'+esc(i.user)+' / Pixabay</a>';}).join('');
+photos.setAttribute('data-source',p.source);photos.hidden=false;
+}).catch(function(){});
+}).catch(function(){box.hidden=true;});
+})();</script>
 <section class="newsgrid">
 <a class="newscard" href="/news/russia-hits-kyiv-missiles-hours-after-christmas-ceasefire-ends-one-killed/">
 <div class="cat">Ukraine</div>
