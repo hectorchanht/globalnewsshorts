@@ -1,0 +1,48 @@
+{
+ "slug": "houthi-missile-debris-kills-two-women-riyadh-24-injured",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "houthi_missile_debris_kills_two_women_riyadh_24_injured_gns.mp4",
+  "sha256": "3086d4ec1baefce93640a5fdf5bc73cc5a66808a71182d5c1f6f2672cdac1c50"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CENTCOM_Forces_Launch_Large_Scale_Operation_Against_Iran-Backed_Houthis_in_Yemen_(955450).webm",
+   "credit": "File footage: U.S. Navy jets launching from an aircraft carrier during CENTCOM operations against Houthi targets in Yemen, 15 March 2025, U.S. Department of Defense via Wikimedia Commons, public domain, illustrative",
+   "sha256": "c857472ac1408e7cbd33932b8d6c9d90fa328daa9782fffcdc48a31851adc343"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2026-12-27",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "Falling debris from Houthi missile kills 2 women in Riyadh",
+  "box": [
+   5,
+   292,
+   650,
+   110
+  ],
+  "image": "houthi-missile-debris-kills-two-women-riyadh-24-injured.webp",
+  "sha256": "9173787fa4407c64f520de6f60ded1ad3dbf9d4aa09293699bb7b1c2c5bff390",
+  "shown": [
+   14.8,
+   26.8
+  ],
+  "image_url": "https://img.giornalone.it/share/2026/12/26/arab-news-220603nsi.webp"
+ },
+ "measured": {
+  "video_sha256": "3086d4ec1baefce93640a5fdf5bc73cc5a66808a71182d5c1f6f2672cdac1c50",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0733
+ }
+}
