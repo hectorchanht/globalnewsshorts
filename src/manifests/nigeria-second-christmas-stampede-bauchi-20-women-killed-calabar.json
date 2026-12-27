@@ -1,0 +1,48 @@
+{
+ "slug": "nigeria-second-christmas-stampede-bauchi-20-women-killed-calabar",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "nigeria_second_christmas_stampede_bauchi_20_women_killed_calabar_gns.mp4",
+  "sha256": "e2dae0a6a6f9373b5ad9c90660c50cbe05456c34546ce73042a770d0a9704779"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Market_Movements.webm",
+   "credit": "File footage: aerial view of a large tomato market in Lagos, Nigeria, by Ayorinde Ogundele via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "4e53c7fb051bcc102214ac13c37640625c027499d457bb4fcc0d4ff170e74f2c"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Punch",
+  "date": "2026-12-26",
+  "source_url": "https://www.frontpages.com/the-punch/",
+  "passage": "Survivors recount horror as crowd tramples victims in Calabar",
+  "box": [
+   668,
+   768,
+   447,
+   108
+  ],
+  "image": "nigeria-second-christmas-stampede-bauchi-20-women-killed-calabar.webp",
+  "sha256": "0f06a97d8d5a05eecd7c14b5f2ada989738a790f7b3f0569e45642d5f510a1dd",
+  "shown": [
+   14.75,
+   26.75
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/26/the-punch-0446039205ry6.webp"
+ },
+ "measured": {
+  "video_sha256": "e2dae0a6a6f9373b5ad9c90660c50cbe05456c34546ce73042a770d0a9704779",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1072
+ }
+}

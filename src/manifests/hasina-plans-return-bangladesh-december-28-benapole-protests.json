@@ -1,0 +1,54 @@
+{
+ "slug": "hasina-plans-return-bangladesh-december-28-benapole-protests",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "hasina_plans_return_bangladesh_december_28_benapole_protests_gns.mp4",
+  "sha256": "22519cc27ad2f74981e2a1df043c44e007d63e0a617e10da9b8d84cfcc9ab6d4"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Student_protest_in_Dhaka.webm",
+   "credit": "File footage: student protest in Dhaka in 2024 by DelwarHossain via Wikimedia Commons, CC0, illustrative",
+   "sha256": "e313dc2cf4fa0bdb58a5a806b6b91a2464e3542d82e652f7f2e3ec5040f02797"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Street_market,_Jurain,_Dhaka.webm",
+   "credit": "File footage: street market in Jurain, Dhaka, by Yahya via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "cff1cf791627a75376745bb9bfdccfd8b9feeb772a078379d89841d8387375ab"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Hindu",
+  "date": "2026-12-26",
+  "source_url": "https://www.frontpages.com/the-hindu/",
+  "passage": "Hasina may enter Bangladesh via land on Dec. 28",
+  "box": [
+   88,
+   252,
+   708,
+   40
+  ],
+  "image": "hasina-plans-return-bangladesh-december-28-benapole-protests.webp",
+  "sha256": "1b36361efdb0c3b4e086fc6d90cf9172c477e76505de5a8a98e2222666f4e234",
+  "shown": [
+   15.81,
+   27.81
+  ],
+  "image_url": "https://img.giornalone.it/share/2026/12/26/the-hindu-003803u0a.webp"
+ },
+ "measured": {
+  "video_sha256": "22519cc27ad2f74981e2a1df043c44e007d63e0a617e10da9b8d84cfcc9ab6d4",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0249
+ }
+}

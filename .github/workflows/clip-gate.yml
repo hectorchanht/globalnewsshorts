@@ -23,3 +23,6 @@ jobs:
       - name: Gate and pipeline seams
         if: always()
         run: python3 tests/test_clip_gate.py
+      - name: App icons survive a circle crop
+        if: always()
+        run: python3 tests/test_icons.py
