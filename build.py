@@ -157,21 +157,19 @@ CSS = """*{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#0b1020;--card:#141b33;--ink:#eef1f8;--muted:#9aa3bd;--accent:#e63946;--navy:#1d2a5c}
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
-h1,h2,h3,p,li,.prevnext .t{overflow-wrap:anywhere}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.top .wrap{display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
 .brand img{width:34px;height:34px;border-radius:50%}
-nav.links{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem}
-@media (max-width:500px){nav.links{margin-left:0}}
+nav.links{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
 nav.links a{text-decoration:none;color:var(--muted)}
 nav.links a:hover{color:var(--ink)}
 .hero{padding:56px 0 36px;text-align:center}
 .hero .kicker{color:var(--accent);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0 10px}
 .hero p{color:var(--muted);max-width:620px;margin:0 auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:22px;padding:28px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;padding:28px 0 60px}
 .card{background:var(--card);border:1px solid #232c52;border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent)}
 .thumb{position:relative;aspect-ratio:9/16;overflow:hidden;background:#000}
@@ -207,7 +205,7 @@ details.transcript .tbody p{color:#cfd6ea;font-size:.93rem;margin:0 0 12px}
 details.transcript .tbody p:last-child{margin-bottom:0}
 .ai-note{max-width:700px;margin:10px auto 0;color:var(--muted);font-size:.78rem;display:flex;align-items:center;gap:6px}
 .prevnext{max-width:700px;margin:30px auto 0;display:flex;justify-content:space-between;gap:12px}
-.prevnext a{min-width:0;background:var(--card);border:1px solid #232c52;border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
+.prevnext a{background:var(--card);border:1px solid #232c52;border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
 .prevnext a:hover{border-color:var(--accent)}
 .prevnext .k{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:1px}
 .prevnext .t{font-weight:700;font-size:.92rem;margin-top:4px;line-height:1.35}
@@ -226,7 +224,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .embed-box .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .embed-box .row strong{font-size:.9rem}
 .searchbar{max-width:520px;margin:26px auto 0;display:flex;gap:10px}
-.searchbar input{flex:1;min-width:0;background:#10162e;border:1px solid #2a3568;border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
+.searchbar input{flex:1;background:#10162e;border:1px solid #2a3568;border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
 .searchbar input:focus{border-color:var(--accent)}
 .searchbar input::placeholder{color:var(--muted)}
 #search-meta{color:var(--muted);font-size:.85rem;margin:14px 0 0;min-height:1.4em}
@@ -250,7 +248,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .tags a:hover{border-color:var(--accent);color:var(--ink)}
 .err{text-align:center;padding:90px 20px}
 .err h1{font-size:3rem;margin-bottom:10px}
-.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px;padding:28px 0 60px}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:28px 0 60px}
 .newscard{background:var(--card);border:1px solid #232c52;border-radius:14px;padding:20px 22px;text-decoration:none;display:block;transition:transform .15s,border-color .15s}
 .newscard:hover{transform:translateY(-3px);border-color:var(--accent)}
 .newscard .cat{color:var(--accent);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.72rem}
@@ -465,59 +463,6 @@ def load_news():
 NEWS = load_news()
 
 
-# ---- Space news on /news/: Spaceflight News headlines + Pixabay photos (functions/api/top-picks/) ----
-# Loaded after the page. Skeleton while in flight; on "fallback" or an error the whole block hides.
-# Its CSS sits on the news page only, so the other pages stay as they are.
-SPACE_CSS = """.space{border:1px solid #232c52;border-radius:14px;padding:20px 22px;margin-top:24px}
-.space h2{font-size:1.15rem;line-height:1.35}
-.space .by{color:var(--muted);font-size:.85rem;margin-bottom:14px}
-.space a{text-underline-offset:3px}
-.space a:focus-visible{outline:2px solid #8fb4ff;outline-offset:3px;border-radius:4px}
-.space ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 28px}
-.space li{min-height:4.1rem}
-.space li a{display:block;font-weight:600;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
-.space li a:hover{text-decoration:underline}
-.space li p{color:var(--muted);font-size:.78rem;margin-top:3px}
-.space .bar{height:.95rem;border-radius:6px;background:#1f2a50;margin:4px 0 9px;animation:space-pulse 1.4s ease-in-out infinite}
-.space .bar.short{width:45%;height:.7rem}
-@keyframes space-pulse{50%{opacity:.5}}
-@media (prefers-reduced-motion:reduce){.space .bar{animation:none}}
-.space .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
-.space .photos a{display:block;color:var(--muted);font-size:.75rem;line-height:1.35;overflow-wrap:anywhere}
-.space .photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#1f2a50;margin-bottom:5px}
-@media (max-width:560px){.space .photos{grid-template-columns:repeat(2,1fr)}}
-.space[hidden],.space [hidden]{display:none}
-"""
-
-SPACE_ROW = '<li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li>'
-SPACE_HTML = f"""<section class="space" id="space" aria-labelledby="space-h" aria-busy="true" hidden>
-<h2 id="space-h">Space news</h2>
-<p class="by">Headlines from other newsrooms, via <a href="https://www.spaceflightnewsapi.net/" rel="noopener">Spaceflight News API</a></p>
-<ul id="space-list">{SPACE_ROW * 4}</ul>
-<div class="photos" id="space-photos" hidden></div>
-</section>"""
-
-# Plain (non-f) string, run right after SPACE_HTML: without JavaScript the block stays hidden.
-SPACE_JS = r"""(function(){
-var box=document.getElementById('space'),list=document.getElementById('space-list'),photos=document.getElementById('space-photos');
-box.hidden=false;
-function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
-function link(u){return /^https?:\/\//i.test(u)?esc(u):'#';}
-function pick(path){return fetch('/api/top-picks/'+path,{signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
-function day(iso){return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});}
-pick('space-news').then(function(d){
-if(!d.items.length)throw new Error(d.reason);
-list.innerHTML=d.items.map(function(n){return '<li><a href="'+link(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><p>'+esc(n.site)+' \u00b7 <time datetime="'+esc(n.publishedAt)+'">'+day(n.publishedAt)+'</time></p></li>';}).join('');
-box.setAttribute('data-source',d.source);box.setAttribute('data-status',d.status);box.removeAttribute('aria-busy');
-return pick('images?q=rocket%20launch').then(function(p){
-if(!p.items.length)return;
-photos.innerHTML=p.items.map(function(i){return '<a href="'+link(i.pageUrl)+'" target="_blank" rel="noopener"><img src="'+link(i.imageUrl)+'" alt="Stock photo: '+esc(i.tags)+'" loading="lazy">'+esc(i.user)+' / Pixabay</a>';}).join('');
-photos.setAttribute('data-source',p.source);photos.hidden=false;
-}).catch(function(){});
-}).catch(function(){box.hidden=true;});
-})();"""
-
-
 def news_card(n):
     excerpt = n["summary"]
     if len(excerpt) > 180:
@@ -574,7 +519,7 @@ def build():
 
     shutil.copy(os.path.join(SRC, "logo.png"), os.path.join(DIST, "logo.png"))
     shutil.copy(os.path.join(SRC, "favicon.svg"), os.path.join(DIST, "favicon.svg"))
-    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
+    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"]:
         _p = os.path.join(SRC, _pwa)
         if os.path.exists(_p):
             shutil.copy(_p, os.path.join(DIST, _pwa))
@@ -852,15 +797,12 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                  "Daily text news shorts from Global News Shorts: the top global stories, in brief, with sources.",
                  SITE + "/news/",
                  '<meta property="og:type" content="website">\n'
-                 f'<meta property="og:image" content="{SITE}/logo.png">\n'
-                 f'<style>{SPACE_CSS}</style>')
+                 f'<meta property="og:image" content="{SITE}/logo.png">')
             + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Home</a> / News</div>
 <h1 style="margin:8px 0 4px">News shorts</h1>
 <p style="color:var(--muted)">The top global stories of the day, in brief — every item linked to its sources.</p>
-{SPACE_HTML}
-<script>{SPACE_JS}</script>
 {news_body}
 </main>
 """ + FOOTER)

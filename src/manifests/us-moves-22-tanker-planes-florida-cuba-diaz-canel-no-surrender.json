@@ -1,0 +1,48 @@
+{
+ "slug": "us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "us_moves_22_tanker_planes_florida_cuba_diaz_canel_no_surrender_gns.mp4",
+  "sha256": "2704b1c85db585356d36dec1b496036fd7622435438c3963b7c994360eae7f5c"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KC-135_aerial_refueling_with_F-16s_over_USCENTCOM_AOR_(1027399).webm",
+   "credit": "File footage: U.S. Air Force KC-135 Stratotanker aerial refueling in October 2026, video by Senior Airman Thomas Hansford via Wikimedia Commons, illustrative",
+   "sha256": "bb58dce5356552f32b68112cbcd9897308d8b4e329410c09e5a4b9cb79d4c387"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Washington Post",
+  "date": "2026-12-27",
+  "source_url": "https://www.frontpages.com/the-washington-post/",
+  "passage": "U.S. moves in Cuba raise flags on the Hill",
+  "box": [
+   2,
+   220,
+   190,
+   178
+  ],
+  "image": "us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender.webp",
+  "sha256": "7f51a850413363535037b40c1747265612efd060a9a7f9c3c12170b43978b83c",
+  "shown": [
+   16.24,
+   28.24
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/27/the-washington-post-0618167a7cdov.webp"
+ },
+ "measured": {
+  "video_sha256": "2704b1c85db585356d36dec1b496036fd7622435438c3963b7c994360eae7f5c",
+  "frozen_s": 0.97,
+  "shots": 6,
+  "shortest_shot_s": 6.77,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0743
+ }
+}

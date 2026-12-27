@@ -25,21 +25,19 @@
 :root{--bg:#0b1020;--card:#141b33;--ink:#eef1f8;--muted:#9aa3bd;--accent:#e63946;--navy:#1d2a5c}
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
-h1,h2,h3,p,li,.prevnext .t{overflow-wrap:anywhere}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.top .wrap{display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
 .brand img{width:34px;height:34px;border-radius:50%}
-nav.links{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem}
-@media (max-width:500px){nav.links{margin-left:0}}
+nav.links{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
 nav.links a{text-decoration:none;color:var(--muted)}
 nav.links a:hover{color:var(--ink)}
 .hero{padding:56px 0 36px;text-align:center}
 .hero .kicker{color:var(--accent);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0 10px}
 .hero p{color:var(--muted);max-width:620px;margin:0 auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:22px;padding:28px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;padding:28px 0 60px}
 .card{background:var(--card);border:1px solid #232c52;border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent)}
 .thumb{position:relative;aspect-ratio:9/16;overflow:hidden;background:#000}
@@ -75,7 +73,7 @@ details.transcript .tbody p{color:#cfd6ea;font-size:.93rem;margin:0 0 12px}
 details.transcript .tbody p:last-child{margin-bottom:0}
 .ai-note{max-width:700px;margin:10px auto 0;color:var(--muted);font-size:.78rem;display:flex;align-items:center;gap:6px}
 .prevnext{max-width:700px;margin:30px auto 0;display:flex;justify-content:space-between;gap:12px}
-.prevnext a{min-width:0;background:var(--card);border:1px solid #232c52;border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
+.prevnext a{background:var(--card);border:1px solid #232c52;border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
 .prevnext a:hover{border-color:var(--accent)}
 .prevnext .k{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:1px}
 .prevnext .t{font-weight:700;font-size:.92rem;margin-top:4px;line-height:1.35}
@@ -94,7 +92,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .embed-box .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .embed-box .row strong{font-size:.9rem}
 .searchbar{max-width:520px;margin:26px auto 0;display:flex;gap:10px}
-.searchbar input{flex:1;min-width:0;background:#10162e;border:1px solid #2a3568;border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
+.searchbar input{flex:1;background:#10162e;border:1px solid #2a3568;border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
 .searchbar input:focus{border-color:var(--accent)}
 .searchbar input::placeholder{color:var(--muted)}
 #search-meta{color:var(--muted);font-size:.85rem;margin:14px 0 0;min-height:1.4em}
@@ -118,7 +116,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .tags a:hover{border-color:var(--accent);color:var(--ink)}
 .err{text-align:center;padding:90px 20px}
 .err h1{font-size:3rem;margin-bottom:10px}
-.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px;padding:28px 0 60px}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:28px 0 60px}
 .newscard{background:var(--card);border:1px solid #232c52;border-radius:14px;padding:20px 22px;text-decoration:none;display:block;transition:transform .15s,border-color .15s}
 .newscard:hover{transform:translateY(-3px);border-color:var(--accent)}
 .newscard .cat{color:var(--accent);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.72rem}
@@ -153,7 +151,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Clips</a> / Nuclear</div>
 <h1 style="margin:8px 0 4px">#Nuclear</h1>
-<p style="color:var(--muted);margin-bottom:8px">123 clips</p>
+<p style="color:var(--muted);margin-bottom:8px">124 clips</p>
 <section class="grid">
 <a class="card" href="/clips/fauci-pleads-the-fifth/">
 <div class="thumb" style="aspect-ratio:9/16"><img src="/posters/fauci-pleads-the-fifth.jpg" alt="Fauci Pleads the Fifth" loading="lazy">
@@ -1015,6 +1013,13 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 <span class="badge">0:50</span></div>
 <div class="body"><h2>Israel Kills Hezbollah Chief of Staff Bilal Abu Issa in Strike South of Beirut</h2>
 <p class="hook">Hezbollah&#x27;s top military commander is dead, and the June ceasefire is under strain.</p>
+<p class="meta">2026-12-27</p></div></a>
+<a class="card" href="/clips/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender/">
+<div class="thumb" style="aspect-ratio:9/16"><img src="/posters/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender.jpg" alt="US Moves at Least 22 Tanker Planes to Florida Near Cuba as Diaz-Canel Vows No Surrender" loading="lazy">
+<div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+<span class="badge">0:54</span></div>
+<div class="body"><h2>US Moves at Least 22 Tanker Planes to Florida Near Cuba as Diaz-Canel Vows No Surrender</h2>
+<p class="hook">Enough tankers for a large air operation are now in Florida, 90 miles from Cuba.</p>
 <p class="meta">2026-12-27</p></div></a></section>
 </main>
 
