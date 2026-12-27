@@ -46,6 +46,19 @@ only next to an independent source. `build.py` refuses to build and CI fails on 
 
 See the spread: `python3 source_gate.py --all`. Tests: `python3 tests/test_source_gate.py`.
 
+## Space news
+
+`/news/` opens with a small block of space headlines from the Spaceflight News API, and Pixabay photos once a
+key is set. The page asks `/api/top-picks/space-news` and `/api/top-picks/images?q=rocket%20launch`
+(`functions/api/top-picks/`) after it has loaded. Both always answer 200; without data the block hides.
+
+- Turn the photos on: add the secret `PIXABAY_KEY` to the Cloudflare Pages project, then redeploy.
+- `functions/_lib/dawn-toppicks/` is a synced copy of `lib/dawn-toppicks/v1/` in hectorchanht/dawn-studio.
+  Change it there, then copy the files; CI fails when they differ.
+- `/api/` is never kept by the service worker: Pixabay results may live 24 hours at most.
+
+Tests: `node --test tests/test_top_picks.mjs` (Node 24+).
+
 ## Contact
 
 - hello@globalnewsshorts.com
