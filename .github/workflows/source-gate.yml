@@ -20,3 +20,6 @@ jobs:
       - name: Gate and build seams
         if: always()
         run: python3 tests/test_source_gate.py
+      - name: No page scrolls sideways at 320px (conv-684)
+        if: always()
+        run: python3 tests/test_reflow.py
