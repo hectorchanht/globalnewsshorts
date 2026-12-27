@@ -14,6 +14,7 @@ sys.path.insert(0, ROOT)
 import build  # noqa: E402
 import clip_gate  # noqa: E402
 import source_gate as g  # noqa: E402
+from site_pages import published  # noqa: E402
 
 
 def item(i, *sources):
@@ -131,15 +132,9 @@ class OneButtonLook(unittest.TestCase):
     def test_pages_link_it_and_every_button_wears_it(self):
         self.assertIn('href="/buttons.css"', build.head("t", "d", "https://x.example/"))
         self.assertNotIn("button{", build.CSS)
-        for top in ("index.html", "404.html", "about", "clips", "news", "tags"):
-            path = os.path.join(ROOT, top)
-            files = [path] if path.endswith(".html") else [
-                os.path.join(d, n) for d, _, names in os.walk(path) for n in names if n.endswith(".html")]
-            for name in files:
-                with open(name) as f:
-                    page = f.read()
-                self.assertIn('href="/buttons.css"', page, name)
-                self.assertEqual(page.count("<button"), page.count('<button class="btn'), name)
+        for name, page in published("index.html", "404.html", "about", "clips", "news", "tags"):
+            self.assertIn('href="/buttons.css"', page, name)
+            self.assertEqual(page.count("<button"), page.count('<button class="btn'), name)
 
 
 if __name__ == "__main__":

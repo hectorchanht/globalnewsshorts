@@ -16,6 +16,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import build  # noqa: E402
+from site_pages import published  # noqa: E402
 
 CHROME = (os.environ.get("CHROME") or shutil.which("google-chrome") or shutil.which("chromium")
           or "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
@@ -75,15 +76,9 @@ class Reflow(unittest.TestCase):
         self.assertEqual(bad, {}, "[page scrollWidth, nav right edge, widest card right edge]")
 
     def test_every_published_page_carries_the_css_of_the_build(self):
-        stale = []
-        for top in ("index.html", "404.html", "about", "clips", "embed", "news", "tags"):
-            path = os.path.join(ROOT, top)
-            files = [path] if path.endswith(".html") else [
-                os.path.join(d, n) for d, _, names in os.walk(path) for n in names if n.endswith(".html")]
-            for name in files:
-                with open(name) as f:
-                    if build.CSS not in f.read():
-                        stale.append(os.path.relpath(name, ROOT))
+        pages = dict(published("index.html", "404.html", "about", "clips", "embed", "news", "tags"))
+        self.assertGreater(len(pages), 7)
+        stale = [name for name, page in pages.items() if build.CSS not in page]
         self.assertEqual(stale, [])
 
 
