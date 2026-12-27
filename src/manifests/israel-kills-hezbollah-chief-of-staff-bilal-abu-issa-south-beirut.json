@@ -1,0 +1,48 @@
+{
+ "slug": "israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "israel_kills_hezbollah_chief_of_staff_bilal_abu_issa_south_beirut_gns.mp4",
+  "sha256": "4914a9954102a4b40f45fc23f3b01c1daa79317aece3f6e5b380d4a013b221b2"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A320_landing_at_Beirut_Intl_airport_.webm",
+   "credit": "File footage: Airbus A320 landing at Beirut International Airport in 2014, by AN aviation via Wikimedia Commons, CC BY 3.0, illustrative",
+   "sha256": "691004fcd0cb67e125be5af635fb3faa13c7c1a03f2a72d1f48560b803636221"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Jerusalem Post",
+  "date": "2026-12-27",
+  "source_url": "https://www.frontpages.com/the-jerusalem-post/",
+  "passage": "IDF hits Hezbollah military chief",
+  "box": [
+   855,
+   1152,
+   330,
+   104
+  ],
+  "image": "israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut.webp",
+  "sha256": "17e760ae4b56ecfe536ef5285d3dad7371890f8620e99b57e25624379b2e5078",
+  "shown": [
+   14.99,
+   26.99
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/27/the-jerusalem-post-034325ylr2333.webp"
+ },
+ "measured": {
+  "video_sha256": "4914a9954102a4b40f45fc23f3b01c1daa79317aece3f6e5b380d4a013b221b2",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0745
+ }
+}
