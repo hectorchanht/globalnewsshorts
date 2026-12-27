@@ -519,7 +519,7 @@ def build():
 
     shutil.copy(os.path.join(SRC, "logo.png"), os.path.join(DIST, "logo.png"))
     shutil.copy(os.path.join(SRC, "favicon.svg"), os.path.join(DIST, "favicon.svg"))
-    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"]:
+    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
         _p = os.path.join(SRC, _pwa)
         if os.path.exists(_p):
             shutil.copy(_p, os.path.join(DIST, _pwa))
