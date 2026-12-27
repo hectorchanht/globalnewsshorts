@@ -3675,5 +3675,34 @@
         "url": "https://www.operanewsapp.com/us/en/share/detail?news_id=49b557e33ee3cbd9ed08fe7d6d048655&news_entry_id=2a11648b261226en_us&open_type=transcoded&from=ex_global&request_id=share_request&share_from"
       }
     ]
+  },
+  {
+    "slug": "russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire",
+    "title": "Russian Attacks Kill at Least 12 Across Ukraine Days After Christmas Ceasefire Expired",
+    "summary": "Russian attacks across Ukraine killed at least 12 people on Sunday, officials said, days after a 48-hour Christmas ceasefire expired on Christmas Day. Four people were killed in the front-line Donetsk region, where strikes partially destroyed two high-rise apartment blocks and damaged 10 more, and another four died in the northeastern Kharkiv region. One person was killed in Kyiv when a Russian drone hit a five-story apartment block, a pregnant woman was killed in Mykolaiv, and officials in the Zaporizhzhia and Ivano-Frankivsk regions each reported one death; Al Jazeera counted at least 13, including a death in Kremenchuk in the Poltava region, where at least 26 people were injured. President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the ceasefire.",
+    "why": "The strikes show the holiday pause brought no lasting let-up, with homes hit from the front line to the capital even as two more ceasefire pauses are planned for the New Year and Orthodox Christmas.",
+    "categories": [
+      "Ukraine",
+      "Russia",
+      "Kyiv",
+      "Donetsk",
+      "Kharkiv",
+      "Christmas Ceasefire",
+      "Drone Attacks",
+      "Volodymyr Zelenskyy",
+      "Europe",
+      "World"
+    ],
+    "published_at": "2026-12-27",
+    "sources": [
+      {
+        "name": "Associated Press via Military.com",
+        "url": "https://www.military.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+      },
+      {
+        "name": "Al Jazeera via Finwire",
+        "url": "https://finwire.io/news/world-news/russian-attacks-kill-at-least-12-across-ukraine"
+      }
+    ]
   }
 ]

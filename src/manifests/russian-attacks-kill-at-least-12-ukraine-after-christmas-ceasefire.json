@@ -1,0 +1,48 @@
+{
+ "slug": "russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "russian_attacks_kill_at_least_12_ukraine_after_christmas_ceasefire_gns.mp4",
+  "sha256": "cd1e8ed2114e873f1c818cf01d8622861748629c5a4d1b742efab1e1326d0b2f"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack%2C_2026-11-20_%28001%29.webm",
+   "credit": "File footage: destruction in Kyiv after a Russian attack on 20 November 2026, video by the State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative",
+   "sha256": "87fa0490dbfc0b36c915e717aba6893f8ee686f7948aa452e412f45ae927fe92"
+  }
+ ],
+ "newspaper": {
+  "publication": "Süddeutsche Zeitung",
+  "date": "2026-12-28",
+  "source_url": "https://www.frontpages.com/suddeutsche-zeitung/",
+  "passage": "Heftige Angriffe nach Feuerpause in Ukraine",
+  "box": [
+   1003,
+   1218,
+   189,
+   66
+  ],
+  "image": "russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire.webp",
+  "sha256": "065840f06eb433cd213a37d0ae70d96e206347108cc95afe2bb32c9d602c36c0",
+  "shown": [
+   15.21,
+   27.21
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/27/suddeutsche-zeitung-174630tbkb3hm.webp"
+ },
+ "measured": {
+  "video_sha256": "cd1e8ed2114e873f1c818cf01d8622861748629c5a4d1b742efab1e1326d0b2f",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0272
+ }
+}

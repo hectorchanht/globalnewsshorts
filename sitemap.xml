@@ -7,6 +7,7 @@
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-hits-kyiv-missiles-hours-after-christmas-ceasefire-ends-one-killed/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/nigeria-second-christmas-stampede-bauchi-20-women-killed-calabar/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/hasina-plans-return-bangladesh-december-28-benapole-protests/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -553,6 +554,9 @@
 <url><loc>https://globalnewsshorts.com/tags/kc-135/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kc-46a/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/macdill-air-force-base/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/donetsk/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/kharkiv/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/drone-attacks/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1913,6 +1917,17 @@
 <video:description>At least 22 US tanker planes moved to Florida bases in Tampa and Jacksonville over about a day, flight data showed, while a Navy ship with helicopters aboard was spotted off Cuba and three search-and-rescue planes flew to the Florida Keys. Trump says he will decide within weeks on military operations; Cuba&#x27;s president vows no surrender. Narrated summary by Global News Shorts, based on AFP and CNN reporting. File footage: U.S. Air Force KC-135 Stratotanker aerial refueling in October 2026, video by Senior Airman Thomas Hansford via Wikimedia Commons, illustrative. Newspaper page: The Washington Post, 27 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender.mp4</video:content_loc>
 <video:duration>54</video:duration>
+<video:publication_date>2026-12-27</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire.jpg</video:thumbnail_loc>
+<video:title>Russian Attacks Kill at Least 12 Across Ukraine Days After Christmas Ceasefire Expired</video:title>
+<video:description>Russian attacks killed at least 12 people across Ukraine on Sunday, days after the 48-hour Christmas ceasefire expired, with four deaths each in Donetsk and Kharkiv regions and strikes hitting Kyiv and Mykolaiv. Al Jazeera counted at least 13. Narrated summary by Global News Shorts, based on Associated Press and Al Jazeera reporting. File footage: destruction in Kyiv after a Russian attack on 20 November 2026, video by the State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative. Newspaper page: Süddeutsche Zeitung, 28 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-27</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
