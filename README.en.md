@@ -59,6 +59,12 @@ key is set. The page asks `/api/top-picks/space-news` and `/api/top-picks/images
 
 Tests: `node --test tests/test_top_picks.mjs` (Node 24+).
 
+## Slot guard
+
+A news slot may add a story, never put old site code back. On every push to `main`, `slot_guard.py --fix`
+finds shared files that a slot commit returned to an earlier version, puts the newer ones back, rebuilds every
+page and pushes the result. Check by hand: `python3 slot_guard.py`. Tests: `python3 tests/test_slot_guard.py`.
+
 ## Contact
 
 - hello@globalnewsshorts.com

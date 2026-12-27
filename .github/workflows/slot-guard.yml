@@ -1,0 +1,50 @@
+# A news slot published from an old copy of the repo must not take the site back in time (2026-12-27).
+# On every push to main: put back shared files that a slot reverted, rebuild every page, push the result.
+# Logic and rules: slot_guard.py. Red = it could not repair main by itself; read the log.
+name: slot-guard
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: slot-guard
+
+jobs:
+  slot-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0, filter: "blob:none" }
+      - name: The guard itself works
+        run: python3 tests/test_slot_guard.py
+      - name: Put reverted code back and rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            python3 slot_guard.py --fix
+            git add -A
+            if git diff --cached --quiet; then echo "main is as built"; exit 0; fi
+            git diff --cached --stat | tail -15
+            python3 tests/test_source_gate.py
+            python3 tests/test_reflow.py
+            git commit -q -m "slot guard: put newer site code back and rebuild the pages"
+            if git push origin HEAD:main; then
+              # A push made with this token starts no workflow, so start the checks by name.
+              for w in source-gate top-picks clip-gate; do gh workflow run "$w.yml" --ref main; done
+              exit 0
+            fi
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
+          echo "main moved three times; the next push starts this again"
+          exit 1

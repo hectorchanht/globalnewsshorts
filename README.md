@@ -58,6 +58,12 @@ app 本身的 tab、caption 及按鈕；highlight 段落則位於標題與字幕
 
 測試：`node --test tests/test_top_picks.mjs`（Node 24+）。
 
+## Slot guard
+
+新聞 slot 只可新增報道，不可令網站舊 code 回歸。每次 push 至 `main`，`slot_guard.py --fix` 會找出被 slot commit
+還原至舊版本的共用檔案，放回較新版本，重建所有頁面並 push。手動檢查：`python3 slot_guard.py`。
+測試：`python3 tests/test_slot_guard.py`。
+
 ## 聯絡
 
 - hello@globalnewsshorts.com
