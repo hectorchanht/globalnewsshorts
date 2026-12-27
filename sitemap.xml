@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-hits-kyiv-missiles-hours-after-christmas-ceasefire-ends-one-killed/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/nigeria-second-christmas-stampede-bauchi-20-women-killed-calabar/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/hasina-plans-return-bangladesh-december-28-benapole-protests/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -543,6 +544,9 @@
 <url><loc>https://globalnewsshorts.com/tags/faridpur/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/south-asia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/civil-defence/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/bilal-abu-issa/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/beirut/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/dohet-al-hoss/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1882,6 +1886,17 @@
 <video:content_loc>https://globalnewsshorts.com/videos/houthi-missile-debris-kills-two-women-riyadh-24-injured.mp4</video:content_loc>
 <video:duration>49</video:duration>
 <video:publication_date>2026-12-26</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut.jpg</video:thumbnail_loc>
+<video:title>Israel Kills Hezbollah Chief of Staff Bilal Abu Issa in Strike South of Beirut</video:title>
+<video:description>Hezbollah confirmed its chief of staff Bilal Abu Issa was killed in an Israeli strike south of Beirut on Saturday, the closest attack to the capital since the June ceasefire and the first major strike under Prime Minister Gadi Eisenkot. Hezbollah suspended its Beirut airport road sit-in on Sunday for his funeral. Narrated summary by Global News Shorts, based on CNN and Al Jazeera reporting. File footage: Airbus A320 landing at Beirut International Airport in 2014, by AN aviation via Wikimedia Commons, CC BY 3.0, illustrative. Newspaper page: The Jerusalem Post, 27 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut.mp4</video:content_loc>
+<video:duration>50</video:duration>
+<video:publication_date>2026-12-27</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
 </video:video></url>
