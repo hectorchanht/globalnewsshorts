@@ -1,0 +1,48 @@
+{
+ "slug": "ousted-bangladesh-pm-hasina-blocked-border-return-india-try-again",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "ousted_bangladesh_pm_hasina_blocked_border_return_india_try_again_gns.mp4",
+  "sha256": "7f0db501d77f69a6881c6355a9eb74b8158ee07279105f9b6ded1b05c9ee9052"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2024_Bangladesh_quota_reform_protest_in_Muradpur,_Chattogram.webm",
+   "credit": "File footage: 2024 Bangladesh quota reform protest in Muradpur, Chattogram, on 15 July 2024, by Bruno pnm ars via Wikimedia Commons, CC0, illustrative",
+   "sha256": "201ab13c134c82ef56a4440d983bebec431c637f9c2acc738cd74139bcfbbb65"
+  }
+ ],
+ "newspaper": {
+  "publication": "Gulf News",
+  "date": "2026-12-29",
+  "source_url": "https://www.frontpages.com/gulf-news/",
+  "passage": "Ousted Bangladesh PM Hasina says blocked from going home | P10",
+  "box": [
+   487,
+   324,
+   101,
+   58
+  ],
+  "image": "ousted-bangladesh-pm-hasina-blocked-border-return-india-try-again.webp",
+  "sha256": "495615e42aea1406c8c6ba5451524dff0c62f85c6eeb6f1557228982419aeaae",
+  "shown": [
+   14.48,
+   26.48
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/28/gulf-news-183311chg@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "7f0db501d77f69a6881c6355a9eb74b8158ee07279105f9b6ded1b05c9ee9052",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0512
+ }
+}
