@@ -1,0 +1,48 @@
+{
+ "slug": "us-bombs-havana-military-facility-naval-shipyard-cuba-one-injured",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "us_bombs_havana_military_facility_naval_shipyard_cuba_one_injured_gns.mp4",
+  "sha256": "01cfa91b65e86d5e246247606613762e502593818b24902530f3df173f4fb43a"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Royal_Norwegian_Air_Force_service_members_depart_from_RAFL_(995295).webm",
+   "credit": "File footage: Royal Norwegian Air Force F-35 Lightning II aircraft taking off at RAF Lakenheath, England, on 30 January 2026, U.S. Air Force video by Senior Airman Alexander Vasquez via Wikimedia Commons, illustrative",
+   "sha256": "36c2d3de659a8e79a95aabd8584d8b568ca5e91af31c4a0ba7eeeeefbf345d59"
+  }
+ ],
+ "newspaper": {
+  "publication": "Le Monde",
+  "date": "2026-12-29",
+  "source_url": "https://www.frontpages.com/le-monde/",
+  "passage": "Les Etats-Unis mènent des frappes sur Cuba",
+  "box": [
+   4,
+   238,
+   1192,
+   92
+  ],
+  "image": "us-bombs-havana-military-facility-naval-shipyard-cuba-one-injured.webp",
+  "sha256": "f21babaec1349a5de6f91592f9db7aaf9632d9830c389e96c732c40336037017",
+  "shown": [
+   15.58,
+   27.58
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/28/le-monde-110026vsba3az.webp"
+ },
+ "measured": {
+  "video_sha256": "01cfa91b65e86d5e246247606613762e502593818b24902530f3df173f4fb43a",
+  "frozen_s": 0.0,
+  "shots": 4,
+  "shortest_shot_s": 10.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0332
+ }
+}
