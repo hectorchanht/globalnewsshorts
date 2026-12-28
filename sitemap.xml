@@ -8,6 +8,7 @@
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-hits-kyiv-missiles-hours-after-christmas-ceasefire-ends-one-killed/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/nigeria-second-christmas-stampede-bauchi-20-women-killed-calabar/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/hasina-plans-return-bangladesh-december-28-benapole-protests/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -557,6 +558,9 @@
 <url><loc>https://globalnewsshorts.com/tags/donetsk/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/kharkiv/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/drone-attacks/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/deir-al-balah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/jabalia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/khan-younis/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1928,6 +1932,17 @@
 <video:description>Russian attacks killed at least 12 people across Ukraine on Sunday, days after the 48-hour Christmas ceasefire expired, with four deaths each in Donetsk and Kharkiv regions and strikes hitting Kyiv and Mykolaiv. Al Jazeera counted at least 13. Narrated summary by Global News Shorts, based on Associated Press and Al Jazeera reporting. File footage: destruction in Kyiv after a Russian attack on 20 November 2026, video by the State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative. Newspaper page: Süddeutsche Zeitung, 28 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire.mp4</video:content_loc>
 <video:duration>51</video:duration>
+<video:publication_date>2026-12-27</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah.jpg</video:thumbnail_loc>
+<video:title>Israeli Strikes and Gunfire Kill Four in Gaza, Including 11-Year-Old Girl, Rescuers Say</video:title>
+<video:description>Israeli strikes and gunfire killed four people in Gaza on Sunday, including an 11-year-old girl east of Deir al-Balah, rescuers said, with two more killed in northern drone strikes and a fourth in Khan Younis. Israel&#x27;s military said it was checking the reports. Narrated summary by Global News Shorts, based on AFP and Associated Press reporting. File footage: Israeli airstrikes on Gaza City on 9 October 2023, Tasnim News Agency via Wikimedia Commons, CC BY 4.0, illustrative. Newspaper page: Arab News, 28 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah.mp4</video:content_loc>
+<video:duration>46</video:duration>
 <video:publication_date>2026-12-27</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>

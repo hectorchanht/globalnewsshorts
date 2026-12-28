@@ -1,0 +1,48 @@
+{
+ "slug": "israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "israeli_strikes_gunfire_kill_four_gaza_11_year_old_girl_deir_al_balah_gns.mp4",
+  "sha256": "4535fe77c8b01ebe1de14e85962e64fec3d0a0c1b14d0bab14453cf7449dfa48"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Footage_from_Israeli_airstrikes_levelling_Gazan_buildings.webm",
+   "credit": "File footage: Israeli airstrikes on Gaza City on 9 October 2023, Tasnim News Agency via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "cc73ce430838e7926cb35698468d3b5f7072802ff009aaf10444dc27f2de5ea8"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2026-12-28",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "11-year-old girl among four killed by Israeli strikes in Gaza",
+  "box": [
+   16,
+   716,
+   578,
+   28
+  ],
+  "image": "israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah.webp",
+  "sha256": "b7573706d2cadc633e5bc296a5a874d18283cb3b2772c663de9ab661a94e3143",
+  "shown": [
+   13.82,
+   25.34
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/27/arab-news-22254441m@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "4535fe77c8b01ebe1de14e85962e64fec3d0a0c1b14d0bab14453cf7449dfa48",
+  "frozen_s": 0.0,
+  "shots": 8,
+  "shortest_shot_s": 2.6,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0217
+ }
+}

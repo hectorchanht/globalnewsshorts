@@ -3704,5 +3704,34 @@
         "url": "https://finwire.io/news/world-news/russian-attacks-kill-at-least-12-across-ukraine"
       }
     ]
+  },
+  {
+    "slug": "israeli-strikes-gunfire-kill-four-gaza-11-year-old-girl-deir-al-balah",
+    "title": "Israeli Strikes and Gunfire Kill Four in Gaza, Including 11-Year-Old Girl, Rescuers Say",
+    "summary": "Israeli strikes and gunfire killed four people in the Gaza Strip on Sunday, including an 11-year-old girl, the territory's civil defence agency said. The agency said the girl was killed by Israeli army fire east of Deir al-Balah in central Gaza, while two Palestinians died in drone strikes in the north, west of the Jabalia refugee camp and in a Gaza City neighbourhood, and a fourth was killed by a drone strike in Khan Younis in the south. Staff at Al-Aqsa Martyrs Hospital told the Associated Press a girl was fatally shot in central Gaza; Israel's military said it was checking the reports and was not aware of such an incident. An AFP tally based on Gaza health ministry figures put the number killed since Prime Minister Gadi Eisenkot's government took office on December 10 at at least 84.",
+    "why": "The deaths, more than a year into the October 2025 ceasefire, show near-daily Israeli fire continuing across Gaza even as the truce formally holds.",
+    "categories": [
+      "Gaza",
+      "Israel",
+      "Deir al-Balah",
+      "Jabalia",
+      "Khan Younis",
+      "Civil Defence",
+      "Ceasefire",
+      "Gadi Eisenkot",
+      "Middle East",
+      "World"
+    ],
+    "published_at": "2026-12-27",
+    "sources": [
+      {
+        "name": "AFP via The News",
+        "url": "https://www.thenews.pk/print/1457015-young-girl-among-four-killed-in-israeli-strikes-on-gaza"
+      },
+      {
+        "name": "Associated Press via Netscape News",
+        "url": "https://isp.netscape.com/news/world/story/0001/20261227/06b9ffa293c44917b64384025629e09f"
+      }
+    ]
   }
 ]
