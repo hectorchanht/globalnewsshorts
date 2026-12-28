@@ -1,0 +1,48 @@
+{
+ "slug": "serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "serbia_student_backed_saicic_wins_presidency_84_75_percent_turnout_33_gns.mp4",
+  "sha256": "9e7715842e29c02e11158e26f2d38f550f459012f8bbdfcfdaf1fa7c152b7598"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Belgrade_protests_December_22_2024.webm",
+   "credit": "File footage: Belgrade protests on 22 December 2024, by Nikola Smolenski via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "d001f3893c4c01059d02eb9f9e2b9dfc38a203137371e138543e3d313aad186f"
+  }
+ ],
+ "newspaper": {
+  "publication": "La Razón",
+  "date": "2026-12-28",
+  "source_url": "https://www.frontpages.com/la-razon/",
+  "passage": "La Lista de los Estudiantes arrasa en los comicios serbios",
+  "box": [
+   306,
+   176,
+   122,
+   68
+  ],
+  "image": "serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33.webp",
+  "sha256": "30d23b4ec971bca75e28a82ffa4c0eb778dc51ba2db2055f4bb901df9d1c2a48",
+  "shown": [
+   15.85,
+   27.85
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/28/la-razon-023319whk@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "9e7715842e29c02e11158e26f2d38f550f459012f8bbdfcfdaf1fa7c152b7598",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0908
+ }
+}

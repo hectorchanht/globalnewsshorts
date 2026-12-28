@@ -6,6 +6,7 @@
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-bombs-havana-military-facility-naval-shipyard-cuba-one-injured/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://globalnewsshorts.com/news/serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/israel-kills-hezbollah-chief-of-staff-bilal-abu-issa-south-beirut/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/us-moves-22-tanker-planes-florida-cuba-diaz-canel-no-surrender/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russian-attacks-kill-at-least-12-ukraine-after-christmas-ceasefire/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -566,6 +567,10 @@
 <url><loc>https://globalnewsshorts.com/tags/f-35/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/southern-command/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/pete-hegseth/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/radomir-saicic/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/student-list/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/presidential-election/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/aleksandar-vucic/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -1959,6 +1964,17 @@
 <video:description>US warplanes bombed a military facility and naval shipyard in the Port of Havana early Monday, President Donald Trump said, destroying what he called Cuba&#x27;s offensive drone and missile program. Cuba&#x27;s president said one person was injured, denied having offensive weapons, and condemned the attack as illegal aggression. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File footage: Royal Norwegian Air Force F-35 Lightning II aircraft taking off at RAF Lakenheath, England, on 30 January 2026, U.S. Air Force video by Senior Airman Alexander Vasquez via Wikimedia Commons, illustrative. Newspaper page: Le Monde, 29 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/us-bombs-havana-military-facility-naval-shipyard-cuba-one-injured.mp4</video:content_loc>
 <video:duration>52</video:duration>
+<video:publication_date>2026-12-28</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33.jpg</video:thumbnail_loc>
+<video:title>Student-Backed Professor Radomir Saicic Wins Serbia&#x27;s Presidency With 84.75% on 33% Turnout</video:title>
+<video:description>Student-backed chemistry professor Radomir Saicic won Serbia&#x27;s presidential election with 84.75% of the vote after 98% of polling stations declared, on turnout of just 33% amid a boycott by former president Aleksandar Vucic&#x27;s Serbian Progressive Party. The Student List won parliament in October after two years of anti-corruption protests. Narrated summary by Global News Shorts, based on Reuters and Associated Press reporting. File footage: Belgrade protests on 22 December 2024, by Nikola Smolenski via Wikimedia Commons, CC BY-SA 4.0, illustrative. Newspaper page: La Razón, 28 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/serbia-student-backed-saicic-wins-presidency-84-75-percent-turnout-33.mp4</video:content_loc>
+<video:duration>53</video:duration>
 <video:publication_date>2026-12-28</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
