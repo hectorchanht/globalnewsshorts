@@ -2,11 +2,14 @@
 """Seams of the source-diversity gate (conv-625). Run: python3 tests/test_source_gate.py"""
 import contextlib
 import io
+import json
 import os
+import re
 import shutil
 import sys
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -121,6 +124,116 @@ class Seams(unittest.TestCase):
         self.assertEqual(g.check(build.NEWS, build.CLIPS)[0], [])
 
 
+class BuildOutput(unittest.TestCase):
+    """What build.py writes for a small catalogue whose text needs escaping everywhere."""
+    TITLE = 'Oil & gas: "5 < 7" talks'
+
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.mkdtemp()
+        cls.addClassCleanup(shutil.rmtree, cls.tmp)
+        src, cls.dist = os.path.join(cls.tmp, "src"), os.path.join(cls.tmp, "dist")
+        os.makedirs(os.path.join(src, "videos"))
+        for name in ("logo.png", "favicon.svg", "sw.js", "site.webmanifest"):
+            shutil.copy(os.path.join(ROOT, "src", name), src)
+        with open(os.path.join(src, "indexnow.key"), "w") as f:
+            f.write("abc123\n")
+        clips = []
+        for n, slug in enumerate(("with-words", "no-words")):
+            clips.append({"slug": slug, "title": cls.TITLE, "hook": "a & b", "description": "c < d",
+                          "src_file": f"{slug}.mp4", "duration_s": 65, "duration_iso": "PT1M5S", "aspect": "9:16",
+                          "upload_date": f"2026-12-0{n + 1}", "source": "Desk", "tags": ["Oil", "South Asia"]})
+            with open(os.path.join(src, "videos", f"{slug}.mp4"), "wb") as f:
+                f.write(b"v" * (10 + n))
+            with open(os.path.join(src, f"poster-{slug}.jpg"), "wb") as f:
+                f.write(b"p")
+        with open(os.path.join(src, "transcripts.json"), "w") as f:
+            json.dump({"with-words": [{"start": 0, "end": 1.5, "text": "R&D --> <b>"},
+                                      {"start": 3661.25, "end": 3662, "text": "later"}]}, f)
+        news = [{"slug": "story", "title": cls.TITLE, "summary": "s & t", "why": "w < x", "categories": ["World"],
+                 "published_at": "2026-12-03", "sources": [{"name": "A & B", "url": "https://a.example/?x=1&y=2"}]}]
+        with mock.patch.multiple(build, SRC=src, DIST=cls.dist, CLIPS=clips, NEWS=news, _CAPTION_SLUGS=set()), \
+                mock.patch.object(clip_gate, "check_clips", lambda *a, **k: ({}, 0, 0)), \
+                mock.patch.object(g, "check", lambda *a: ([], [], {}, {})), \
+                contextlib.redirect_stdout(io.StringIO()):
+            build.build()
+
+    def read(self, *path):
+        with open(os.path.join(self.dist, *path), encoding="utf-8") as f:
+            return f.read()
+
+    def test_the_sitemap_is_valid_and_lists_exactly_the_pages_written(self):
+        ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+        locs = [e.text for e in ET.fromstring(self.read("sitemap.xml")).iter(ns + "loc")]
+        pages = set()
+        for d, _, names in os.walk(self.dist):
+            rel = os.path.relpath(d, self.dist).replace(os.sep, "/")
+            if "index.html" in names and not rel.startswith("embed"):       # embeds are noindex
+                pages.add(build.SITE + ("/" if rel == "." else f"/{rel}/"))
+        self.assertEqual(sorted(locs), sorted(pages))
+
+    def test_the_feed_is_valid_and_each_clip_carries_its_video(self):
+        items = {i.findtext("link").split("/")[-2]: i for i in ET.fromstring(self.read("feed.xml")).iter("item")}
+        self.assertEqual(set(items), {"story", "with-words", "no-words"})
+        self.assertEqual({i.findtext("title") for i in items.values()}, {self.TITLE})
+        self.assertEqual(items["story"].findtext("pubDate"), "Thu, 03 Dec 2026 12:00:00 +0000")
+        self.assertIsNone(items["story"].find("enclosure"))
+        for slug, size in (("with-words", "10"), ("no-words", "11")):
+            self.assertEqual(items[slug].find("enclosure").attrib, {
+                "url": f"{build.SITE}/videos/{slug}.mp4", "length": size, "type": "video/mp4"})
+            self.assertEqual(os.path.getsize(os.path.join(self.dist, "videos", slug + ".mp4")), int(size))
+            self.assertTrue(os.path.exists(os.path.join(self.dist, "posters", slug + ".jpg")))
+
+    def test_pages_escape_their_text_and_carry_their_structured_data(self):
+        for path, kind, name in (("clips/with-words", "VideoObject", "name"), ("news/story", "NewsArticle", "headline")):
+            page = self.read(path, "index.html")
+            self.assertIn("<h1>Oil &amp; gas: &quot;5 &lt; 7&quot; talks</h1>", page)
+            self.assertIn(f'<link rel="canonical" href="{build.SITE}/{path}/">', page)
+            data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S).group(1))
+            self.assertEqual((data["@type"], data[name]), (kind, self.TITLE))
+        self.assertIn('href="https://a.example/?x=1&amp;y=2"', self.read("news", "story", "index.html"))
+
+    def test_captions_exist_only_where_there_is_a_transcript(self):
+        self.assertEqual(self.read("captions", "with-words.vtt"),
+                         "WEBVTT\n\n00:00:00.000 --> 00:00:01.500\nR&amp;D -> &lt;b>\n\n"
+                         "01:01:01.250 --> 01:01:02.000\nlater\n\n")
+        self.assertEqual(os.listdir(os.path.join(self.dist, "captions")), ["with-words.vtt"])
+        for top in ("clips", "embed"):
+            self.assertIn('src="/captions/with-words.vtt"', self.read(top, "with-words", "index.html"))
+            self.assertNotIn("<track", self.read(top, "no-words", "index.html"))
+
+    def test_search_index_llms_and_indexnow_key(self):
+        index = json.loads(self.read("search-index.json"))
+        self.assertEqual([e["url"] for e in index], ["/clips/with-words/", "/clips/no-words/", "/news/story/"])
+        self.assertIn("later", index[0]["text"])
+        for e in index:
+            self.assertIn(f"({build.SITE}{e['url']})", self.read("llms.txt"))
+        self.assertEqual(self.read("abc123.txt"), "abc123")
+
+
+class NewsFile(unittest.TestCase):
+    def load(self, text):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp)
+        with open(os.path.join(tmp, "news.json"), "w") as f:
+            f.write(text)
+        out = io.StringIO()
+        with mock.patch.object(build, "SRC", tmp), contextlib.redirect_stdout(out):
+            return build.load_news(), out.getvalue()
+
+    def test_newest_first_and_an_incomplete_story_is_left_out_loudly(self):
+        story = {"slug": "a", "title": "t", "summary": "s", "published_at": "2026-12-01"}
+        news, said = self.load(json.dumps([story, {**story, "slug": "b", "published_at": "2026-12-02"},
+                                           {**story, "slug": "half", "summary": ""}]))
+        self.assertEqual([n["slug"] for n in news], ["b", "a"])
+        self.assertIn("'half'", said)
+
+    def test_an_unreadable_file_warns(self):
+        for text in ("[{", "{}"):
+            news, said = self.load(text)
+            self.assertEqual(news, [])
+            self.assertIn("WARNING", said)
+
 
 class OneButtonLook(unittest.TestCase):
     """conv-676: every page takes its buttons from /buttons.css, which the build writes."""
@@ -138,4 +251,4 @@ class OneButtonLook(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    unittest.main(verbosity=2)
+    unittest.main(verbosity=2, warnings="ignore")     # build.py leaves closing its files to Python

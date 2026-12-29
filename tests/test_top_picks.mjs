@@ -1,5 +1,5 @@
-// Space news on /news/: the two API routes, the published page's own script, the service worker and the
-// publish rule. Run: node --test tests/test_top_picks.mjs (Node 24+, no network)
+// Space news on /news/ (the two API routes and the page's own script), the service worker, the publish rule,
+// the search box on the home page, and the published files as one set. Run: node --test tests/test_top_picks.mjs (Node 24+, no network)
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { registerHooks } from 'node:module';
@@ -7,10 +7,12 @@ import test from 'node:test';
 import vm from 'node:vm';
 
 // Pages bundles "./core" to core.ts; plain Node needs the extension.
-registerHooks({ resolve: (s, c, next) => next(/^\.{1,2}\/.*[^/.]$/.test(s) && !/\.\w+$/.test(s) ? s + '.ts' : s, c) });
+// The bundler also imports JSON without an attribute.
+registerHooks({ resolve: (s, c, next) => s.endsWith('.json') ? { ...next(s, { ...c, importAttributes: { type: 'json' } }), importAttributes: { type: 'json' } } : next(/^\.{1,2}\/.*[^/.]$/.test(s) && !/\.\w+$/.test(s) ? s + '.ts' : s, c) });
 const file = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const news = await import('../functions/api/top-picks/space-news.js');
 const pics = await import('../functions/api/top-picks/images.js');
+const guard = await import('../functions/_middleware.js');
 
 const ORIGIN = 'https://globalnewsshorts.com';
 const article = { id: 1, title: 'Falcon 9 <launches>', url: 'https://news.example/a?b=1&c=2', news_site: 'Example', summary: 's', image_url: null, published_at: '2026-12-26T10:00:00Z' };
@@ -115,4 +117,129 @@ test('the service worker never stores /api/ answers', () => {
   vm.runInNewContext(file('sw.js'), { self, URL, caches: { match: async () => undefined }, fetch: async () => new Response('') });
   const handled = (path) => { let hit = false; on.fetch({ request: { method: 'GET', url: ORIGIN + path, mode: 'cors', headers: new Headers() }, respondWith: () => { hit = true; } }); return hit; };
   assert.deepEqual([handled('/logo.png'), handled('/api/top-picks/images?q=rocket%20launch')], [true, false]);
+});
+
+test('publish rule: repo-only paths get the 404 page, site paths and the API go through', async () => {
+  const ask = async (path, method = 'GET') => {
+    let passed = false; const assets = [];
+    const r = await guard.onRequest({
+      request: new Request(ORIGIN + path, { method }),
+      env: { ASSETS: { fetch: async (u) => { assets.push(new URL(u).pathname); return new Response('not found page'); } } },
+      next: async () => { passed = true; return new Response('file'); },
+    });
+    return { passed, status: r.status, cache: r.headers.get('cache-control'), body: await r.text(), assets };
+  };
+  for (const path of ['/build.py', '/slot_guard.py', '/src/news.json', '/src/indexnow.key', '/src/videos/a.mp4', '/tests/test_icons.py',
+    '/README.md', '/_routes.json', '/dawn-publish.json', '/clip-standard-legacy.json', '/functions/_middleware.js', '/.github/workflows/slot-guard.yml',
+    '/.planning/x', '/SRC/news.json', '/%62uild.py', '/clips/../build.py', '/api/other', '/newsroom']) {
+    assert.deepEqual(await ask(path), { passed: false, status: 404, cache: 'no-store', body: 'not found page', assets: ['/404'] }, path);
+  }
+  for (const path of ['/', '/index.html', '/404.html', '/about', '/about/', '/news', '/news/a/', '/clips/a/', '/embed/a/', '/tags/x/', '/videos/a.mp4',
+    '/captions/a.vtt', '/posters/a.jpg', '/feed.xml', '/sitemap.xml', '/robots.txt', '/sw.js', '/search-index.json', '/api/top-picks/space-news']) {
+    assert.equal((await ask(path)).passed, true, path);
+  }
+  const head = await ask('/build.py', 'HEAD');
+  assert.deepEqual([head.status, head.body], [404, '']);
+});
+
+// sw.js in a small browser: `net` answers fetches (null = offline), `stored` is what the cache holds.
+function worker(net, stored = {}, names = []) {
+  const on = {}, put = [], deleted = [];
+  const path = (r) => new URL(typeof r === 'string' ? r : r.url, ORIGIN).pathname;
+  const self = { location: { origin: ORIGIN }, addEventListener: (n, f) => { on[n] = f; }, skipWaiting() {}, clients: { claim() {} } };
+  const caches = { match: async (r) => (path(r) in stored ? new Response(stored[path(r)]) : undefined), keys: async () => names,
+    delete: async (n) => { deleted.push(n); }, open: async () => ({ put: async (r) => { put.push(path(r)); } }) };
+  vm.runInNewContext(file('sw.js'), { self, URL, caches, fetch: async (r) => { if (!net) throw new TypeError('offline'); return new Response(...net(path(r))); } });
+  const get = async (p, { mode = 'cors', method = 'GET', headers = {}, origin = ORIGIN } = {}) => {
+    let answer = null; on.fetch({ request: { method, url: origin + p, mode, headers: new Headers(headers) }, respondWith: (a) => { answer = a; } });
+    const r = await answer; await new Promise((done) => setTimeout(done, 5));
+    return r && r.text();
+  };
+  return { on, put, deleted, get };
+}
+
+test('service worker: a page comes from the network, offline from the cache, then the home page', async () => {
+  const live = worker(() => ['new'], { '/about/': 'old' });
+  assert.equal(await live.get('/about/', { mode: 'navigate' }), 'new');
+  assert.deepEqual(live.put, ['/about/']);
+  const missing = worker(() => ['gone', { status: 404 }]);
+  assert.equal(await missing.get('/x/', { mode: 'navigate' }), 'gone');
+  assert.deepEqual(missing.put, [], 'an error page is never stored');
+  const offline = worker(null, { '/about/': 'old', '/': 'home' });
+  assert.equal(await offline.get('/about/', { mode: 'navigate' }), 'old');
+  assert.equal(await offline.get('/news/', { mode: 'navigate' }), 'home');
+});
+
+test('service worker: files come from the cache and are refreshed; videos and foreign requests are left alone', async () => {
+  const w = worker(() => ['new'], { '/logo.png': 'old' });
+  assert.equal(await w.get('/logo.png'), 'old');
+  assert.deepEqual(w.put, ['/logo.png']);
+  for (const [path, opt] of [['/videos/a.mp4'], ['/x.mp4'], ['/logo.png', { headers: { range: 'bytes=0-' } }], ['/logo.png', { method: 'POST' }], ['/a.js', { origin: 'https://cdn.example' }]]) {
+    assert.equal(await w.get(path, opt), null, path);
+  }
+});
+
+test('service worker: a new version drops the caches of the old one', async () => {
+  const now = /const CACHE = "([^"]+)"/.exec(file('sw.js'))[1], w = worker(null, {}, ['gns-v0', now]);
+  let done; w.on.activate({ waitUntil: (p) => { done = p; } }); await done;
+  assert.deepEqual(w.deleted, ['gns-v0']);
+});
+
+// The search script exactly as published in index.html.
+async function search(words) {
+  const js = /<script>\n(let IDX=null;[\s\S]*?)<\/script>/.exec(file('index.html'))[1];
+  let type; const els = { q: { addEventListener: (_, f) => { type = f; } }, clipgrid: { innerHTML: 'ALL' }, 'search-meta': { textContent: '' } }, asked = [];
+  const scope = { document: { getElementById: (id) => els[id] }, fetch: async (u) => { asked.push(u); return new Response(file(u.slice(1))); } };
+  scope.window = scope;
+  vm.runInNewContext(js, scope);
+  for (const value of words) await type({ target: { value } });
+  return { grid: els.clipgrid.innerHTML, meta: els['search-meta'].textContent, asked };
+}
+
+test('search: finds a clip by its words, says when nothing matches, and gives the list back', async () => {
+  const hit = await search(['taking the fifth', 'Pleads the FIFTH']);
+  assert.match(hit.grid, /<h2>\$?Fauci Pleads the Fifth<\/h2>/);
+  assert.match(hit.meta, /^\d+ results? for “Pleads the FIFTH”$/);
+  assert.deepEqual(hit.asked, ['/search-index.json'], 'the index is fetched once');
+  const none = await search(['zzqqxx']);
+  assert.deepEqual([none.grid, none.meta], ['', 'No clips match “zzqqxx”.']);
+  assert.deepEqual(await search(['fauci', 'f']).then((r) => [r.grid, r.meta]), ['ALL', '']);
+});
+
+// BUG, live since f427f2db1 (2026-10-07): build.py writes $${{c.url}} in an f-string, so every result links to
+// "$/clips/..." (404), has no poster, and shows a "$" before its text. Drop `todo` with the fix.
+test('search: a result links to its page and shows its poster', { todo: 'build.py writes a stray $ before each value' }, async () => {
+  const { grid } = await search(['Pleads the Fifth']);
+  assert.match(grid, /href="\/clips\/fauci-pleads-the-fifth\/"/);
+  assert.match(grid, /src="\/posters\/fauci-pleads-the-fifth\.jpg"/);
+  assert.ok(!grid.includes('$'));
+});
+
+const there = (path) => fs.existsSync(new URL('..' + path, import.meta.url));
+const folders = (top) => fs.readdirSync(new URL('../' + top, import.meta.url), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name.normalize('NFC')).sort();
+
+test('published files: every story has its page, media, and place in the sitemap, feed and llms.txt', () => {
+  const index = JSON.parse(file('search-index.json')), [sitemap, feed, llms] = ['sitemap.xml', 'feed.xml', 'llms.txt'].map(file);
+  assert.ok(index.length > 100);
+  const bad = [], slugs = { clips: [], news: [] };
+  for (const { url, poster } of index) {
+    const [, top, slug] = url.split('/');
+    slugs[top].push(slug);
+    const files = [url + 'index.html', poster, ...(top === 'clips' ? [`/videos/${slug}.mp4`, `/embed/${slug}/index.html`] : [])];
+    bad.push(...files.filter((f) => !there(f)));
+    if (there(url + 'index.html') && !file(url.slice(1) + 'index.html').includes(`<link rel="canonical" href="${ORIGIN}${url}">`)) bad.push('canonical ' + url);
+    for (const [name, text, mark] of [['sitemap', sitemap, `<loc>${ORIGIN}${url}</loc>`], ['feed', feed, `<link>${ORIGIN}${url}</link>`], ['llms', llms, `(${ORIGIN}${url})`]]) if (!text.includes(mark)) bad.push(`${name} ${url}`);
+  }
+  assert.deepEqual(bad, []);
+  assert.deepEqual([folders('clips'), folders('embed'), folders('news')], [slugs.clips, slugs.clips, slugs.news].map((s) => s.toSorted()), 'no page is left without a story');
+  const dead = [...sitemap.matchAll(/<loc>https:\/\/globalnewsshorts\.com([^<]*)<\/loc>/g)].map((m) => m[1]).filter((p) => !there(p + 'index.html'));
+  assert.deepEqual(dead, []);
+});
+
+// Left by three clips that were taken down; slot_guard's rebuild never deletes. Take names out as they go.
+const ORPHAN_TAGS = ['andes', 'antónio-guterres', 'huancavelica', 'interoceanic-highway', 'landslide', 'netherlands', 'new-york', 'puno', 'san-gabán', 'secretary-general'];
+test('published files: no new tag page is left without a clip', () => {
+  const linked = new Set([...file('tags/index.html').matchAll(/href="\/tags\/([^"]+)\/"/g)].map((m) => m[1].normalize('NFC')));
+  assert.ok(linked.size > 100);
+  assert.deepEqual(folders('tags').filter((t) => !linked.has(t) && !ORPHAN_TAGS.includes(t)), []);
 });

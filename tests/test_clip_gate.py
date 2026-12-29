@@ -353,6 +353,31 @@ class SafeZone(Base):
                 self.assertLessEqual(bottom, make_short.PAGE_BOTTOM, box)
 
 
+class Voice(unittest.TestCase):
+    """The paid voice call: an error answer must stop the clip, never leave a silent or empty narration."""
+
+    def tts(self, answer):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp)
+        self.mp3 = os.path.join(tmp, "a.mp3")
+        with mock.patch.object(make_short.subprocess, "run", return_value=mock.Mock(stdout=json.dumps(answer))):
+            return make_short.tts("Hello.", self.mp3)
+
+    def test_audio_is_written(self):
+        info = self.tts({"base_resp": {"status_code": 0}, "data": {"audio": b"mp3!".hex()},
+                         "extra_info": {"usage_characters": 6}})
+        with open(self.mp3, "rb") as f:
+            self.assertEqual(f.read(), b"mp3!")
+        self.assertEqual(info["usage_characters"], 6)
+
+    def test_an_error_or_an_empty_answer_stops_the_clip(self):
+        for answer in ({"base_resp": {"status_code": 1008}, "data": {"audio": "00"}}, {},
+                       {"base_resp": {"status_code": 0}}, {"base_resp": {"status_code": 0}, "data": {"audio": ""}}):
+            with self.subTest(answer=answer), self.assertRaises(RuntimeError):
+                self.tts(answer)
+            self.assertFalse(os.path.exists(self.mp3))
+
+
 class Legacy(unittest.TestCase):
     def test_clips_without_a_standard_reference_are_frozen(self):
         slugs = json.load(open(os.path.join(ROOT, "clip-standard-legacy.json")))["no_standard_reference"]
