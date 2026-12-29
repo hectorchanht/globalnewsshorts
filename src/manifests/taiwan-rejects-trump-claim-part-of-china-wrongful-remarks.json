@@ -1,0 +1,48 @@
+{
+ "slug": "taiwan-rejects-trump-claim-part-of-china-wrongful-remarks",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "taiwan_rejects_trump_claim_part_of_china_wrongful_remarks_gns.mp4",
+  "sha256": "c52dbfb2f3643f6a063bf42a1686243d173ec30221ec78050b801a8cce117354"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:June_2023_motorcycle_waterfall_on_Taipei_Bridge_by_rush_hour_commuters_07.webm",
+   "credit": "File footage: rush-hour motorcycle waterfall at the Taipei Bridge motorcycle lane exit, Taipei, 9 June 2023, by Tze Chiang Hao via Wikimedia Commons, illustrative",
+   "sha256": "346294044db49e1c72a2deae98c3c420ceac0a447da66c995ebdce66eb7005cc"
+  }
+ ],
+ "newspaper": {
+  "publication": "Taipei Times",
+  "date": "2026-12-29",
+  "source_url": "https://www.frontpages.com/taipei-times/",
+  "passage": "REPEATED MISTAKES: The US president has incorrectly stated several times that Taiwan is part of China, an error MOFA is working to correct",
+  "box": [
+   6,
+   886,
+   170,
+   102
+  ],
+  "image": "taiwan-rejects-trump-claim-part-of-china-wrongful-remarks.webp",
+  "sha256": "555d645bbc08de138d61795b1d1fc88ab081e349d6f4732426ee4317da7f9ed6",
+  "shown": [
+   15.84,
+   27.84
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/28/taipei-times-210313tt44du4.webp"
+ },
+ "measured": {
+  "video_sha256": "c52dbfb2f3643f6a063bf42a1686243d173ec30221ec78050b801a8cce117354",
+  "frozen_s": 0.7,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0828
+ }
+}
