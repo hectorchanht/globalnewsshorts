@@ -1,0 +1,54 @@
+{
+ "slug": "putin-admits-russian-missile-finland-apologises-stubb-technical-malfunction",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "putin_admits_russian_missile_finland_apologises_stubb_technical_malfunction_gns.mp4",
+  "sha256": "d7f7b5d2c3444e13965b66d0608331eaa586d5d8d8c99402d329a940151c9631"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tu-95MS_fired_Kh-101_cruise_missiles_at_ISIS_objects_in_SYRIA.webm",
+   "credit": "File footage: Russian Tu-95MS strategic bomber, 2017, Russian Ministry of Defence via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "718c3fbbefb4b254a312cbc9ba577bfb82c3ece807260b68468c5e5a6ff10ce2"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tu-95MS_fired_Kh-101_cruise_missiles_at_ISIS_objects_in_SYRIA.webm",
+   "credit": "File footage: Russian Tu-95MS strategic bomber, 2017, Russian Ministry of Defence via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "0096bddea6c6c2deedc2ccf057b4e208190196528cce48288c99c2449dbf0086"
+  }
+ ],
+ "newspaper": {
+  "publication": "El País",
+  "date": "2026-12-30",
+  "source_url": "https://www.frontpages.com/el-pais/",
+  "passage": "Finlandia y la OTAN refuerzan la vigilancia por los misiles rusos",
+  "box": [
+   965,
+   1358,
+   228,
+   120
+  ],
+  "image": "putin-admits-russian-missile-finland-apologises-stubb-technical-malfunction.webp",
+  "sha256": "46c0752f62fb7f0540b409f224f94580e7c8a57df0b585038bb5fb514cf3ef9b",
+  "shown": [
+   15.31,
+   27.31
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/30/el-pais-000221q1o1f8x.webp"
+ },
+ "measured": {
+  "video_sha256": "d7f7b5d2c3444e13965b66d0608331eaa586d5d8d8c99402d329a940151c9631",
+  "frozen_s": 0.0,
+  "shots": 4,
+  "shortest_shot_s": 10.27,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.059
+ }
+}
