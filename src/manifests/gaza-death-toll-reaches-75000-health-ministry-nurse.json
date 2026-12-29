@@ -1,0 +1,48 @@
+{
+ "slug": "gaza-death-toll-reaches-75000-health-ministry-nurse",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "gaza_death_toll_reaches_75000_health_ministry_nurse_gns.mp4",
+  "sha256": "63d05cc4db83289b07384ad0d8282c813bd86357866b34db4f34928a020739b8"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AFCENT_C-130s_conduct_humanitarian_assistance_airdrops_over_Gaza_(DOD_110169709).webm",
+   "credit": "File footage: U.S. Air Force C-130J aircraft airdropping humanitarian aid over Gaza on 9 March 2024, video by Staff Sgt. Daniel Hernandez, U.S. Department of Defense via Wikimedia Commons, public domain, illustrative",
+   "sha256": "18396d204b8efc9c8f7063eacc73fd5d58d2e14ae9767d9401e88f2d9fec8e8f"
+  }
+ ],
+ "newspaper": {
+  "publication": "Haaretz",
+  "date": "2026-12-29",
+  "source_url": "https://www.frontpages.com/haaretz/",
+  "passage": "Gaza’s death toll since October 7, 2023 passes 75,000, says Gaza health ministry",
+  "box": [
+   228,
+   352,
+   365,
+   42
+  ],
+  "image": "gaza-death-toll-reaches-75000-health-ministry-nurse.webp",
+  "sha256": "98271c4d22a33340cdd83240dc2af45d28cb8ae83fea5b6a57b02064dc19bbc7",
+  "shown": [
+   16.53,
+   28.53
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/29/haaretz-0013203wm@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "63d05cc4db83289b07384ad0d8282c813bd86357866b34db4f34928a020739b8",
+  "frozen_s": 0.67,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0507
+ }
+}
