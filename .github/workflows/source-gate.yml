@@ -24,3 +24,6 @@ jobs:
       - name: No page scrolls sideways at 320px (conv-684)
         if: always()
         run: python3 tests/test_reflow.py
+      - name: The READMEs match the code, and every test file runs in CI
+        if: always()
+        run: python3 tests/test_readme_claims.py
