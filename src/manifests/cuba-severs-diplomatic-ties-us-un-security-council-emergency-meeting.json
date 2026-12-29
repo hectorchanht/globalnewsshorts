@@ -1,0 +1,48 @@
+{
+ "slug": "cuba-severs-diplomatic-ties-us-un-security-council-emergency-meeting",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "cuba_severs_diplomatic_ties_us_un_security_council_emergency_meeting_gns.mp4",
+  "sha256": "1d60ad135170a49bd2e94503cdbfa560abda49d4d702080a4a762ae95cf9d4e8"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Calzada_de_Managua_(Havana).webm",
+   "credit": "File footage: Calzada de Managua, Mantilla, Havana, Cuba, 13 May 2017, by RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "f7790c754fa731e8c47e01a9e59ff432ecb2e4991e35ffb2dd6ac4b7ac9f554c"
+  }
+ ],
+ "newspaper": {
+  "publication": "La Nación",
+  "date": "2026-12-29",
+  "source_url": "https://www.frontpages.com/la-nacion/",
+  "passage": "Aviones norteamericanos lanzaron 32 bombas en el puerto de La Habana y destruyeron drones y misiles, anunció el mandatario; la dictadura rompió relaciones diplomáticas y dijo que “jamás renunciará a su legítima defensa”",
+  "box": [
+   12,
+   616,
+   576,
+   28
+  ],
+  "image": "cuba-severs-diplomatic-ties-us-un-security-council-emergency-meeting.webp",
+  "sha256": "f8b8b82596c792ac02a93a4746cc7baa5b2aa786647549875cd28a4ca50f8398",
+  "shown": [
+   16.89,
+   28.89
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/29/la-nacion-075301pws@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "1d60ad135170a49bd2e94503cdbfa560abda49d4d702080a4a762ae95cf9d4e8",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0216
+ }
+}
