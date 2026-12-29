@@ -186,13 +186,17 @@ test('service worker: a new version drops the caches of the old one', async () =
 });
 
 // The search script exactly as published in index.html.
-async function search(words) {
+function searchBox() {
   const js = /<script>\n(let IDX=null;[\s\S]*?)<\/script>/.exec(file('index.html'))[1];
   let type; const els = { q: { addEventListener: (_, f) => { type = f; } }, clipgrid: { innerHTML: 'ALL' }, 'search-meta': { textContent: '' } }, asked = [];
   const scope = { document: { getElementById: (id) => els[id] }, fetch: async (u) => { asked.push(u); return new Response(file(u.slice(1))); } };
   scope.window = scope;
   vm.runInNewContext(js, scope);
-  for (const value of words) await type({ target: { value } });
+  return { els, asked, type: (value) => type({ target: { value } }) };
+}
+async function search(words) {
+  const { els, asked, type } = searchBox();
+  for (const value of words) await type(value);
   return { grid: els.clipgrid.innerHTML, meta: els['search-meta'].textContent, asked };
 }
 
@@ -213,6 +217,67 @@ test('search: a result links to its page and shows its poster', { todo: 'build.p
   assert.match(grid, /href="\/clips\/fauci-pleads-the-fifth\/"/);
   assert.match(grid, /src="\/posters\/fauci-pleads-the-fifth\.jpg"/);
   assert.ok(!grid.includes('$'));
+});
+
+// BUG: the handler waits for the index, then writes its results whatever the box holds by then.
+test('search: results that arrive after the box is cleared do not replace the list', { todo: 'a late answer overwrites the cleared list' }, async () => {
+  const s = searchBox(), first = s.type('fauci');
+  await s.type('');
+  await first;
+  assert.equal(s.els.clipgrid.innerHTML, 'ALL');
+});
+
+// The scripts of a published clip page: the player, then the footer's button functions.
+const CLIP_PAGE = file('clips/fauci-pleads-the-fifth/index.html');
+function clipPage({ plyr = true, query = '' } = {}) {
+  const calls = [], timers = [], players = [];
+  const video = { currentTime: 0, attrs: {}, setAttribute(k, v) { this.attrs[k] = v; }, play() { calls.push('video.play'); }, scrollIntoView() { calls.push('scroll'); } };
+  const code = { value: '<iframe>', select() { calls.push('select'); } };
+  const scope = { document: { getElementById: (id) => ({ clipvideo: video, embedcode: code })[id] ?? null }, location: { search: query }, parseFloat, setTimeout: (f) => timers.push(f),
+    navigator: { clipboard: { writeText: async (t) => { calls.push('copy ' + t); } } } };
+  scope.window = scope;
+  if (plyr) scope.Plyr = class { constructor(el, o) { Object.assign(this, { el, o, on: (n, f) => { this[n] = f; }, play: () => calls.push('player.play') }); players.push(this); } };
+  vm.createContext(scope);
+  for (const mark of ["(function(){\nvar vid='", '\nfunction copyLink']) {
+    const from = CLIP_PAGE.indexOf('<script>' + mark);
+    assert.ok(from > 0, mark);
+    vm.runInContext(CLIP_PAGE.slice(from + 8, CLIP_PAGE.indexOf('</script>', from)), scope);
+  }
+  return { scope, video, players, calls, timers };
+}
+
+test('clip page: the player starts at ?t=, and without Plyr the browser controls appear', () => {
+  const p = clipPage({ query: '?x=1&t=12.5' });
+  assert.deepEqual([p.players.length, p.players[0].el === p.video, p.video.attrs], [1, true, {}]);
+  p.players[0].loadedmetadata();
+  assert.equal(p.players[0].currentTime, 12.5);
+  assert.equal(clipPage({ query: '?t=abc' }).players[0].loadedmetadata, undefined);
+  assert.deepEqual(clipPage({ plyr: false }).video.attrs, { controls: '' });
+});
+
+test('clip page: a transcript time jumps there and plays, with or without Plyr', () => {
+  const button = { dataset: { t: /data-t="([\d.]+)" onclick="seekTo\(this\)"/.exec(CLIP_PAGE.slice(CLIP_PAGE.indexOf('data-t=') + 7))[1] } };
+  const at = parseFloat(button.dataset.t);
+  assert.ok(at > 0);
+  const p = clipPage(), bare = clipPage({ plyr: false });
+  p.scope.seekTo(button);
+  assert.deepEqual([p.players[0].currentTime, p.calls], [at, ['player.play', 'scroll']]);
+  bare.scope.seekTo(button);
+  assert.deepEqual([bare.video.currentTime, bare.calls], [at, ['video.play', 'scroll']]);
+});
+
+test('clip page: copy link and copy code fill the clipboard, say so, then change back', async () => {
+  const p = clipPage(), label = { textContent: 'Copy link' }, code = { textContent: 'Copy code' };
+  const url = /onclick="copyLink\(this,'([^']+)'\)"/.exec(CLIP_PAGE)[1];
+  assert.equal(url, ORIGIN + '/clips/fauci-pleads-the-fifth/');
+  p.scope.copyLink({ querySelector: () => label }, url);
+  p.scope.copyEmbed(code);
+  await new Promise((done) => setTimeout(done, 5));
+  assert.deepEqual(p.calls, ['copy ' + url, 'select', 'copy <iframe>']);
+  assert.deepEqual([label.textContent, code.textContent], ['Copied!', 'Copied!']);
+  p.timers.forEach((f) => f());
+  assert.deepEqual([label.textContent, code.textContent], ['Copy link', 'Copy code']);
+  assert.ok(CLIP_PAGE.includes(`src="${ORIGIN}/embed/fauci-pleads-the-fifth/"`), 'the code embeds this clip');
 });
 
 const there = (path) => fs.existsSync(new URL('..' + path, import.meta.url));

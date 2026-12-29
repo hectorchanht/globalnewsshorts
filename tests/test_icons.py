@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
 """App icons: one dark field to every edge, globe inside a circle crop (conv-686/687).
 Needs ffmpeg. Run: python3 tests/test_icons.py"""
+import contextlib
+import io
 import json
 import math
 import os
+import shutil
 import subprocess
+import sys
+import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import make_icons  # noqa: E402
+
 ICONS = ["icon-192.png", "icon-512.png", "apple-touch-icon.png", "icon-maskable-512.png"]
 
 
@@ -37,6 +46,27 @@ class Icons(unittest.TestCase):
                         reach = max(reach, math.hypot(i % w - c, i // w - c) / w)
                 self.assertGreater(reach, 0.25, "no globe")
                 self.assertLess(reach, 0.40 if "maskable" in name else 0.46, "artwork outside the circle crop")
+
+    def test_make_icons_writes_both_copies_of_every_icon(self):
+        with tempfile.TemporaryDirectory() as root:
+            src = os.path.join(root, "src")
+            os.makedirs(src)
+            shutil.copy(os.path.join(ROOT, "src", "logo.png"), src)
+            with mock.patch.multiple(make_icons, ROOT=root, SRC=src), contextlib.redirect_stdout(io.StringIO()):
+                make_icons.main()
+            self.assertEqual(sorted(make_icons.ICONS), sorted(ICONS))
+            for name, (size, globe) in make_icons.ICONS.items():
+                with self.subTest(name):
+                    raw, w = pixels(os.path.join(src, name))
+                    self.assertEqual(w, size)
+                    with open(os.path.join(src, name), "rb") as a, open(os.path.join(root, name), "rb") as b:
+                        self.assertEqual(a.read(), b.read())
+                    c, reach = (w - 1) / 2, 0
+                    for i in range(w * w):
+                        if max(abs(a - b) for a, b in zip(raw[i * 4:i * 4 + 3], make_icons.NAVY)) > 24:
+                            reach = max(reach, math.hypot(i % w - c, i // w - c) / w)
+                    self.assertAlmostEqual(reach, globe / 2, delta=0.02)      # navy to the edge, globe at its size
+                    self.assertLess(reach, 0.32 if "maskable" in name else 0.36, "globe too large for its crop")
 
     def test_served_copy_is_the_source_copy(self):
         for name in ICONS + ["site.webmanifest"]:

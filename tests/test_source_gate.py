@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Seams of the source-diversity gate (conv-625). Run: python3 tests/test_source_gate.py"""
 import contextlib
+import importlib.util
 import io
 import json
 import os
@@ -233,6 +234,40 @@ class NewsFile(unittest.TestCase):
             news, said = self.load(text)
             self.assertEqual(news, [])
             self.assertIn("WARNING", said)
+
+
+class ClipsFile(unittest.TestCase):
+    """src/clips.json is read when build.py is imported, so each case loads a copy of it in its own folder."""
+
+    def load(self, text):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp)
+        os.makedirs(os.path.join(tmp, "src"))
+        shutil.copy(build.__file__, tmp)
+        with open(os.path.join(tmp, "src", "clips.json"), "w") as f:
+            f.write(text)
+        spec = importlib.util.spec_from_file_location("build_copy", os.path.join(tmp, "build.py"))
+        module, out = importlib.util.module_from_spec(spec), io.StringIO()
+        with contextlib.redirect_stdout(out):
+            spec.loader.exec_module(module)
+        return [c["slug"] for c in module.CLIPS], out.getvalue()
+
+    def test_clips_follow_the_built_in_ones_and_never_replace_them(self):
+        built_in = self.load("[]")[0]
+        self.assertIn("fauci-pleads-the-fifth", built_in)
+        slugs, said = self.load(json.dumps([{"slug": "b"}, {"slug": built_in[0]}, {"title": "no slug"}, {"slug": "a"}]))
+        self.assertEqual(slugs, built_in + ["b", "a"])
+        self.assertEqual(said, "")
+
+    def test_an_unreadable_file_is_named(self):
+        self.assertIn("WARNING: clips.json unreadable", self.load("[{")[1])
+
+    # BUG: only that warning is printed, so the build goes on with the few built-in clips, exits 0, and the
+    # site loses every other clip. Drop the decorator with the fix.
+    @unittest.expectedFailure
+    def test_an_unreadable_file_stops_the_build(self):
+        with self.assertRaises((SystemExit, ValueError)):
+            self.load("[{")
 
 
 class OneButtonLook(unittest.TestCase):

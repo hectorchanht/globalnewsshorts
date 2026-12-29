@@ -378,6 +378,103 @@ class Voice(unittest.TestCase):
             self.assertFalse(os.path.exists(self.mp3))
 
 
+class Record(unittest.TestCase):
+    """The manifest against the files on disk, and the exit code CI reads. No video is rendered here."""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.root)
+        for d in ("videos", "newspapers", "manifests"):
+            os.makedirs(os.path.join(self.root, "src", d))
+        self.write("src/videos/" + CLIP["src_file"], "video")
+        self.write("src/newspapers/page.png", "page")
+        self.write("clip-standard-legacy.json", {"slugs": ["old-clip"]})
+        self.write("src/clips.json", [CLIP])
+        video, page = (clip_gate.sha256(os.path.join(self.root, "src", p))
+                       for p in ("videos/" + CLIP["src_file"], "newspapers/page.png"))
+        self.good = {
+            "slug": CLIP["slug"], "standard": clip_gate.STANDARDS[-1], "destinations": ["site", "instagram"],
+            "video": {"file": CLIP["src_file"], "sha256": video},
+            "motion": [{"kind": "footage", "source_url": "https://example.org/v", "credit": "Port Authority"}],
+            "newspaper": {"image": "page.png", "sha256": page, "publication": "The Example", "date": "2026-12-22",
+                          "source_url": "https://example.org/front", "passage": "ships may enter by day",
+                          "box": [80, 300, 700, 120], "shown": [5, 10]},
+            "measured": {"video_sha256": video, "frozen_s": 0, "shots": 1, "shortest_shot_s": 9,
+                         "highlight_share": 0.1, "width": 720, "height": 1280}}
+        self.record(self.good)
+
+    def write(self, path, content):
+        with open(os.path.join(self.root, path), "w") as f:
+            f.write(content if isinstance(content, str) else json.dumps(content))
+
+    def record(self, manifest):
+        self.write(f"src/manifests/{CLIP['slug']}.json", manifest)
+
+    def errors(self, change=lambda m: None):
+        m = copy.deepcopy(self.good)
+        change(m)
+        self.record(m)
+        return " / ".join(clip_gate.check_clips([CLIP], self.root)[0].get(CLIP["slug"], []))
+
+    def test_each_mismatch_with_the_files_is_named(self):
+        self.assertEqual(self.errors(), "")
+        for text, change in (
+                ("slug does not match", lambda m: m.update(slug="another")),
+                ("names another video file", lambda m: m["video"].update(file="another.mp4")),
+                ("video changed", lambda m: m["video"].update(sha256="0")),
+                ("belongs to another render", lambda m: m["measured"].update(video_sha256="0")),
+                ("page missing: src/newspapers/gone.png", lambda m: m["newspaper"].update(image="gone.png")),
+                ("page changed", lambda m: m["newspaper"].update(sha256="0")),
+                ("at least 3s", lambda m: m["newspaper"].update(shown=[5, 7.9])),
+                ("at least 3s", lambda m: m["newspaper"].pop("shown")),
+                ("newspaper.box must be", lambda m: m["newspaper"].update(box=[80, 300, 0, 120])),
+                ("motion[0].kind", lambda m: m["motion"][0].update(kind="still")),
+                ("motion[0].credit is missing", lambda m: m["motion"][0].pop("credit")),
+                ("motion[0].source_url is missing", lambda m: m["motion"][0].update(source_url=" ")),
+                ("overlays must be a list", lambda m: m.update(overlays="stamp.png")),
+                ("overlays[0] must be an object", lambda m: m.update(overlays=["stamp.png"]))):
+            with self.subTest(text):
+                self.assertIn(text, self.errors(change))
+
+    def test_a_swapped_or_lost_video_is_caught_without_touching_the_manifest(self):
+        self.write("src/videos/" + CLIP["src_file"], "another cut")
+        self.assertIn("video changed", self.errors())
+        self.assertIn("belongs to another render", self.errors())
+        os.remove(os.path.join(self.root, "src", "videos", CLIP["src_file"]))
+        self.assertIn("video missing", self.errors())
+
+    def test_a_broken_manifest_fails_its_clip_and_not_the_run(self):
+        for text, broken in (("manifest unreadable", "{"), ("not an object", "[]")):
+            self.record(broken)
+            failed, checked, legacy = clip_gate.check_clips([CLIP, {**CLIP, "slug": "old-clip"}], self.root)
+            self.assertEqual((list(failed), checked, legacy), ([CLIP["slug"]], 1, 1))
+            self.assertIn(text, failed[CLIP["slug"]][0])
+
+    def test_exit_code(self):
+        shutil.copy(clip_gate.__file__, self.root)
+        run = lambda *a: subprocess.run([sys.executable, os.path.join(self.root, "clip_gate.py"), *a],
+                                        capture_output=True, text=True)
+        self.assertEqual(run().returncode, 0)
+        self.errors(lambda m: m.pop("measured"))
+        r = run()
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("CLIP GATE FAIL " + CLIP["slug"], r.stdout)
+        self.record(self.good)                      # "video" is no video, so measuring it cannot run
+        self.assertEqual(run("--measure", "1").returncode, 2)
+        self.write("src/clips.json", "[")
+        r = run()
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("could not run", r.stderr)
+
+    def test_the_page_stays_long_enough_or_the_clip_is_refused(self):
+        for dur in (14, 20, 45, 60, 120):
+            start, end = make_short.paper_window(dur)
+            self.assertGreaterEqual(end - start, clip_gate.MIN_SHOWN_S)
+            self.assertLessEqual(end, dur - 2.5)
+        with self.assertRaises(RuntimeError):
+            make_short.paper_window(8)
+
+
 class Legacy(unittest.TestCase):
     def test_clips_without_a_standard_reference_are_frozen(self):
         slugs = json.load(open(os.path.join(ROOT, "clip-standard-legacy.json")))["no_standard_reference"]
