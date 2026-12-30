@@ -1,0 +1,54 @@
+{
+ "slug": "houthis-order-evacuation-seven-saudi-red-sea-ports-jeddah-yanbu",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "houthis_order_evacuation_seven_saudi_red_sea_ports_jeddah_yanbu_gns.mp4",
+  "sha256": "45c77eab76156abe013daa99a6c13939480312e34915f058b1d10d100606d97b"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20201119-TFAA-LSC-0044-CLIPX2_5.webm",
+   "credit": "File footage: container ships at Wando Welch Terminal, Mount Pleasant, South Carolina, 19 November 2020, USDA via Wikimedia Commons, illustrative",
+   "sha256": "bddf78d7c67dff06c69bafe5bda651111b6dce48e5fc8448af0ff4527cf28c88"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
+   "credit": "File footage: container ship Angela departing Port of Oulu, 24 July 2021, by Estormiz via Wikimedia Commons, CC0, illustrative",
+   "sha256": "68be67bcc660cc157de5cf227ee34c45d0a59910ea1abe56a4b3e2830bfc2385"
+  }
+ ],
+ "newspaper": {
+  "publication": "Gulf News",
+  "date": "2026-12-31",
+  "source_url": "https://www.frontpages.com/gulf-news/",
+  "passage": "All crew members were safe, and no environmental impact had been identified, Reuters reported. Separately, Yemen's Houthis claimed attacks on Saudi energy facilities and urged international shipping companies to avoid seven Saudi ports along the Red Sea.",
+  "box": [
+   814,
+   556,
+   196,
+   132
+  ],
+  "image": "houthis-order-evacuation-seven-saudi-red-sea-ports-jeddah-yanbu.webp",
+  "sha256": "35227bb431ee13bc5f2f9614713a0211f0bddb3486e5a0262f5dbe482e9fdafe",
+  "shown": [
+   17.65,
+   29.65
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/30/gulf-news-181802pon15p8.webp"
+ },
+ "measured": {
+  "video_sha256": "45c77eab76156abe013daa99a6c13939480312e34915f058b1d10d100606d97b",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0555
+ }
+}

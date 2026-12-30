@@ -1,0 +1,54 @@
+{
+ "slug": "trump-extremely-good-talks-cuba-rubio-daily-havana-denies",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "trump_extremely_good_talks_cuba_rubio_daily_havana_denies_gns.mp4",
+  "sha256": "17ce302deefb7f930d4b4df80a0597852a0be62d1eecfa710941cb7c23af627a"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Havana_residents_react_after_US_launches_airstrikes_on_Cuba.webm",
+   "credit": "Footage: Havana residents react after US launches airstrikes on Cuba, 28 December 2026, Kanal13 via Wikimedia Commons, CC BY 4.0",
+   "sha256": "e3f3e09fc81de72bd9f2af5c1fd6c4bd3abec20154c80cd9ae657302630a0a43"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Calzada_de_Managua_(Havana).webm",
+   "credit": "File footage: Calzada de Managua, Mantilla, Havana, Cuba, 13 May 2017, by RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "53ba266e0fae0a9639d0aeaa203bea7ea54166cb93a507d909bd4fc4a86b9eee"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Japan Times",
+  "date": "2026-12-31",
+  "source_url": "https://www.frontpages.com/the-japan-times/",
+  "passage": "World warns Washington against further strikes Trump hails negotiations with Cuba",
+  "box": [
+   8,
+   192,
+   198,
+   122
+  ],
+  "image": "trump-extremely-good-talks-cuba-rubio-daily-havana-denies.webp",
+  "sha256": "cb681aa23e9f997fa3df6206fff9d580a44084df5594124887fd027daf18d0b3",
+  "shown": [
+   13.82,
+   25.34
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/30/the-japan-times-203340gkg@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "17ce302deefb7f930d4b4df80a0597852a0be62d1eecfa710941cb7c23af627a",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 11.53,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1591
+ }
+}
