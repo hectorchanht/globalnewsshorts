@@ -1,0 +1,54 @@
+{
+ "slug": "un-security-council-no-action-cuba-strike-britain-france-break-us",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "un_security_council_no_action_cuba_strike_britain_france_break_us_gns.mp4",
+  "sha256": "5bf013bc76735f881d2bbc8beb5bec7dbee8518443b00f08886830107e458574"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Strato_en_El_Centro_(Havano).webm",
+   "credit": "File footage: a street in El Centro, Havana, Cuba, 30 April 2017, by RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "ed9178ac303fb3566725021699eb1c5ebca5c7f614340c15eecb3fbdd12f00bf"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Calzada_de_Managua_(Havana)_02.webm",
+   "credit": "File footage: Calzada de Managua, Mantilla, Havana, Cuba, 13 May 2017, by RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "81152b100639193bf0605ba3ac929b4f0bdddc560c60b9931cc7f17076a5c3e6"
+  }
+ ],
+ "newspaper": {
+  "publication": "Financial Times",
+  "date": "2026-12-30",
+  "source_url": "https://www.frontpages.com/financial-times/",
+  "passage": "Moscow and Beijing join mounting condemnation of US strike on Cuba",
+  "box": [
+   14,
+   122,
+   488,
+   80
+  ],
+  "image": "un-security-council-no-action-cuba-strike-britain-france-break-us.webp",
+  "sha256": "e6ee82e0adfbc3331d975070f9b8827197cd63b036413ad865a7a4e65e2eb2cc",
+  "shown": [
+   16.28,
+   28.28
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/30/financial-times-00084339r@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "5bf013bc76735f881d2bbc8beb5bec7dbee8518443b00f08886830107e458574",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0702
+ }
+}
