@@ -1,0 +1,48 @@
+{
+ "slug": "russia-ukraine-swap-350-each-complete-1400-as-new-year-truce-accusations-fly",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "russia_ukraine_swap_350_each_complete_1400_as_new_year_truce_accusations_fly_gns.mp4",
+  "sha256": "3edefb4de999713b9b0a75e3255167757ae35b8cc169c1dc13c5adb5c34e928a"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Cross_Office_in_Ukraine_after_Russian_drone_strike_on_December_23.webm",
+   "credit": "File footage: firefighters at a Kyiv building after a Russian drone strike, 23 December 2026, State Emergency Service of Ukraine via Wikimedia Commons, CC BY, illustrative",
+   "sha256": "f996c700fb45d6d5fec3b9c297d0aedd2b0a011cabc28dde13d22881d9ab6313"
+  }
+ ],
+ "newspaper": {
+  "publication": "Der Standard",
+  "date": "2026-12-31",
+  "source_url": "https://www.frontpages.com/der-standard/",
+  "passage": "Eskalation vor Waffenruhe Kurz vor einer weiteren Waffenruhe zum Jahreswechsel fordern gegenseitige Angriffe zwischen Russland und der Ukraine Tote und Verletzte. Seite 5, Kommentar Seite 24",
+  "box": [
+   2,
+   1178,
+   238,
+   150
+  ],
+  "image": "russia-ukraine-swap-350-each-complete-1400-as-new-year-truce-accusations-fly.webp",
+  "sha256": "9c33234f918d28924a8033f1ef15bc9df0a82a39718d1ee48901cac665ccbcea",
+  "shown": [
+   13.99,
+   25.64
+  ],
+  "image_url": "https://img.giornalone.it/g/2026/12/30/der-standard-205303e0zb94o.webp"
+ },
+ "measured": {
+  "video_sha256": "3edefb4de999713b9b0a75e3255167757ae35b8cc169c1dc13c5adb5c34e928a",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 11.67,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0773
+ }
+}
