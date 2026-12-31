@@ -1,0 +1,48 @@
+{
+ "slug": "kashmir-avalanche-buries-gg-sheikh-village-31-dead-25-missing-65-feared",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "kashmir_avalanche_buries_gg_sheikh_village_31_dead_25_missing_65_feared_gns.mp4",
+  "sha256": "0c7fb1742ad956cd83eade44fb098fa2fc30ae4f7c2f22f0f3002bfc14decb3a"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://nigeria24.ng/kashmir-gurez-valley-avalanche/",
+   "credit": "Footage: rescue teams search for survivors and assist evacuations in Indian-administered Kashmir, video supplied to The Nigerian Press via Nigeria24",
+   "sha256": "b56af0b0484a5ea93d014efabb4890bdc1f3f43af7f1ae5367cd148f621895cd"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Economic Times",
+  "date": "2027-01-01",
+  "source_url": "https://www.frontpages.com/the-economic-times/",
+  "passage": "Avalanche in J&K Village Claims 31, 25 Others Missing",
+  "box": [
+   20,
+   199,
+   72,
+   31
+  ],
+  "image": "kashmir-avalanche-buries-gg-sheikh-village-31-dead-25-missing-65-feared.webp",
+  "sha256": "d0e138cae2421efe412923b9c54842b29cfd0e582eb242b88d0777a826eef6a8",
+  "shown": [
+   14.06,
+   25.78
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/31/the-economic-times-210030kxa@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "0c7fb1742ad956cd83eade44fb098fa2fc30ae4f7c2f22f0f3002bfc14decb3a",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 11.73,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0226
+ }
+}
