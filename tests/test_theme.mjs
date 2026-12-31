@@ -26,7 +26,6 @@ function open(saved = {}) {
 test('the head script is the one @dawn-studio/theme makes from the options of the page', () => {
   assert.equal(file('src/theme-init.js').trim(), lib.themeInitScript(OPTS), 'write this to src/theme-init.js');
   assert.equal(HEAD, file('src/theme-init.js').trim());
-  assert.equal(file('dawn-theme.js'), file('src/dawn-theme.js'));
 });
 
 test('first open is dark, a saved choice wins, a broken one does not', () => {

@@ -291,7 +291,7 @@ BUTTONS_CSS = """/* The one button look of the site (conv-676). Written by build
 """
 
 # ---- Light and dark (conv-742): dark on the first open, then the reader's saved choice ----
-# The switch is @dawn-studio/theme (src/dawn-theme.js). src/theme-init.js is its themeInitScript(THEME): it runs
+# The switch is @dawn-studio/theme (dawn-theme.js, kept at the root only). src/theme-init.js is its themeInitScript(THEME): it runs
 # before the first paint. After a change here run: node --test tests/test_theme.mjs (it prints the new script).
 THEME = {"storageKey": "gns-theme", "colors": {"dark": "#0b1020", "light": "#f4efe3"}}
 THEME_INIT = open(os.path.join(SRC, "theme-init.js")).read().strip()
@@ -597,7 +597,7 @@ def build():
 
     shutil.copy(os.path.join(SRC, "logo.png"), os.path.join(DIST, "logo.png"))
     shutil.copy(os.path.join(SRC, "favicon.svg"), os.path.join(DIST, "favicon.svg"))
-    for _pwa in ["sw.js", "dawn-theme.js", "site.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
+    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
         _p = os.path.join(SRC, _pwa)
         if os.path.exists(_p):
             shutil.copy(_p, os.path.join(DIST, _pwa))
