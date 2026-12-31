@@ -1,0 +1,54 @@
+{
+ "slug": "mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "mongolia_enthrones_11_year_old_bogd_china_warns_dalai_lama_gns.mp4",
+  "sha256": "782a9f0844e76885ae4055a0ce19d57144b197fee774a24d9028a8ffd76bfee0"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_short_video_of_young_monk,_Key_Monastery.webm",
+   "credit": "File footage: young monks at Key Monastery, 18 May 2016, by Ankushgupta1987 via Wikimedia Commons, CC BY-SA 4.0, illustrative",
+   "sha256": "842fd1417754009ee82f02a7482e1ac56d8380f08290b57532f439408bf63e82"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Monks_debating_at_Sera_monastery,_2013.webm",
+   "credit": "File footage: monks debating at Sera Monastery, Tibet, 5 November 2013, by Maris Burbergs via Wikimedia Commons, CC BY 3.0, illustrative",
+   "sha256": "9cfe9ee94ab0c3bbfb3becdc78b9302c261444d9652cb27bf2d39868a929bbf6"
+  }
+ ],
+ "newspaper": {
+  "publication": "Financial Times",
+  "date": "2026-12-31",
+  "source_url": "https://www.frontpages.com/financial-times/",
+  "passage": "Child enthroned China warns Mongolia over 11-year-old's elevation as top Buddhist leader",
+  "box": [
+   196,
+   127,
+   300,
+   42
+  ],
+  "image": "mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama.webp",
+  "sha256": "be4266cba30ecb350ff966c0e1f136f46266185e4e1e8a4410a66fd59986008c",
+  "shown": [
+   15.2,
+   27.2
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/30/financial-times-224418u6b@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "782a9f0844e76885ae4055a0ce19d57144b197fee774a24d9028a8ffd76bfee0",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0689
+ }
+}

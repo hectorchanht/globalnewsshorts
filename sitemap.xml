@@ -5,6 +5,7 @@
 <url><loc>https://globalnewsshorts.com/news/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://globalnewsshorts.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/news/mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/trump-extremely-good-talks-cuba-rubio-daily-havana-denies/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/russia-ukraine-exchange-1400-prisoners-belarus-new-year-truce/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://globalnewsshorts.com/news/houthis-order-evacuation-seven-saudi-red-sea-ports-jeddah-yanbu/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -596,6 +597,14 @@
 <url><loc>https://globalnewsshorts.com/tags/jeddah/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/jazan/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/tags/ernesto-soberón-guzmán/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/mongolia/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/ulaanbaatar/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/jebtsundamba-khutuktu/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/bogd/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/a.-altannar/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/dalai-lama/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/buddhism/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://globalnewsshorts.com/tags/gandantegchinlen-monastery/</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://globalnewsshorts.com/clips/fauci-pleads-the-fifth/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
 <video:video>
 <video:thumbnail_loc>https://globalnewsshorts.com/posters/fauci-pleads-the-fifth.jpg</video:thumbnail_loc>
@@ -2088,6 +2097,17 @@
 <video:description>Trump says Marco Rubio is speaking to Cuba daily and hourly to deliver US terms after the Havana airstrikes, but Cuba&#x27;s UN envoy says there have been no talks, and Pope Leo XIV has called for urgent dialogue. Narrated summary by Global News Shorts, based on AFP, CNBC, Associated Press and Reuters reporting. Footage: Havana residents react after US launches airstrikes on Cuba, Kanal13 via Wikimedia Commons, CC BY 4.0; file footage of Calzada de Managua, Havana, by RG72 via Wikimedia Commons, CC BY-SA 4.0, illustrative. Newspaper page: The Japan Times, 31 December 2026.</video:description>
 <video:content_loc>https://globalnewsshorts.com/videos/trump-extremely-good-talks-cuba-rubio-daily-havana-denies.mp4</video:content_loc>
 <video:duration>46</video:duration>
+<video:publication_date>2026-12-30</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+<video:live>no</video:live>
+</video:video></url>
+<url><loc>https://globalnewsshorts.com/clips/mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+<video:video>
+<video:thumbnail_loc>https://globalnewsshorts.com/posters/mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama.jpg</video:thumbnail_loc>
+<video:title>Mongolia Enthrones 11-Year-Old Buddhist Leader as China Warns Against Dalai Lama Interference</video:title>
+<video:description>Mongolia has enthroned an 11-year-old US-born boy, A. Altannar, as the 10th Jebtsundamba Khutuktu, its highest Buddhist leader, at a monastery in Ulaanbaatar. The Dalai Lama recognised him, no Mongolian officials attended, and China urged Mongolia to resist interference by the Dalai group. Narrated summary by Global News Shorts, based on Associated Press and BBC News reporting. File footage: young monks at Key Monastery by Ankushgupta1987 via Wikimedia Commons, CC BY-SA 4.0, illustrative; monks debating at Sera Monastery, Tibet, 2013, by Maris Burbergs via Wikimedia Commons, CC BY 3.0, illustrative. Newspaper page: Financial Times, 31 December 2026.</video:description>
+<video:content_loc>https://globalnewsshorts.com/videos/mongolia-enthrones-11-year-old-bogd-china-warns-dalai-lama.mp4</video:content_loc>
+<video:duration>51</video:duration>
 <video:publication_date>2026-12-30</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 <video:live>no</video:live>
