@@ -58,6 +58,14 @@ app 本身的 tab、caption 及按鈕；highlight 段落則位於標題與字幕
 
 測試：`node --test tests/test_top_picks.mjs`（Node 24+）。
 
+## 淺色與深色
+
+首次開啟為深色，其後以讀者所存之選擇為準；頁首按鈕可切換。顏色均為 `build.py` 內 `CSS` 頂部之 token：每個新顏色
+須有深色及淺色兩值。切換功能用 `@dawn-studio/theme`，存於 `src/dawn-theme.js`；`src/theme-init.js` 為其產生之
+頁首 script。
+
+測試：`node --test tests/test_theme.mjs`（Node 24+）。
+
 ## Slot guard
 
 新聞 slot 只可新增報道，不可令網站舊 code 回歸。每次 push 至 `main`，`slot_guard.py --fix` 會找出被 slot commit

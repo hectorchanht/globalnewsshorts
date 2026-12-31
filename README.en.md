@@ -59,6 +59,14 @@ key is set. The page asks `/api/top-picks/space-news` and `/api/top-picks/images
 
 Tests: `node --test tests/test_top_picks.mjs` (Node 24+).
 
+## Light and dark
+
+Dark on the first open, then the reader's saved choice; the button in the header switches. Colours are the tokens
+at the top of `CSS` in `build.py`: every new colour gets a dark and a light value. The switch is `@dawn-studio/theme`,
+kept as `src/dawn-theme.js`; `src/theme-init.js` is the script it makes for the page head.
+
+Tests: `node --test tests/test_theme.mjs` (Node 24+).
+
 ## Slot guard
 
 A news slot may add a story, never put old site code back. On every push to `main`, `slot_guard.py --fix`

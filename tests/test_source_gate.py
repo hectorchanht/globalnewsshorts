@@ -244,6 +244,7 @@ class ClipsFile(unittest.TestCase):
         self.addCleanup(shutil.rmtree, tmp)
         os.makedirs(os.path.join(tmp, "src"))
         shutil.copy(build.__file__, tmp)
+        shutil.copy(os.path.join(build.SRC, "theme-init.js"), os.path.join(tmp, "src"))
         with open(os.path.join(tmp, "src", "clips.json"), "w") as f:
             f.write(text)
         spec = importlib.util.spec_from_file_location("build_copy", os.path.join(tmp, "build.py"))

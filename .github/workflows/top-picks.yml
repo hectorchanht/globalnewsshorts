@@ -19,6 +19,9 @@ jobs:
         with: { node-version: 24 }
       - name: Routes, page script, service worker, publish rule
         run: node --test tests/test_top_picks.mjs
+      - name: Light and dark theme, and the switch
+        if: always()
+        run: node --test tests/test_theme.mjs
       - name: The core is the shared one, byte for byte
         if: always()
         run: |

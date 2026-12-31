@@ -1,5 +1,6 @@
 // Global News Shorts service worker — nav network-first, static assets stale-while-revalidate.
-// Videos are never cached (large, streamed).
+// Videos are never cached (large, streamed). Nor is /api/: the server sets how long those answers live
+// (Pixabay results: 24 h at most).
 const CACHE = "gns-v1";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
@@ -8,6 +9,7 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith("/api/")) return;
   if (url.pathname.startsWith("/videos/") || url.pathname.endsWith(".mp4") || e.request.headers.has("range")) return;
   if (e.request.mode === "navigate") {
     e.respondWith(fetch(e.request).then((r) => {
