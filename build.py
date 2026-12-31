@@ -154,38 +154,35 @@ if os.path.exists(_clips_json):
         print(f"WARNING: clips.json unreadable ({e}); building built-in clips only")
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-:root{color-scheme:dark;--bg:#0b1020;--card:#141b33;--ink:#eef1f8;--text:#cfd6ea;--muted:#9aa3bd;--accent:#e63946;--accent-ink:#ff5c69;--link:#8fb4ff;--line:#232c52;--line-strong:#2a3568;--chip:#1a2242;--field:#10162e;--skeleton:#1f2a50;--head:rgba(11,16,32,.92)}
-[data-theme="light"]{color-scheme:light;--bg:#f4efe3;--card:#fbf8f1;--ink:#1b2036;--text:#343a52;--muted:#5a6078;--accent-ink:#b81f2d;--link:#1f4fb8;--line:#ddd4c0;--line-strong:#c9bea5;--chip:#ece5d5;--field:#fbf8f1;--skeleton:#e4dcc9;--head:rgba(244,239,227,.92)}
+:root{--bg:#0b1020;--card:#141b33;--ink:#eef1f8;--muted:#9aa3bd;--accent:#e63946;--navy:#1d2a5c}
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
-h1,h2,h3,p,li,.prevnext .t{overflow-wrap:anywhere}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid var(--line);padding:14px 0;position:sticky;top:0;background:var(--head);backdrop-filter:blur(8px);z-index:10}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
+.top .wrap{display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
 .brand img{width:34px;height:34px;border-radius:50%}
-nav.links{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem}
-@media (max-width:500px){nav.links{margin-left:0;order:1;width:100%}.btn.theme{margin-left:auto}}
+nav.links{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
 nav.links a{text-decoration:none;color:var(--muted)}
 nav.links a:hover{color:var(--ink)}
 .hero{padding:56px 0 36px;text-align:center}
-.hero .kicker{color:var(--accent-ink);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
+.hero .kicker{color:var(--accent);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.78rem}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0 10px}
 .hero p{color:var(--muted);max-width:620px;margin:0 auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:22px;padding:28px 0 60px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;padding:28px 0 60px}
+.card{background:var(--card);border:1px solid #232c52;border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent)}
 .thumb{position:relative;aspect-ratio:9/16;overflow:hidden;background:#000}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 .play span{width:64px;height:64px;border-radius:50%;background:rgba(230,57,70,.92);display:flex;align-items:center;justify-content:center}
 .play svg{width:26px;height:26px;fill:#fff;margin-left:3px}
-.badge{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.75);color:#fff;font-size:.75rem;padding:3px 9px;border-radius:20px}
+.badge{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.75);font-size:.75rem;padding:3px 9px;border-radius:20px}
 .card .body{padding:16px 18px 18px}
 .card h2{font-size:1.08rem;line-height:1.35;margin-bottom:6px}
 .card .hook{color:var(--muted);font-size:.9rem}
 .card .meta{color:var(--muted);font-size:.78rem;margin-top:10px}
-footer.site{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:.88rem}
+footer.site{border-top:1px solid #1f2745;padding:34px 0 46px;color:var(--muted);font-size:.88rem}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
 footer.site a{text-decoration:none}
 footer.site a:hover{color:var(--ink)}
@@ -198,36 +195,36 @@ footer.site a:hover{color:var(--ink)}
 .player{max-width:430px;margin:0 auto}
 .player .plyr{width:100%}
 .clip .desc{max-width:700px;margin:26px auto 0}
-.clip .desc p{color:var(--text);margin-bottom:14px}
+.clip .desc p{color:#cfd6ea;margin-bottom:14px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.tags span{background:var(--chip);border:1px solid var(--line-strong);border-radius:20px;padding:4px 12px;font-size:.78rem;color:var(--muted)}
-details.transcript{max-width:700px;margin:22px auto 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.tags span{background:#1a2242;border:1px solid #2a3568;border-radius:20px;padding:4px 12px;font-size:.78rem;color:var(--muted)}
+details.transcript{max-width:700px;margin:22px auto 0;background:var(--card);border:1px solid #232c52;border-radius:12px;padding:16px 18px}
 details.transcript summary{cursor:pointer;font-weight:700}
 details.transcript .tbody{margin-top:12px}
-details.transcript .tbody p{color:var(--text);font-size:.93rem;margin:0 0 12px}
+details.transcript .tbody p{color:#cfd6ea;font-size:.93rem;margin:0 0 12px}
 details.transcript .tbody p:last-child{margin-bottom:0}
 .ai-note{max-width:700px;margin:10px auto 0;color:var(--muted);font-size:.78rem;display:flex;align-items:center;gap:6px}
 .prevnext{max-width:700px;margin:30px auto 0;display:flex;justify-content:space-between;gap:12px}
-.prevnext a{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
+.prevnext a{background:var(--card);border:1px solid #232c52;border-radius:12px;padding:12px 16px;text-decoration:none;flex:1;max-width:48%}
 .prevnext a:hover{border-color:var(--accent)}
 .prevnext .k{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:1px}
 .prevnext .t{font-weight:700;font-size:.92rem;margin-top:4px;line-height:1.35}
 .prevnext .next{text-align:right}
 .taglist{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 60px}
-.taglist a{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 18px;text-decoration:none;font-size:.9rem}
+.taglist a{background:var(--card);border:1px solid #232c52;border-radius:20px;padding:8px 18px;text-decoration:none;font-size:.9rem}
 .taglist a:hover{border-color:var(--accent)}
 .taglist .n{color:var(--muted);font-size:.78rem;margin-left:6px}
 .src{max-width:700px;margin:22px auto 0;color:var(--muted);font-size:.85rem}
 .src a{color:var(--muted)}
 .share{max-width:700px;margin:26px auto 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .share .lbl{color:var(--muted);font-size:.85rem;font-weight:700}
-.embed-box{max-width:700px;margin:14px auto 0;background:var(--field);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:none}
+.embed-box{max-width:700px;margin:14px auto 0;background:#10162e;border:1px solid #232c52;border-radius:12px;padding:14px 16px;display:none}
 .embed-box.open{display:block}
-.embed-box textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line-strong);border-radius:8px;padding:10px;font-family:monospace;font-size:.78rem;resize:vertical;min-height:64px}
+.embed-box textarea{width:100%;background:#0b1020;color:#cfd6ea;border:1px solid #2a3568;border-radius:8px;padding:10px;font-family:monospace;font-size:.78rem;resize:vertical;min-height:64px}
 .embed-box .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .embed-box .row strong{font-size:.9rem}
 .searchbar{max-width:520px;margin:26px auto 0;display:flex;gap:10px}
-.searchbar input{flex:1;min-width:0;background:var(--field);border:1px solid var(--line-strong);border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
+.searchbar input{flex:1;background:#10162e;border:1px solid #2a3568;border-radius:24px;padding:12px 20px;color:var(--ink);font-size:.95rem;font-family:inherit;outline:none}
 .searchbar input:focus{border-color:var(--accent)}
 .searchbar input::placeholder{color:var(--muted)}
 #search-meta{color:var(--muted);font-size:.85rem;margin:14px 0 0;min-height:1.4em}
@@ -239,37 +236,37 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 .more h2{font-size:1.3rem;margin-bottom:16px}
 .about{padding:40px 0 70px;max-width:700px}
 .about h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 18px}
-.about p{color:var(--text);margin-bottom:16px}
+.about p{color:#cfd6ea;margin-bottom:16px}
 .about h2{font-size:1.25rem;margin:28px 0 12px}
-.about ul{color:var(--text);margin:0 0 16px 20px}
+.about ul{color:#cfd6ea;margin:0 0 16px 20px}
 .about li{margin-bottom:8px}
-.about .contact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:24px}
-.about .contact a{color:var(--ink);font-weight:700}
+.about .contact{background:var(--card);border:1px solid #232c52;border-radius:12px;padding:18px 20px;margin-top:24px}
+.about .contact a{color:#fff;font-weight:700}
 .related{padding:8px 0 70px}
 .related h2{font-size:1.3rem;margin-bottom:16px}
-.tags a{background:var(--chip);border:1px solid var(--line-strong);border-radius:20px;padding:4px 12px;font-size:.78rem;color:var(--muted);text-decoration:none}
+.tags a{background:#1a2242;border:1px solid #2a3568;border-radius:20px;padding:4px 12px;font-size:.78rem;color:var(--muted);text-decoration:none}
 .tags a:hover{border-color:var(--accent);color:var(--ink)}
 .err{text-align:center;padding:90px 20px}
 .err h1{font-size:3rem;margin-bottom:10px}
-.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px;padding:28px 0 60px}
-.newscard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;text-decoration:none;display:block;transition:transform .15s,border-color .15s}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:28px 0 60px}
+.newscard{background:var(--card);border:1px solid #232c52;border-radius:14px;padding:20px 22px;text-decoration:none;display:block;transition:transform .15s,border-color .15s}
 .newscard:hover{transform:translateY(-3px);border-color:var(--accent)}
-.newscard .cat{color:var(--accent-ink);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.72rem}
+.newscard .cat{color:var(--accent);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.72rem}
 .newscard h2{font-size:1.15rem;line-height:1.35;margin:8px 0 8px}
 .newscard .excerpt{color:var(--muted);font-size:.92rem}
 .newscard .meta{color:var(--muted);font-size:.78rem;margin-top:12px}
 .article{padding:34px 0 60px;max-width:760px}
 .article h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin:8px 0 10px}
 .article .date{color:var(--muted);font-size:.88rem;margin-bottom:20px}
-.article .summary{color:var(--text);font-size:1.05rem;margin-bottom:18px}
-.article .why{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin:22px 0}
+.article .summary{color:#cfd6ea;font-size:1.05rem;margin-bottom:18px}
+.article .why{background:var(--card);border:1px solid #232c52;border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin:22px 0}
 .article .why strong{display:block;margin-bottom:6px}
-.article .why p{color:var(--text)}
+.article .why p{color:#cfd6ea}
 .article .sources{margin-top:26px}
 .article .sources h2{font-size:1.15rem;margin-bottom:10px}
-.article .sources ul{margin-left:20px;color:var(--text)}
+.article .sources ul{margin-left:20px;color:#cfd6ea}
 .article .sources li{margin-bottom:8px}
-.article .sources a{color:var(--link)}
+.article .sources a{color:#8fb4ff}
 .newsempty{color:var(--muted);padding:28px 0 60px;font-size:1rem}
 /* ---- Plyr video player theme ---- */
 .player .plyr{border-radius:14px;overflow:hidden;--plyr-color-main:#e63946}
@@ -277,32 +274,13 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 """
 
 BUTTONS_CSS = """/* The one button look of the site (conv-676). Written by build.py; every page links it. */
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--chip);border:1px solid var(--line-strong);color:var(--ink);border-radius:20px;padding:7px 14px;font-size:.83rem;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn{display:inline-flex;align-items:center;gap:7px;background:#1a2242;border:1px solid #2a3568;color:var(--ink);border-radius:20px;padding:7px 14px;font-size:.83rem;text-decoration:none;cursor:pointer;font-family:inherit}
 .btn:hover{border-color:var(--accent)}
 .btn svg{width:15px;height:15px;fill:currentColor}
 .btn.small{border-radius:16px;padding:5px 12px;font-size:.78rem}
-.btn.time{display:inline-block;color:var(--link);border-radius:12px;padding:1px 8px;font-size:.72rem;font-family:monospace;margin-right:8px;white-space:nowrap}
-.btn.time:hover{color:var(--ink)}
-.btn.theme{justify-content:center;width:40px;height:40px;padding:0;border-radius:50%}
-.btn.theme svg{width:18px;height:18px}
-.btn.theme:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-.btn.theme .moon,[data-theme="light"] .btn.theme .sun{display:none}
-[data-theme="light"] .btn.theme .moon{display:block}
+.btn.time{display:inline-block;color:#8fb4ff;border-radius:12px;padding:1px 8px;font-size:.72rem;font-family:monospace;margin-right:8px;white-space:nowrap}
+.btn.time:hover{color:#fff}
 """
-
-# ---- Light and dark (conv-742): dark on the first open, then the reader's saved choice ----
-# The switch is @dawn-studio/theme (dawn-theme.js, kept at the root only). src/theme-init.js is its themeInitScript(THEME): it runs
-# before the first paint. After a change here run: node --test tests/test_theme.mjs (it prints the new script).
-THEME = {"storageKey": "gns-theme", "colors": {"dark": "#0b1020", "light": "#f4efe3"}}
-THEME_INIT = open(os.path.join(SRC, "theme-init.js")).read().strip()
-THEME_BUTTON = ('<button class="btn theme" id="theme" type="button" aria-label="Switch theme">'
-                '<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM3.5 4.9l1.4-1.4L7 5.6 5.6 7zM17 18.4l1.4-1.4 2.1 2.1-1.4 1.4zM3.5 19.1L5.6 17 7 18.4l-2.1 2.1zM17 5.6l2.1-2.1 1.4 1.4L18.4 7z"/></svg>'
-                '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14.6A9 9 0 0 1 9.4 3.3a9 9 0 1 0 11.3 11.3z"/></svg></button>')
-THEME_JS = """import{applyTheme,nextTheme,readTheme}from"/dawn-theme.js";
-const opts=__THEME__,btn=document.getElementById("theme");
-const name=()=>btn.setAttribute("aria-label","Switch to "+nextTheme(readTheme(opts))+" theme");
-btn.addEventListener("click",()=>{applyTheme(nextTheme(readTheme(opts)),opts);name();});
-name();""".replace("__THEME__", json.dumps(THEME))
 
 PLAY_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true">'
             '<path d="M8 5v14l11-7z"/></svg>')
@@ -376,8 +354,7 @@ def head(title, desc, canonical, extra=""):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="{THEME["colors"]["dark"]}">
-<script>{THEME_INIT}</script>
+<meta name="theme-color" content="#0b1020">
 {BEACON}
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{esc(title)}">
@@ -397,7 +374,6 @@ HEADER = f"""
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><img src="/logo.png" alt="Global News Shorts logo"><span>Global News Shorts</span></a>
 <nav class="links"><a href="/">Clips</a><a href="/news/">News</a><a href="/about/">About</a><a href="{IG}" rel="noopener">Instagram</a></nav>
-{THEME_BUTTON}
 </div></header>
 """
 
@@ -412,7 +388,6 @@ function copyEmbed(btn){{const ta=document.getElementById('embedcode');ta.select
 function seekTo(btn){{const v=document.getElementById('clipvideo');if(!v)return;const t=parseFloat(btn.dataset.t);const ps=window.__plyrPlayers||{{}};const p=ps['clipvideo'];if(p){{p.currentTime=t;p.play();}}else{{v.currentTime=t;v.play();}}v.scrollIntoView({{behavior:'smooth',block:'center'}});}}
 if("serviceWorker" in navigator){{try{{navigator.serviceWorker.register("/sw.js");}}catch(e){{}}}}
 </script>
-<script type="module">{THEME_JS}</script>
 </body>
 </html>
 """
@@ -488,59 +463,6 @@ def load_news():
 NEWS = load_news()
 
 
-# ---- Space news on /news/: Spaceflight News headlines + Pixabay photos (functions/api/top-picks/) ----
-# Loaded after the page. Skeleton while in flight; on "fallback" or an error the whole block hides.
-# Its CSS sits on the news page only, so the other pages stay as they are.
-SPACE_CSS = """.space{border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:24px}
-.space h2{font-size:1.15rem;line-height:1.35}
-.space .by{color:var(--muted);font-size:.85rem;margin-bottom:14px}
-.space a{text-underline-offset:3px}
-.space a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
-.space ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 28px}
-.space li{min-height:4.1rem}
-.space li a{display:block;font-weight:600;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
-.space li a:hover{text-decoration:underline}
-.space li p{color:var(--muted);font-size:.78rem;margin-top:3px}
-.space .bar{height:.95rem;border-radius:6px;background:var(--skeleton);margin:4px 0 9px;animation:space-pulse 1.4s ease-in-out infinite}
-.space .bar.short{width:45%;height:.7rem}
-@keyframes space-pulse{50%{opacity:.5}}
-@media (prefers-reduced-motion:reduce){.space .bar{animation:none}}
-.space .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
-.space .photos a{display:block;color:var(--muted);font-size:.75rem;line-height:1.35;overflow-wrap:anywhere}
-.space .photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:var(--skeleton);margin-bottom:5px}
-@media (max-width:560px){.space .photos{grid-template-columns:repeat(2,1fr)}}
-.space[hidden],.space [hidden]{display:none}
-"""
-
-SPACE_ROW = '<li aria-hidden="true"><div class="bar"></div><div class="bar short"></div></li>'
-SPACE_HTML = f"""<section class="space" id="space" aria-labelledby="space-h" aria-busy="true" hidden>
-<h2 id="space-h">Space news</h2>
-<p class="by">Headlines from other newsrooms, via <a href="https://www.spaceflightnewsapi.net/" rel="noopener">Spaceflight News API</a></p>
-<ul id="space-list">{SPACE_ROW * 4}</ul>
-<div class="photos" id="space-photos" hidden></div>
-</section>"""
-
-# Plain (non-f) string, run right after SPACE_HTML: without JavaScript the block stays hidden.
-SPACE_JS = r"""(function(){
-var box=document.getElementById('space'),list=document.getElementById('space-list'),photos=document.getElementById('space-photos');
-box.hidden=false;
-function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
-function link(u){return /^https?:\/\//i.test(u)?esc(u):'#';}
-function pick(path){return fetch('/api/top-picks/'+path,{signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
-function day(iso){return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});}
-pick('space-news').then(function(d){
-if(!d.items.length)throw new Error(d.reason);
-list.innerHTML=d.items.map(function(n){return '<li><a href="'+link(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><p>'+esc(n.site)+' \u00b7 <time datetime="'+esc(n.publishedAt)+'">'+day(n.publishedAt)+'</time></p></li>';}).join('');
-box.setAttribute('data-source',d.source);box.setAttribute('data-status',d.status);box.removeAttribute('aria-busy');
-return pick('images?q=rocket%20launch').then(function(p){
-if(!p.items.length)return;
-photos.innerHTML=p.items.map(function(i){return '<a href="'+link(i.pageUrl)+'" target="_blank" rel="noopener"><img src="'+link(i.imageUrl)+'" alt="Stock photo: '+esc(i.tags)+'" loading="lazy">'+esc(i.user)+' / Pixabay</a>';}).join('');
-photos.setAttribute('data-source',p.source);photos.hidden=false;
-}).catch(function(){});
-}).catch(function(){box.hidden=true;});
-})();"""
-
-
 def news_card(n):
     excerpt = n["summary"]
     if len(excerpt) > 180:
@@ -597,7 +519,7 @@ def build():
 
     shutil.copy(os.path.join(SRC, "logo.png"), os.path.join(DIST, "logo.png"))
     shutil.copy(os.path.join(SRC, "favicon.svg"), os.path.join(DIST, "favicon.svg"))
-    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
+    for _pwa in ["sw.js", "site.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"]:
         _p = os.path.join(SRC, _pwa)
         if os.path.exists(_p):
             shutil.copy(_p, os.path.join(DIST, _pwa))
@@ -779,13 +701,11 @@ window._card=c=>`<a class="card" href="$${{c.url}}"><div class="thumb"><img src=
         os.makedirs(d)
         open(os.path.join(d, "index.html"), "w").write(page)
 
-        # copy media (generated shorts live in src/videos/; legacy clips in the hawley clips dir, which only
-        # the writer's machine has: anywhere else, take the copy that is already published)
+        # copy media (generated shorts live in src/videos/; legacy clips in the hawley clips dir)
         _cand = os.path.join(SRC, "videos", c["src_file"])
         _legacy = os.path.join("/home/hatch/workspace/goals/hawley-ig-auto-translate-bot/hidden_files/clips",
                                c["src_file"])
-        _live = os.path.join(ROOT, "videos", c["slug"] + ".mp4")
-        shutil.copy(next((p for p in (_cand, _legacy) if os.path.exists(p)), _live),
+        shutil.copy(_cand if os.path.exists(_cand) else _legacy,
                     os.path.join(DIST, "videos", c["slug"] + ".mp4"))
         src_poster = os.path.join(SRC, f"poster-{c['src_file'].replace('.mp4', '')}.jpg")
         shutil.copy(src_poster, os.path.join(DIST, "posters", c["slug"] + ".jpg"))
@@ -877,15 +797,12 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                  "Daily text news shorts from Global News Shorts: the top global stories, in brief, with sources.",
                  SITE + "/news/",
                  '<meta property="og:type" content="website">\n'
-                 f'<meta property="og:image" content="{SITE}/logo.png">\n'
-                 f'<style>{SPACE_CSS}</style>')
+                 f'<meta property="og:image" content="{SITE}/logo.png">')
             + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Home</a> / News</div>
 <h1 style="margin:8px 0 4px">News shorts</h1>
 <p style="color:var(--muted)">The top global stories of the day, in brief — every item linked to its sources.</p>
-{SPACE_HTML}
-<script>{SPACE_JS}</script>
 {news_body}
 </main>
 """ + FOOTER)

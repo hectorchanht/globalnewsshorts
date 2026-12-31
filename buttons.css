@@ -1,12 +1,7 @@
 /* The one button look of the site (conv-676). Written by build.py; every page links it. */
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--chip);border:1px solid var(--line-strong);color:var(--ink);border-radius:20px;padding:7px 14px;font-size:.83rem;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn{display:inline-flex;align-items:center;gap:7px;background:#1a2242;border:1px solid #2a3568;color:var(--ink);border-radius:20px;padding:7px 14px;font-size:.83rem;text-decoration:none;cursor:pointer;font-family:inherit}
 .btn:hover{border-color:var(--accent)}
 .btn svg{width:15px;height:15px;fill:currentColor}
 .btn.small{border-radius:16px;padding:5px 12px;font-size:.78rem}
-.btn.time{display:inline-block;color:var(--link);border-radius:12px;padding:1px 8px;font-size:.72rem;font-family:monospace;margin-right:8px;white-space:nowrap}
-.btn.time:hover{color:var(--ink)}
-.btn.theme{justify-content:center;width:40px;height:40px;padding:0;border-radius:50%}
-.btn.theme svg{width:18px;height:18px}
-.btn.theme:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-.btn.theme .moon,[data-theme="light"] .btn.theme .sun{display:none}
-[data-theme="light"] .btn.theme .moon{display:block}
+.btn.time{display:inline-block;color:#8fb4ff;border-radius:12px;padding:1px 8px;font-size:.72rem;font-family:monospace;margin-right:8px;white-space:nowrap}
+.btn.time:hover{color:#fff}

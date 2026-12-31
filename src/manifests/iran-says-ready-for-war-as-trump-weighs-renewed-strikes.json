@@ -1,0 +1,54 @@
+{
+ "slug": "iran-says-ready-for-war-as-trump-weighs-renewed-strikes",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "iran_says_ready_for_war_as_trump_weighs_renewed_strikes_gns.mp4",
+  "sha256": "2b583fa4404c471ed290b08e420342f3b81cf7f115dbfa8a11d6e8a5a4d3a4ef"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker_Niovi_seized_by_Iran%27s_Islamic_Revolutionary_Guard_Corps_Navy.webm",
+   "credit": "File footage: Iranian fast-attack craft swarming the oil tanker Niovi in the Strait of Hormuz, 3 May 2023, U.S. Navy via Wikimedia Commons, public domain, illustrative",
+   "sha256": "ab49fc4380abe8a11c3fd58e06aabce4144c6948136de63404c02a186a3a2e47"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%22Unsafe_and_Unprofessional_Interaction_with_IRGCN_FIAC_in_Strait_of_Hormuz%22_May_10_2021.webm",
+   "credit": "File footage: Iranian fast-attack craft near U.S. naval vessels in the Strait of Hormuz, 10 May 2021, U.S. Navy via Wikimedia Commons, public domain, illustrative",
+   "sha256": "9de87a5c1857c21d099f96a6730e1ea6c339a3b5aaf91a2b5d23b5fc19c1311d"
+  }
+ ],
+ "newspaper": {
+  "publication": "Haaretz",
+  "date": "2026-12-31",
+  "source_url": "https://www.frontpages.com/haaretz/",
+  "passage": "Israeli forces on high alert over regional crisis",
+  "box": [
+   20,
+   222,
+   200,
+   88
+  ],
+  "image": "iran-says-ready-for-war-as-trump-weighs-renewed-strikes.webp",
+  "sha256": "4bab2c2e33fa363c968eabf120b0755a454d460101a34e4dd04264d41cde4467",
+  "shown": [
+   14.23,
+   26.1
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/31/haaretz-001338nwj@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "2b583fa4404c471ed290b08e420342f3b81cf7f115dbfa8a11d6e8a5a4d3a4ef",
+  "frozen_s": 0.53,
+  "shots": 3,
+  "shortest_shot_s": 11.87,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1563
+ }
+}
