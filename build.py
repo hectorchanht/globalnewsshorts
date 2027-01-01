@@ -365,6 +365,7 @@ def head(title, desc, canonical, extra=""):
 {extra}
 <link rel="stylesheet" href="/buttons.css">
 <style>{CSS}</style>
+<script src="https://dawnstudio.app/lib/dawn-lang/v1/dawn-lang.js" data-langs="en"></script>
 </head>
 <body>
 """
@@ -731,6 +732,7 @@ window._card=c=>`<a class="card" href="$${{c.url}}"><div class="thumb"><img src=
 <title>{esc(c['title'])} | {BRAND}</title>
 <style>{CSS}</style>
 {PLYR_CSS_TAG}
+<script src="https://dawnstudio.app/lib/dawn-lang/v1/dawn-lang.js" data-langs="en"></script>
 </head>
 <body>
 <div class="embedpage">
