@@ -1,0 +1,48 @@
+{
+ "slug": "trump-signs-porcupine-act-expedite-taiwan-arms-sales-15-days",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "trump_signs_porcupine_act_expedite_taiwan_arms_sales_15_days_gns.mp4",
+  "sha256": "eab3aab7ea91942644916a92b1775369316a90dd36491a72b6b440c57c7e2d94"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HIMARS_Launch_(971438).webm",
+   "credit": "File footage: US Army HIMARS live-fire training in Queensland, Australia, 16 July 2025, US Army video by Staff Sgt. Tara Brown via Wikimedia Commons, public domain, illustrative",
+   "sha256": "d4c547131c971256a4a60801c6a1d6a1e4bd740c5831f8f10c10ee0d5bd9db4f"
+  }
+ ],
+ "newspaper": {
+  "publication": "Taipei Times",
+  "date": "2027-01-01",
+  "source_url": "https://www.frontpages.com/taipei-times/",
+  "passage": "US law to expedite Taiwan arms sales",
+  "box": [
+   6,
+   176,
+   498,
+   38
+  ],
+  "image": "trump-signs-porcupine-act-expedite-taiwan-arms-sales-15-days.webp",
+  "sha256": "8b2a38c2e561236a4adc54471f91064ab7302c63661689b7944e96e44a3e187b",
+  "shown": [
+   16.57,
+   28.57
+  ],
+  "image_url": "https://img.giornalone.it/t/2026/12/31/taipei-times-211805vo9@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "eab3aab7ea91942644916a92b1775369316a90dd36491a72b6b440c57c7e2d94",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0364
+ }
+}
