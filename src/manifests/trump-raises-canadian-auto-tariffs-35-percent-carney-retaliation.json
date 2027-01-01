@@ -1,0 +1,48 @@
+{
+ "slug": "trump-raises-canadian-auto-tariffs-35-percent-carney-retaliation",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "trump_raises_canadian_auto_tariffs_35_percent_carney_retaliation_gns.mp4",
+  "sha256": "b43eb503349dbacf8e145698333314c1a41bdc63a9dcd63acc9eac3734b6bfc4"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_(zoom_in)_of_overpasses_crossing_over_Highway_401_during_sunset_in_Toronto,_Canada..webm",
+   "credit": "File footage: aerial view of Highway 401 overpasses at sunset in Toronto, Canada, 8 July 2024, by InOldNews / Katherine KY Cheng via Wikimedia Commons, CC BY, illustrative",
+   "sha256": "8b175e19e100020411105fe40cf327710eb5e868d1b1c0e91e8221840f6a991d"
+  }
+ ],
+ "newspaper": {
+  "publication": "The Globe and Mail",
+  "date": "2027-01-01",
+  "source_url": "https://www.frontpages.com/the-globe-and-mail/",
+  "passage": "Trump plans 35% auto tariffs on Canada",
+  "box": [
+   16,
+   132,
+   568,
+   34
+  ],
+  "image": "trump-raises-canadian-auto-tariffs-35-percent-carney-retaliation.webp",
+  "sha256": "ce0f2a607d502c834f71e13fc874807a271e4b2390b3c48335fe72f299fdd7ed",
+  "shown": [
+   14.93,
+   26.93
+  ],
+  "image_url": "https://img.giornalone.it/t/2027/01/01/the-globe-and-mail-064827j91@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "b43eb503349dbacf8e145698333314c1a41bdc63a9dcd63acc9eac3734b6bfc4",
+  "frozen_s": 0.0,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0244
+ }
+}
