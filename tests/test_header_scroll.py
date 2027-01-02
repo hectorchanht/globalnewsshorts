@@ -24,7 +24,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 async function drive(f) {
   const w = f.contentWindow, d = f.contentDocument, bar = d.querySelector('header.top');
   const look = () => { const r = bar.getBoundingClientRect();
-    return { top: Math.round(r.top), bottom: Math.round(r.bottom), floating: bar.classList.contains('srn-floating'),
+    return { links: Math.round(Math.max(...[...bar.querySelectorAll('a')].map(a => a.getBoundingClientRect().right))), top: Math.round(r.top), bottom: Math.round(r.bottom), floating: bar.classList.contains('srn-floating'),
              page: d.documentElement.scrollHeight }; };
   const go = async (dy, n) => { for (let i = 0; i < n; i++) { w.scrollBy({ top: dy, behavior: 'instant' }); await wait(40); }
     await wait(200); return look(); };
@@ -102,6 +102,7 @@ class HeaderScroll(unittest.TestCase):
                 self.assertEqual(r["start"]["top"], 0)
                 self.assertLessEqual(r["down"]["bottom"], 0, "600px down the header is still on screen")
                 self.assertEqual(r["up"]["top"], 0, "a small scroll up does not bring the header back")
+                self.assertLessEqual(r["up"]["links"], 320, "a link of the pinned header is cut off")
                 self.assertAlmostEqual(r["up"]["page"], r["down"]["page"], delta=1, msg="the page under the header moved")
                 self.assertLessEqual(r["again"]["bottom"], 0, "down again: the header is still on screen")
                 self.assertEqual((r["home"]["top"], r["home"]["floating"]), (0, False))
