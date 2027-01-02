@@ -1,0 +1,54 @@
+{
+ "slug": "iran-hosts-five-foreign-ministers-tehran-regional-security-talks",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "iran_hosts_five_foreign_ministers_tehran_regional_security_talks_gns.mp4",
+  "sha256": "670233bf428f257074a92924a3abd118f5c8e4ad9879015ab8cee1329d346f0b"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tehran_in_Solitude.webm",
+   "credit": "File footage: Tehran cityscape by Aydin Habibi via Wikimedia Commons, CC BY 3.0, illustrative",
+   "sha256": "1398cd5031611a29a13fcc880813f7a592e25fbf35f018093c865fdcec41d7be"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%22Unsafe_and_Unprofessional_Interaction_with_IRGCN_FIAC_in_Strait_of_Hormuz%22_May_10_2021.webm",
+   "credit": "File footage: Iranian fast-attack craft near US naval vessels in the Strait of Hormuz, 10 May 2021, US Navy via Wikimedia Commons, public domain, illustrative",
+   "sha256": "9de87a5c1857c21d099f96a6730e1ea6c339a3b5aaf91a2b5d23b5fc19c1311d"
+  }
+ ],
+ "newspaper": {
+  "publication": "Haaretz",
+  "date": "2027-01-01",
+  "source_url": "https://www.frontpages.com/haaretz/",
+  "passage": "Sources: Trump leaning toward a strike on Iran",
+  "box": [
+   6,
+   196,
+   214,
+   88
+  ],
+  "image": "iran-hosts-five-foreign-ministers-tehran-regional-security-talks.webp",
+  "sha256": "e5b3c7273c625b9d523a6be8dc9d873b0c9733cca0a9d0a2bc3f668c8b1308ed",
+  "shown": [
+   17.04,
+   29.04
+  ],
+  "image_url": "https://img.giornalone.it/t/2027/01/01/haaretz-001316935@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "670233bf428f257074a92924a3abd118f5c8e4ad9879015ab8cee1329d346f0b",
+  "frozen_s": 0.57,
+  "shots": 3,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.1631
+ }
+}

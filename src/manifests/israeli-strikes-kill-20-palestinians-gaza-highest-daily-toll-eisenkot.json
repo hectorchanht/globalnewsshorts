@@ -1,0 +1,48 @@
+{
+ "slug": "israeli-strikes-kill-20-palestinians-gaza-highest-daily-toll-eisenkot",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "israeli_strikes_kill_20_palestinians_gaza_highest_daily_toll_eisenkot_gns.mp4",
+  "sha256": "47f07040cdd52467e474a32a954631cd7d262135c797b50b8be104dd405cdf9e"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Footage_from_Israeli_airstrikes_levelling_Gazan_buildings.webm",
+   "credit": "File footage: Israeli airstrikes on Gaza City on 9 October 2023, Tasnim News Agency via Wikimedia Commons, CC BY 4.0, illustrative",
+   "sha256": "cc73ce430838e7926cb35698468d3b5f7072802ff009aaf10444dc27f2de5ea8"
+  }
+ ],
+ "newspaper": {
+  "publication": "Arab News",
+  "date": "2027-01-02",
+  "source_url": "https://www.frontpages.com/arab-news/",
+  "passage": "Israeli strikes kill 20 Palestinians in highest daily toll under Eisenkot",
+  "box": [
+   402,
+   1040,
+   776,
+   94
+  ],
+  "image": "israeli-strikes-kill-20-palestinians-gaza-highest-daily-toll-eisenkot.webp",
+  "sha256": "9e5abc0f587b3d61dea9062e7151b0081b57f5d2e309765a6e0c94cbaa479c64",
+  "shown": [
+   16.68,
+   28.68
+  ],
+  "image_url": "https://img.giornalone.it/g/2027/01/01/arab-news-221013kf423kj.webp"
+ },
+ "measured": {
+  "video_sha256": "47f07040cdd52467e474a32a954631cd7d262135c797b50b8be104dd405cdf9e",
+  "frozen_s": 0.6,
+  "shots": 8,
+  "shortest_shot_s": 3.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0515
+ }
+}
