@@ -1,0 +1,48 @@
+{
+ "slug": "lai-taiwan-freedom-not-provocation-rejects-trump-china-chips-claim",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "lai_taiwan_freedom_not_provocation_rejects_trump_china_chips_claim_gns.mp4",
+  "sha256": "825096f0de9b7ddd9caf02ec609baf92d1ec489028a66f76073b556bf76d525a"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_101_-_2013_12_9.webm",
+   "credit": "File footage: Taipei 101 from Elephant Mountain, Taipei, 9 December 2013, by Nesnad via Wikimedia Commons, CC BY, illustrative",
+   "sha256": "ee93b8f8c7b7099c15e769562d89b88007286d834077729b994b129e5a4540be"
+  }
+ ],
+ "newspaper": {
+  "publication": "Taipei Times",
+  "date": "2027-01-02",
+  "source_url": "https://www.frontpages.com/taipei-times/",
+  "passage": "Taiwan freedom not provocation: Lai",
+  "box": [
+   4,
+   346,
+   1048,
+   66
+  ],
+  "image": "lai-taiwan-freedom-not-provocation-rejects-trump-china-chips-claim.webp",
+  "sha256": "13581583d169ec69957c3a2b724354829b03b7cb49a3baa2f298fd44bd922582",
+  "shown": [
+   15.47,
+   27.47
+  ],
+  "image_url": "https://img.giornalone.it/g/2027/01/01/taipei-times-211305t526jj7.webp"
+ },
+ "measured": {
+  "video_sha256": "825096f0de9b7ddd9caf02ec609baf92d1ec489028a66f76073b556bf76d525a",
+  "frozen_s": 0.0,
+  "shots": 4,
+  "shortest_shot_s": 7.4,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.0493
+ }
+}
