@@ -14,6 +14,9 @@ from email.utils import format_datetime
 from urllib.parse import quote
 
 SITE = "https://globalnewsshorts.com"
+# the picture of every page that is not one clip: 1200x630, size and alt stated so a link shows the card at once
+SITE_CARD = (f'<meta property="og:image" content="{SITE}/og.png">\n<meta property="og:image:width" content="1200">\n'
+             '<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Global News Shorts">')
 BRAND = "Global News Shorts"
 TAGLINE = "USA & world, in shorts"
 DESC = ("Global News Shorts — the important USA and world news, in short videos. "
@@ -556,7 +559,7 @@ def build():
     })
     index = (head(f"{BRAND} — {TAGLINE}", DESC, SITE + "/",
                   '<meta property="og:type" content="website">\n'
-                  f'<meta property="og:image" content="{SITE}/logo.png">\n'
+                  f'{SITE_CARD}\n'
                   f'<script type="application/ld+json">{site_ld}</script>')
              + HEADER + f"""
 <main class="wrap">
@@ -761,7 +764,7 @@ window._card=c=>`<a class="card" href="$${{c.url}}"><div class="thumb"><img src=
                   "What Global News Shorts is: the important USA and world news, in short videos — plus how to get in touch.",
                   SITE + "/about/",
                   '<meta property="og:type" content="website">\n'
-                  f'<meta property="og:image" content="{SITE}/logo.png">')
+                  f'{SITE_CARD}')
                + HEADER + """
 <main class="wrap about">
 <div class="crumb"><a href="/">Home</a> / About</div>
@@ -799,7 +802,7 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                  "Daily text news shorts from Global News Shorts: the top global stories, in brief, with sources.",
                  SITE + "/news/",
                  '<meta property="og:type" content="website">\n'
-                 f'<meta property="og:image" content="{SITE}/logo.png">')
+                 f'{SITE_CARD}')
             + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Home</a> / News</div>
@@ -841,7 +844,7 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
             ld["citation"] = [s["url"] for s in n["sources"]]
         npage = (head(f"{n['title']} | {BRAND}", n["summary"], page_url,
                       '<meta property="og:type" content="article">\n'
-                      f'<meta property="og:image" content="{SITE}/logo.png">\n'
+                      f'{SITE_CARD}\n'
                       f'<meta property="article:published_time" content="{n["published_at"]}">\n'
                       f'<script type="application/ld+json">{json.dumps(ld)}</script>')
                  + HEADER + f"""
@@ -868,7 +871,7 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                       f"Global News Shorts clips tagged {name}.",
                       f"{SITE}/tags/{slug}/",
                       '<meta property="og:type" content="website">\n'
-                      f'<meta property="og:image" content="{SITE}/logo.png">')
+                      f'{SITE_CARD}')
                  + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Clips</a> / {esc(name)}</div>
@@ -891,7 +894,7 @@ as the source of truth. A few clips (heavy crowd noise, music or chanting) ship 
                   "Browse Global News Shorts clips by topic tag.",
                   f"{SITE}/tags/",
                   '<meta property="og:type" content="website">\n'
-                  f'<meta property="og:image" content="{SITE}/logo.png">')
+                  f'{SITE_CARD}')
             + HEADER + f"""
 <main class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="/">Clips</a> / Tags</div>
