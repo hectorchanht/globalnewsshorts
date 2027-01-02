@@ -1,0 +1,60 @@
+{
+ "slug": "us-israel-launch-new-strikes-iran-khamenei-targeted-tehran-retaliates-gulf",
+ "standard": "hectorchanht/realufo/showcase/README.md@a8c2b6d8fb788ba5fc2bab3c0bc8d3c7e38c90ea",
+ "destinations": [
+  "site",
+  "instagram"
+ ],
+ "video": {
+  "file": "us_israel_launch_new_strikes_iran_khamenei_targeted_tehran_retaliates_gulf_gns.mp4",
+  "sha256": "f8f49b49def696b69df8e689a84eec1afda4e79bcdc46199ea63c800160f2adf"
+ },
+ "motion": [
+  {
+   "kind": "footage",
+   "source_url": "https://www.dvidshub.net/video/1034787/us-navy-launches-fighter-jets-and-tlams-during-resumption-operation-epic-fury",
+   "credit": "Footage: US Navy forces launch fighter jets and Tomahawk Land Attack Missiles during the resumption of Operation Epic Fury, 1 January 2027, US Central Command via DVIDS, public domain",
+   "sha256": "abcb78c00aad65f35e9238b2793cca3d8241dd627391e011be3a124e74529918"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://www.dvidshub.net/video/1034787/us-navy-launches-fighter-jets-and-tlams-during-resumption-operation-epic-fury",
+   "credit": "Footage: US Navy forces launch fighter jets and Tomahawk Land Attack Missiles during the resumption of Operation Epic Fury, 1 January 2027, US Central Command via DVIDS, public domain",
+   "sha256": "b5d5bb894dcef8cd9377319fed19c0841e708e5c80eb1bb3b683409babd69d64"
+  },
+  {
+   "kind": "footage",
+   "source_url": "https://commons.wikimedia.org/wiki/File:USS_Pinckney_(DDG_91)_supports_Operation_Epic_Fury_(999860).webm",
+   "credit": "File footage: USS Pinckney fires a Tomahawk Land Attack Missile during Operation Epic Fury, 15 March 2026, US Navy via Wikimedia Commons, public domain, illustrative",
+   "sha256": "f44029c482f35ddd58a6dbed4853ff43687b51b07b998fb0f3c07d958adf0eaf"
+  }
+ ],
+ "newspaper": {
+  "publication": "The New York Times",
+  "date": "2027-01-02",
+  "source_url": "https://www.frontpages.com/the-new-york-times/",
+  "passage": "U.S. AND ISRAEL LAUNCH NEW STRIKES ON IRAN",
+  "box": [
+   6,
+   100,
+   588,
+   27
+  ],
+  "image": "us-israel-launch-new-strikes-iran-khamenei-targeted-tehran-retaliates-gulf.webp",
+  "sha256": "719acd8308d17f63cb26b788fee8bd058d6ec96f62bb829e86da6982f6afa0a8",
+  "shown": [
+   17.25,
+   29.25
+  ],
+  "image_url": "https://img.giornalone.it/t/2027/01/02/the-new-york-times-070300sjq@2x.webp"
+ },
+ "measured": {
+  "video_sha256": "f8f49b49def696b69df8e689a84eec1afda4e79bcdc46199ea63c800160f2adf",
+  "frozen_s": 0.53,
+  "shots": 4,
+  "shortest_shot_s": 12.0,
+  "width": 720,
+  "height": 1280,
+  "highlight_share": 0.019
+ }
+}
