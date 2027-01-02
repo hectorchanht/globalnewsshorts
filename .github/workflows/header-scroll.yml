@@ -1,0 +1,18 @@
+# The header leaves as you scroll down and is back on any scroll up (Dawn conv-763, lint T46).
+name: header-scroll
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  header-scroll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Header scrolls away and comes back at 320px
+        run: python3 tests/test_header_scroll.py

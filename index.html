@@ -30,7 +30,8 @@
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid #1f2745;padding:14px 0;position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);z-index:10}
+header.top{border-bottom:1px solid #1f2745;padding:14px 0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px)}
+header.top.srn-floating{position:fixed;top:0;left:0;right:0;z-index:10;will-change:transform}
 .top .wrap{display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
 .brand img{width:34px;height:34px;border-radius:50%}
@@ -1209,6 +1210,7 @@ window._card=c=>`<a class="card" href="$${c.url}"><div class="thumb"><img src="$
 function copyLink(btn,url){navigator.clipboard.writeText(url).then(()=>{const t=btn.querySelector('.t');const o=t.textContent;t.textContent='Copied!';setTimeout(()=>t.textContent=o,1500);});}
 function copyEmbed(btn){const ta=document.getElementById('embedcode');ta.select();navigator.clipboard.writeText(ta.value).then(()=>{const o=btn.textContent;btn.textContent='Copied!';setTimeout(()=>btn.textContent=o,1500);});}
 function seekTo(btn){const v=document.getElementById('clipvideo');if(!v)return;const t=parseFloat(btn.dataset.t);const ps=window.__plyrPlayers||{};const p=ps['clipvideo'];if(p){p.currentTime=t;p.play();}else{v.currentTime=t;v.play();}v.scrollIntoView({behavior:'smooth',block:'center'});}
+import("https://cdn.jsdelivr.net/npm/@dawn-studio/scroll-reveal-nav@0.1.1/dist/index.js").then(m=>m.scrollRevealNav(document.querySelector("header.top"))).catch(e=>console.warn("scroll-reveal-nav did not load:",e));
 if("serviceWorker" in navigator){try{navigator.serviceWorker.register("/sw.js");}catch(e){}}
 </script>
 </body>

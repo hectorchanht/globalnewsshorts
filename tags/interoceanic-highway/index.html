@@ -1023,6 +1023,7 @@ details.transcript .tbody p:last-child{margin-bottom:0}
 function copyLink(btn,url){navigator.clipboard.writeText(url).then(()=>{const t=btn.querySelector('.t');const o=t.textContent;t.textContent='Copied!';setTimeout(()=>t.textContent=o,1500);});}
 function copyEmbed(btn){const ta=document.getElementById('embedcode');ta.select();navigator.clipboard.writeText(ta.value).then(()=>{const o=btn.textContent;btn.textContent='Copied!';setTimeout(()=>btn.textContent=o,1500);});}
 function seekTo(btn){const v=document.getElementById('clipvideo');if(!v)return;const t=parseFloat(btn.dataset.t);const ps=window.__plyrPlayers||{};const p=ps['clipvideo'];if(p){p.currentTime=t;p.play();}else{v.currentTime=t;v.play();}v.scrollIntoView({behavior:'smooth',block:'center'});}
+import("https://cdn.jsdelivr.net/npm/@dawn-studio/scroll-reveal-nav@0.1.1/dist/index.js").then(m=>m.scrollRevealNav(document.querySelector("header.top"))).catch(e=>console.warn("scroll-reveal-nav did not load:",e));
 if("serviceWorker" in navigator){try{navigator.serviceWorker.register("/sw.js");}catch(e){}}
 </script>
 <script type="module">import{applyTheme,nextTheme,readTheme}from"/dawn-theme.js";
